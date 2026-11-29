@@ -490,8 +490,24 @@ def build_full_html(vacantes, becas_data, convenios_data, retos_data):
     let currentBranch = 'TODOS';
     let conveniosStemOnly = true; // Filtro STEM activo por defecto
     const appliedStorageKey = 'ipf-applied-jobs-v1';
+    function canonicalAppliedKey(url) {{
+      return String(url || '').trim().split('#')[0].replace(/\\/+$/, '');
+    }}
     let appliedJobs = new Set();
-    try {{ appliedJobs = new Set(JSON.parse(localStorage.getItem(appliedStorageKey) || '[]')); }} catch {{}}
+    try {{
+      const rawApplied = JSON.parse(localStorage.getItem(appliedStorageKey) || '[]');
+      if (Array.isArray(rawApplied)) {{
+        rawApplied.forEach(u => {{
+          const k = canonicalAppliedKey(u);
+          if (k) appliedJobs.add(k);
+        }});
+      }}
+    }} catch {{}}
+    function isJobApplied(jobOrUrl) {{
+      const raw = typeof jobOrUrl === 'string' ? jobOrUrl : (jobOrUrl && jobOrUrl.url);
+      if (!raw) return false;
+      return appliedJobs.has(raw) || appliedJobs.has(canonicalAppliedKey(raw));
+    }}
 
     // Validación de afinidad STEM para convenios
     const STEM_EXCLUSIONS = ['sociales', 'humanas', 'derecho', 'políticas', 'politicas', 'salud', 'odontología', 'enfermería', 'artes', 'música', 'filosofía'];
@@ -740,7 +756,7 @@ def build_full_html(vacantes, becas_data, convenios_data, retos_data):
           badgeColor = 'var(--accent-amber)';
         }}
 
-        const isApplied = appliedJobs.has(j.url);
+        const isApplied = isJobApplied(j);
         if (isApplied) card.classList.add('is-applied');
         const nueva = esNueva(j);
         const publicada = textoPublicacion(j);
@@ -854,16 +870,19 @@ def build_full_html(vacantes, becas_data, convenios_data, retos_data):
       return d === null ? '' : `En el portal desde ${{haceDias(d)}}`;
     }}
 
-    function ordenar(lista, criterio) {{
+    function ordenar(lista, criterio, applicationFilter = 'all') {{
       const copia = [...lista];
+      const pushAppliedDown = (applicationFilter !== 'applied')
+        ? (a, b) => (isJobApplied(a) ? 1 : 0) - (isJobApplied(b) ? 1 : 0)
+        : () => 0;
       if (criterio === 'nuevas') {{
-        copia.sort((a, b) => String(b.primera_deteccion || '').localeCompare(String(a.primera_deteccion || '')) || (b.score_pensum || 0) - (a.score_pensum || 0));
+        copia.sort((a, b) => pushAppliedDown(a, b) || String(b.primera_deteccion || '').localeCompare(String(a.primera_deteccion || '')) || (b.score_pensum || 0) - (a.score_pensum || 0));
       }} else if (criterio === 'pago') {{
-        copia.sort((a, b) => (b._pago || 0) - (a._pago || 0) || (b.score_pensum || 0) - (a.score_pensum || 0));
+        copia.sort((a, b) => pushAppliedDown(a, b) || (b._pago || 0) - (a._pago || 0) || (b.score_pensum || 0) - (a.score_pensum || 0));
       }} else if (criterio === 'cierre') {{
-        copia.sort((a, b) => (a.fecha_cierre_iso || '9999').localeCompare(b.fecha_cierre_iso || '9999'));
+        copia.sort((a, b) => pushAppliedDown(a, b) || (a.fecha_cierre_iso || '9999').localeCompare(b.fecha_cierre_iso || '9999'));
       }} else {{
-        copia.sort((a, b) => (b.score_pensum || 0) - (a.score_pensum || 0));
+        copia.sort((a, b) => pushAppliedDown(a, b) || (b.score_pensum || 0) - (a.score_pensum || 0));
       }}
       return copia;
     }}
@@ -891,16 +910,20 @@ def build_full_html(vacantes, becas_data, convenios_data, retos_data):
       const modality = document.getElementById('modalitySelect')?.value || 'ALL';
       const salaryFilter = document.getElementById('salarySelect')?.value || 'ALL';
       const sortBy = document.getElementById('sortSelect')?.value || 'afinidad';
-      const appliedCount = allJobs.filter(j => appliedJobs.has(j.url)).length;
+      const appliedCount = allJobs.filter(j => isJobApplied(j)).length;
       const pendingCount = allJobs.length - appliedCount;
+      const newPendingCount = allJobs.filter(j => esNueva(j) && !isJobApplied(j)).length;
       const summaryEl = document.getElementById('applicationSummary');
-      if (summaryEl) summaryEl.textContent = `${{appliedCount}} postuladas · ${{pendingCount}} pendientes`;
+      if (summaryEl) {{
+        const extraNuevas = newPendingCount > 0 ? ` · ${{newPendingCount}} nuevas sin postular` : '';
+        summaryEl.textContent = `${{appliedCount}} postuladas · ${{pendingCount}} pendientes${{extraNuevas}}`;
+      }}
 
       const filtered = allJobs.filter(j => {{
         if (currentTab === 'exclusivas' && !j.es_exclusiva_fisica) return false;
         if (currentTab === 'practicas' && !j.es_practica) return false;
-        if (applicationFilter === 'pending' && appliedJobs.has(j.url)) return false;
-        if (applicationFilter === 'applied' && !appliedJobs.has(j.url)) return false;
+        if (applicationFilter === 'pending' && isJobApplied(j)) return false;
+        if (applicationFilter === 'applied' && !isJobApplied(j)) return false;
         if (zone !== 'ALL' && j._zona !== zone) return false;
         if (salaryFilter === 'con_salario' && !j.compensacion) return false;
         if (modality !== 'ALL') {{
@@ -924,12 +947,17 @@ def build_full_html(vacantes, becas_data, convenios_data, retos_data):
         return matchesText;
       }});
 
-      renderJobs(ordenar(filtered, sortBy));
+      renderJobs(ordenar(filtered, sortBy, applicationFilter));
     }}
 
     function toggleApplied(url) {{
-      if (appliedJobs.has(url)) appliedJobs.delete(url);
-      else appliedJobs.add(url);
+      const key = canonicalAppliedKey(url);
+      if (appliedJobs.has(url) || appliedJobs.has(key)) {{
+        appliedJobs.delete(url);
+        appliedJobs.delete(key);
+      }} else if (key) {{
+        appliedJobs.add(key);
+      }}
       try {{ localStorage.setItem(appliedStorageKey, JSON.stringify([...appliedJobs])); }} catch {{}}
       handleFilter();
     }}

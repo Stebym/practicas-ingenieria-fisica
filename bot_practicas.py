@@ -139,6 +139,7 @@ CONFIG_RAMAS_PATH = os.path.join(BASE_DIR, "config_ramas.json")
 CONVOCATORIAS_DESTACADAS_PATH = os.path.join(BASE_DIR, "convocatorias_destacadas.json")
 OUTPUT_CSV = os.path.join(BASE_DIR, "vacantes_practicas.csv")
 OUTPUT_JSON = os.path.join(BASE_DIR, "vacantes_practicas.json")
+HISTORIAL_DETECCIONES_PATH = os.path.join(BASE_DIR, "historial_detecciones.json")
 
 SEARCH_QUERIES = [
     # Tronco común y perfil UNAL Ingeniería Física (todas las variantes posibles)
@@ -533,11 +534,63 @@ def deduplicate_across_sources(jobs):
 # Días que se conserva una vacante que dejó de aparecer en las búsquedas
 # (sigue sujeta a la verificación en vivo del enlace en cada corrida).
 DIAS_RETENCION_SIN_REAPARECER = 2
+DIAS_HISTORIAL_DETECCIONES = 120
 MAX_DIAS_PUBLICACION = 45
 
-def merge_job_snapshots(current_jobs, previous_jobs):
+def _valid_iso_date(value):
+    s = str(value or "").strip()[:10]
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+        try:
+            datetime.fromisoformat(s)
+            return s
+        except ValueError:
+            return ""
+    return ""
+
+def load_detection_history():
+    """Carga mapa {canonical_url: primera_deteccion} para no marcar como 'Nueva' una vacante ya vista."""
+    raw = load_json(HISTORIAL_DETECCIONES_PATH)
+    if not isinstance(raw, dict):
+        return {}
+    today = datetime.now().date()
+    clean = {}
+    for k, v in raw.items():
+        d_str = _valid_iso_date(v)
+        if not k or not d_str:
+            continue
+        try:
+            if (today - datetime.fromisoformat(d_str).date()).days <= DIAS_HISTORIAL_DETECCIONES:
+                clean[k] = d_str
+        except ValueError:
+            continue
+    return clean
+
+def save_detection_history(jobs, existing_history=None):
+    """Persiste la fecha más antigua de detección de cada vacante vista (ventana de 120 días)."""
+    history = dict(existing_history) if isinstance(existing_history, dict) else load_detection_history()
+    today = datetime.now().date()
+    for j in jobs if isinstance(jobs, list) else []:
+        key = canonical_job_url(j.get("url"))
+        d_str = _valid_iso_date(j.get("primera_deteccion")) or today.isoformat()
+        if not key:
+            continue
+        prev = _valid_iso_date(history.get(key))
+        history[key] = min(prev, d_str) if prev else d_str
+    pruned = {}
+    for k, v in history.items():
+        d_str = _valid_iso_date(v)
+        if not d_str:
+            continue
+        if (today - datetime.fromisoformat(d_str).date()).days <= DIAS_HISTORIAL_DETECCIONES:
+            pruned[k] = d_str
+    with open(HISTORIAL_DETECCIONES_PATH, "w", encoding="utf-8") as f:
+        json.dump(pruned, f, ensure_ascii=False, indent=2, sort_keys=True)
+    return pruned
+
+def merge_job_snapshots(current_jobs, previous_jobs, detection_history=None):
     """Conserva vacantes previas si el portal no las devolvió en esta corrida."""
     today = datetime.now().date()
+    history = detection_history if isinstance(detection_history, dict) else load_detection_history()
     merged = {}
     detail_fields = (
         "perfil", "compensacion", "resumen_fuente", "descripcion_fuente",
@@ -582,13 +635,23 @@ def merge_job_snapshots(current_jobs, previous_jobs):
             merged[key] = item
         else:
             item = merged[key]
-            item.setdefault("primera_deteccion", source.get("primera_deteccion"))
+            candidatos_fecha = [
+                _valid_iso_date(item.get("primera_deteccion")),
+                _valid_iso_date(source.get("primera_deteccion")),
+            ]
+            candidatos_fecha = [c for c in candidatos_fecha if c]
+            if candidatos_fecha:
+                item["primera_deteccion"] = min(candidatos_fecha)
             for field in detail_fields:
                 if item.get(field) in (None, "", [], {}) and source.get(field) not in (None, "", [], {}):
                     item[field] = source[field]
-    for item in merged.values():
-        if not item.get("primera_deteccion"):
-            item["primera_deteccion"] = today.isoformat()
+    for key, item in merged.items():
+        candidatos_fecha = [
+            _valid_iso_date(item.get("primera_deteccion")),
+            _valid_iso_date(history.get(key)),
+        ]
+        candidatos_fecha = [c for c in candidatos_fecha if c]
+        item["primera_deteccion"] = min(candidatos_fecha) if candidatos_fecha else today.isoformat()
     return list(merged.values())
 
 EMPRESAS_OBJETIVO_PATH = os.path.join(BASE_DIR, "empresas_objetivo.json")
@@ -2158,7 +2221,8 @@ def main():
     # Las vacantes de la corrida anterior que no reaparecieron (portal caído,
     # 429, cambio de orden) se vuelven a verificar en lugar de perderse.
     previous_jobs = load_json(OUTPUT_JSON)
-    all_raw_jobs = merge_job_snapshots(list(collected.values()), previous_jobs if isinstance(previous_jobs, list) else [])
+    detection_history = load_detection_history()
+    all_raw_jobs = merge_job_snapshots(list(collected.values()), previous_jobs if isinstance(previous_jobs, list) else [], detection_history)
     print(f"[*] Con la corrida anterior: {len(all_raw_jobs)} vacantes para verificar")
     verified_raw_jobs = filter_verified_jobs(all_raw_jobs)
     print(f"[*] Clasificando, filtrando y ordenando {len(verified_raw_jobs)} vacantes verificadas por afinidad al pénsum UNAL...")
@@ -2180,6 +2244,7 @@ def main():
     with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
         json.dump(classified_jobs, f, ensure_ascii=False, indent=2)
     print(f" [✓] Datos JSON guardados en: {OUTPUT_JSON} ({len(classified_jobs)} vacantes afines)")
+    save_detection_history(classified_jobs, detection_history)
     
     export_csv(classified_jobs)
     

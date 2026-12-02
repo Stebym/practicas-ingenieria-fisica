@@ -29,10 +29,15 @@
         "matematicas", "ingenieria de sistemas", "ciencia de datos", "data science", "etl", "big data",
         "riesgos", "cuantitativo", "optimizacion", "rpa", "power automate",
         "series de tiempo", "deep learning", "redes neuronales",
-        "ciberseguridad", "seguridad de la informacion", "criptografia", "pentesting", "devsecops", "cloud"
+        "ciberseguridad", "seguridad de la informacion", "criptografia", "pentesting", "devsecops", "cloud",
+        "actuaria", "actuaría", "quant", "econofisica", "estocastico", "estocástico", "derivados",
+        "riesgo financiero", "riesgo cuantitativo", "riesgo de mercado", "riesgo de credito",
+        "openfoam", "hpc", "gpu", "cuda", "computacion cientifica", "computación científica",
+        "simulacion multifisica", "simulación multifísica", "modelado matematico", "modelado matemático",
+        "consultoria tecnologica", "consultoría tecnológica", "vigilancia tecnologica", "patentes", "propiedad intelectual"
       ],
-      "palabras_clave_carreras_afines": ["matematicas", "ingenieria de sistemas", "ciencia de datos", "data science"],
-      "carreras_mencionadas": ["ingenieria fisica", "matematicas", "sistemas", "estadistica", "fisica", "ingenieria de sistemas", "ciencia de datos", "data science"],
+      "palabras_clave_carreras_afines": ["matematicas", "ingenieria de sistemas", "ciencia de datos", "data science", "actuaria"],
+      "carreras_mencionadas": ["ingenieria fisica", "matematicas", "sistemas", "estadistica", "fisica", "ingenieria de sistemas", "ciencia de datos", "data science", "actuaria"],
       "empresas_referencia": ["Bancolombia", "Sura", "Proteccion", "XM", "Ruta N", "Mercado Libre", "Globant", "Tuya"],
       "mision_tipica": "Modelamiento matemático, pipelines de datos, simulación numérica de procesos y entrenamiento de algoritmos predictivos e IA.",
       "actividades_clave": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables."
@@ -87,7 +92,10 @@
         "electroneumatica", "electrohidraulica",
         "ingenieria electronica", "ingenieria mecatronica", "ingenieria electromecanica",
         "control automatico", "variables fisicas", "pid", "hart", "modbus", "profibus", "instrumentista",
-        "lazos de control", "telemetria", "mantenimiento predictivo", "vibraciones", "termografia", "cobots", "robotica industrial"
+        "lazos de control", "telemetria", "mantenimiento predictivo", "vibraciones", "termografia", "cobots", "robotica industrial",
+        "acustica", "acústica", "control de ruido", "analisis de vibraciones", "ultrasonido industrial",
+        "adquisicion de datos", "procesamiento de senales", "filtrado de senales",
+        "aeroespacial", "aeronautica", "aerodinamica", "radar", "radares", "lidar", "drones", "uav", "navegacion", "giroscopio", "acelerometro", "propulsion", "defensa", "prototipos"
       ],
       "palabras_clave_carreras_afines": ["ingenieria de control", "ingenieria electronica", "ingenieria mecatronica", "ingenieria electromecanica"],
       "carreras_mencionadas": ["ingenieria fisica", "ingenieria electronica", "ingenieria de control", "ingenieria mecatronica", "ingenieria electromecanica"],
@@ -120,7 +128,8 @@
       "palabras_clave": [
         "cuantica", "cuántica", "quantum", "computacion cuantica", "estado solido",
         "semiconductor", "semiconductores", "nanomateriales", "fisica moderna",
-        "superconductores", "algoritmos cuanticos", "qiskit"
+        "superconductores", "algoritmos cuanticos", "qiskit",
+        "qubits", "criptografia cuantica", "sensores cuanticos", "criogenia", "vacio", "cuarto limpio"
       ],
       "carreras_mencionadas": ["ingenieria fisica", "fisica"],
       "empresas_referencia": ["Bancolombia Quantum Lab", "Centros de Investigacion", "Ruta N", "IBM Quantum Partners"],
@@ -137,7 +146,8 @@
         "nuclear", "dosimetria", "dosimetría", "radioterapia", "rayos x", "ingenieria biomedica", "bioingenieria",
         "blindaje", "proteccion radiologica", "aceleradores", "medicina nuclear", "resonancia",
         "equipos biomedicos", "tomografia", "mamografia", "acelerador lineal", "camara de ionizacion",
-        "tld", "radioproteccion", "tecnovigilancia", "ingenieria clinica"
+        "tld", "radioproteccion", "tecnovigilancia", "ingenieria clinica",
+        "biosensores", "imagenes medicas", "imágenes médicas", "resonancia magnetica", "tac", "ultrasonido"
       ],
       "palabras_clave_carreras_afines": ["ingenieria biomedica", "bioingenieria", "ingenieria clinica"],
       "carreras_mencionadas": ["ingenieria fisica", "fisica", "bioingenieria", "biomedica", "ingenieria biomedica", "ingenieria clinica"],
@@ -154,7 +164,8 @@
         "optica", "óptica", "fotonica", "fotónica", "laser", "láser", "fibra optica",
         "vision artificial", "visión artificial", "opencv", "espectroscopia",
         "interferometria", "sensores opticos", "ondas", "camaras industriales",
-        "telecomunicaciones", "procesamiento de imagenes", "computer vision", "ingenieria en telecomunicaciones"
+        "telecomunicaciones", "procesamiento de imagenes", "computer vision", "ingenieria en telecomunicaciones",
+        "lidar", "imagenes satelitales", "teledeteccion", "diseno optico", "satelites"
       ],
       "palabras_clave_carreras_afines": ["ingenieria en telecomunicaciones"],
       "carreras_mencionadas": ["ingenieria fisica", "ingenieria electronica", "sistemas", "ingenieria en telecomunicaciones"],
@@ -172,7 +183,8 @@
         "drx", "microscopia", "sem", "ensayos mecanicos", "polimeros", "ceramicos",
         "corrosion", "metalurgia", "traccion", "dureza", "cemento",
         "concreto", "metalografia", "ensayos no destructivos", "end", "ultrasonido", "reologia",
-        "recubrimientos", "laboratorio de calidad", "pruebas y ensayos", "ensayos de materiales", "ensayos a los materiales"
+        "recubrimientos", "laboratorio de calidad", "pruebas y ensayos", "ensayos de materiales", "ensayos a los materiales",
+        "grafeno", "biomateriales", "espectrometria", "espectrometro", "microscopio electronico"
       ],
       "palabras_clave_carreras_afines": ["ingenieria de materiales", "ingenieria quimica", "ingenieria mecanica"],
       "carreras_mencionadas": ["ingenieria fisica", "ingenieria de materiales", "quimica", "mecanica", "ingenieria quimica", "ingenieria mecanica"],
@@ -191,7 +203,8 @@
         "transmision", "distribucion electrica", "calidad de la energia", "flujos de potencia",
         "alta tension", "media tension", "baja tension", "protecciones electricas", "sincrofasores",
         "atp", "emtp", "powerfactory", "digsilent", "etap", "movilidad electrica",
-        "eficiencia energetica", "hidroelectrica"
+        "eficiencia energetica", "hidroelectrica",
+        "eolica", "eólica", "geotermica", "geotérmica", "supercondensadores", "ion-litio", "auditoria energetica", "auditoria termica", "microrredes", "energia nuclear"
       ],
       "palabras_clave_carreras_afines": ["ingenieria electrica", "ingenieria energetica"],
       "carreras_mencionadas": ["ingenieria electrica", "ingenieria fisica", "ingenieria de energia", "ingenieria energetica"],

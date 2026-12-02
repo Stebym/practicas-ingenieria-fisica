@@ -178,6 +178,13 @@ SEARCH_QUERIES = [
     "practicante petroleo",
     "practicante procesos ingenieria",
     "practicante proyectos ingenieria",
+    "practicante actuaria",
+    "practicante quant cuantitativo",
+    "practicante acustica vibraciones",
+    "practicante aeroespacial defensa",
+    "practicante propiedad intelectual patentes",
+    "practicante vigilancia tecnologica",
+    "practicante consultoria tecnologica",
     # Electrónica Digital, Microcontroladores e IoT
     "practicante iot",
     "practicante embebidos",
@@ -271,7 +278,7 @@ CARRERA_NO_AFIN_RE = re.compile(
     r"dise[ñn]o\s+(?:gr[aá]fico|visual|audiovisual|industrial|de\s+modas|textil|editorial)|audiovisual|"
     r"comunicaci[oó]n|periodis|deport|archivo|documental|compensaci[oó]n|vigilan|escolta|jur[ií]dic|derecho|recepci[oó]n|reservas|gesti[oó]n\s+documental|"
     r"contrataci[oó]n|servicio\s+al\s+cliente|cumplimiento|comercial|ventas|selecci[oó]n|n[oó]mina|"
-    r"cocina|barismo|hotel|finanz|negocios\s+internacionales|comercio\s+(?:exterior|internacional)|aduanas|auditor|tributari|riesgos|cr[eé]dito|seguros|bienestar|sst\b|"
+    r"cocina|barismo|hotel|negocios\s+internacionales|comercio\s+(?:exterior|internacional)|aduanas|auditor|tributari|cr[eé]dito|seguros|bienestar|sst\b|"
     r"seguridad\s+y\s+salud|salud\s+ocupacional|seguridad\s+vial|talento|gesti[oó]n\s+humana|"
     r"desarrollo\s+(?:social|humano|organizacional|comunitario|empresarial|del?\s+talento)|"
     r"corporativ|eventos|m[eé]dic[oa]s?\s+(?:general|especialista)|visitador|qu[ií]mic[oa]\s+farmac[eé]utic[oa]|regencia|farmacia|"
@@ -297,6 +304,9 @@ CARRERA_AFIN_RE = re.compile(
     r"innovaci[oó]n\s+(?:tecnol[oó]g|cient[ií]fic|industrial|digital)|"
     r"laboratorio\s+(?:de\s+)?(?:f[ií]sic|materiales|ensayos|metrolog|calibraci|electr[oó]nic|qu[ií]mic|investigaci)|"
     r"mantenimiento\s+(?:el[eé]ctric|electromec[aá]nic|industrial|predictiv|biom[eé]dic|de\s+planta)|"
+    r"ac[uú]stic|vibraciones|ultrasonido|ensayos\s+no\s+destructivos|aeroespacial|aeron[aá]utic|aerodin[aá]mic|radar|lidar|drones|sat[eé]lit|defensa|"
+    r"actuar[ií]a|cuantitativ|quant\b|estoc[aá]stic|econof[ií]sic|riesgo\s+(?:financiero|cuantitativo|de\s+mercado|de\s+cr[eé]dito|tecnol[oó]gico|cibern[eé]tico)|"
+    r"consultor[ií]a\s+tecnol[oó]g|propiedad\s+intelectual|patentes|vigilancia\s+tecnol[oó]g|prototipos|multif[ií]sic|comsol|ansys|openfoam|\bhpc\b|"
     r"engineer|physics|scien(?!ces?\s+(?:forensic|social))|developer|software\s+development|infraestructura|infrastructure|hardware|research|electrical|mechanical|"
     r"r&d|automation|robotics|optics|photonics|semiconductor|quantum|cu[aá]ntic|radiation|cybersecurity)",
     re.IGNORECASE,
@@ -2273,6 +2283,10 @@ def main():
         "practicante petroleo",
         "practicante procesos ingenieria",
         "practicante proyectos ingenieria",
+        "practicante actuaria",
+        "practicante riesgos cuantitativos",
+        "practicante acustica vibraciones",
+        "practicante vigilancia tecnologica patentes",
         "practicante datos",
         "practicante analitica",
         "aprendiz universitario",

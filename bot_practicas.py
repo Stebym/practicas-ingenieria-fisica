@@ -309,7 +309,7 @@ CARRERA_AFIN_RE = re.compile(
     r"consultor[ií]a\s+tecnol[oó]g|propiedad\s+intelectual|patentes|vigilancia\s+tecnol[oó]g|prototipos|multif[ií]sic|comsol|ansys|openfoam|\bhpc\b|"
     r"data\s+governance|gobierno\s+de\s+datos|datos\s+maestros|\brpa\b|apps\s+script|\bapis?\b|pcba|gemelo\s+digital|digital\s+twin|"
     r"geof[ií]sic|sismolog|meteorolog|oceanograf|hidrolog|emc\b|emi\b|compatibilidad\s+electromagn|tribolog|confiabilidad|an[aá]lisis\s+de\s+fallas|"
-    r"biomec[aá]nic|neuroingenier|reolog|iluminaci[oó]n|colorimetr|operations\s+intern|"
+    r"biomec[aá]nic|neuroingenier|reolog|iluminaci[oó]n|colorimetr|operations\s+(?:student\s+)?intern|"
     r"engineer|physics|scien(?!ces?\s+(?:forensic|social))|developer|software\s+development|infraestructura|infrastructure|hardware|research|electrical|mechanical|"
     r"r&d|automation|robotics|optics|photonics|semiconductor|quantum|cu[aá]ntic|radiation|cybersecurity)",
     re.IGNORECASE,

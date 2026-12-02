@@ -1767,7 +1767,7 @@ def classify_and_score_job(job, config_ramas):
     titulo = job.get("titulo", "")
     titulo_tecnico = bool(CARRERA_AFIN_RE.search(titulo) or AREA_TECNICA_RE.search(titulo))
     if not es_curada and not es_exclusiva_fisica:
-        if not ramas_coincidentes and not re.search(r"\bingenier[ií]a\b", f"{titulo} {descripcion}", re.IGNORECASE):
+        if not ramas_coincidentes and not re.search(r"\b(?:ingenier[ií]a|engineering)\b", f"{titulo} {descripcion}", re.IGNORECASE):
             return None
         if not titulo_tecnico:
             if not ramas_coincidentes or not title_is_generic_program(titulo):

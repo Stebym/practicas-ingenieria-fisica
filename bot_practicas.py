@@ -287,7 +287,7 @@ CARRERA_NO_AFIN_RE = re.compile(
     r"aires\s+acondicionados|mantenimiento\s+de\s+(?:equipos\s+de\s+)?c[oó]mputo|mantenimiento\s+de\s+computadores|soporte\s+t[eé]cnico|mesa\s+de\s+ayuda|help\s*desk|"
     r"sales|business\s+development|finance|accounting|legal\b|human\s+resources|\bhr\b|recruit|talent|"
     r"communications|customer|fraud|disputes|risk\b|conservation|events?\b|social\s+media|content\b|"
-    r"partnerships|operations\s+intern|real\s+estate)",
+    r"partnerships|real\s+estate)",
     re.IGNORECASE,
 )
 CARRERA_AFIN_RE = re.compile(
@@ -307,6 +307,9 @@ CARRERA_AFIN_RE = re.compile(
     r"ac[uú]stic|vibraciones|ultrasonido|ensayos\s+no\s+destructivos|aeroespacial|aeron[aá]utic|aerodin[aá]mic|radar|lidar|drones|sat[eé]lit|defensa|"
     r"actuar[ií]a|cuantitativ|quant\b|estoc[aá]stic|econof[ií]sic|riesgo\s+(?:financiero|cuantitativo|de\s+mercado|de\s+cr[eé]dito|tecnol[oó]gico|cibern[eé]tico)|"
     r"consultor[ií]a\s+tecnol[oó]g|propiedad\s+intelectual|patentes|vigilancia\s+tecnol[oó]g|prototipos|multif[ií]sic|comsol|ansys|openfoam|\bhpc\b|"
+    r"data\s+governance|gobierno\s+de\s+datos|datos\s+maestros|\brpa\b|apps\s+script|\bapis?\b|pcba|gemelo\s+digital|digital\s+twin|"
+    r"geof[ií]sic|sismolog|meteorolog|oceanograf|hidrolog|emc\b|emi\b|compatibilidad\s+electromagn|tribolog|confiabilidad|an[aá]lisis\s+de\s+fallas|"
+    r"biomec[aá]nic|neuroingenier|reolog|iluminaci[oó]n|colorimetr|operations\s+intern|"
     r"engineer|physics|scien(?!ces?\s+(?:forensic|social))|developer|software\s+development|infraestructura|infrastructure|hardware|research|electrical|mechanical|"
     r"r&d|automation|robotics|optics|photonics|semiconductor|quantum|cu[aá]ntic|radiation|cybersecurity)",
     re.IGNORECASE,

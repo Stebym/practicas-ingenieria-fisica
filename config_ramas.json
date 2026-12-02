@@ -34,7 +34,9 @@
         "riesgo financiero", "riesgo cuantitativo", "riesgo de mercado", "riesgo de credito",
         "openfoam", "hpc", "gpu", "cuda", "computacion cientifica", "computación científica",
         "simulacion multifisica", "simulación multifísica", "modelado matematico", "modelado matemático",
-        "consultoria tecnologica", "consultoría tecnológica", "vigilancia tecnologica", "patentes", "propiedad intelectual"
+        "consultoria tecnologica", "consultoría tecnológica", "vigilancia tecnologica", "patentes", "propiedad intelectual",
+        "data governance", "gobierno de datos", "datos maestros", "apps script", "api", "apis", "gemelo digital", "digital twin",
+        "motores fisicos", "ray tracing", "sistemas complejos", "teoria de redes", "bi", "looker studio"
       ],
       "palabras_clave_carreras_afines": ["matematicas", "ingenieria de sistemas", "ciencia de datos", "data science", "actuaria"],
       "carreras_mencionadas": ["ingenieria fisica", "matematicas", "sistemas", "estadistica", "fisica", "ingenieria de sistemas", "ciencia de datos", "data science", "actuaria"],
@@ -95,7 +97,9 @@
         "lazos de control", "telemetria", "mantenimiento predictivo", "vibraciones", "termografia", "cobots", "robotica industrial",
         "acustica", "acústica", "control de ruido", "analisis de vibraciones", "ultrasonido industrial",
         "adquisicion de datos", "procesamiento de senales", "filtrado de senales",
-        "aeroespacial", "aeronautica", "aerodinamica", "radar", "radares", "lidar", "drones", "uav", "navegacion", "giroscopio", "acelerometro", "propulsion", "defensa", "prototipos"
+        "aeroespacial", "aeronautica", "aerodinamica", "radar", "radares", "lidar", "drones", "uav", "navegacion", "giroscopio", "acelerometro", "propulsion", "defensa", "prototipos",
+        "pcba", "emc", "emi", "compatibilidad electromagnetica", "confiabilidad", "analisis de fallas", "tribologia",
+        "geofisica", "sismologia", "meteorologia", "oceanografia", "sonar", "biomecanica", "neuroingenieria", "agrofísica", "electroquimica"
       ],
       "palabras_clave_carreras_afines": ["ingenieria de control", "ingenieria electronica", "ingenieria mecatronica", "ingenieria electromecanica"],
       "carreras_mencionadas": ["ingenieria fisica", "ingenieria electronica", "ingenieria de control", "ingenieria mecatronica", "ingenieria electromecanica"],

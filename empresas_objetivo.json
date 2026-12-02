@@ -854,5 +854,161 @@
  {
   "empresa": "Servicio Geológico Colombiano",
   "sector": "Física aplicada, metrología, ensayos y salud"
+ },
+ {
+  "empresa": "Hatch",
+  "sector": "Energía, infraestructura y servicios públicos"
+ },
+ {
+  "empresa": "SLB",
+  "sector": "Energía, infraestructura y servicios públicos"
+ },
+ {
+  "empresa": "Ziklo Solar",
+  "sector": "Energía, infraestructura y servicios públicos"
+ },
+ {
+  "empresa": "Zijin Continental Gold",
+  "sector": "Materiales, química y manufactura avanzada"
+ },
+ {
+  "empresa": "Weir",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "COTECMAR",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "Productronika",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "Colcircuitos",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "Bixtia",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "Robotpack",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "Universal Pack",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "LE Robotics",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "Equisol",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "SIOT",
+  "sector": "Automatización, electrónica e instrumentación"
+ },
+ {
+  "empresa": "Cryogas",
+  "sector": "Materiales, química y manufactura avanzada"
+ },
+ {
+  "empresa": "Colombina",
+  "sector": "Materiales, química y manufactura avanzada"
+ },
+ {
+  "empresa": "Grupo BIOS",
+  "sector": "Materiales, química y manufactura avanzada"
+ },
+ {
+  "empresa": "Leonisa",
+  "sector": "Materiales, química y manufactura avanzada"
+ },
+ {
+  "empresa": "Offcorss",
+  "sector": "Materiales, química y manufactura avanzada"
+ },
+ {
+  "empresa": "Keyrus",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Viamericas",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Sezzle",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "PRGX",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "FactorIT",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "NielsenIQ",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Appgate",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Redeban",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "VASS",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Red Hat",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Hewlett Packard Enterprise",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Iron Mountain",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Comfama",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Comfenalco",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Compensar",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Mibanco",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Eficacia",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "UPS",
+  "sector": "Analítica de datos, software y TI"
+ },
+ {
+  "empresa": "Pfizer",
+  "sector": "Física aplicada, metrología, ensayos y salud"
+ },
+ {
+  "empresa": "Zimmer Biomet",
+  "sector": "Física aplicada, metrología, ensayos y salud"
  }
 ]

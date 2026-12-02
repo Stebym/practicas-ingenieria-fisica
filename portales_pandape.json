@@ -1,8 +1,15 @@
 [
   {"empresa": "Antioquia Gold", "slug": "antioquiagold", "ubicacion": "Medellín / Nordeste, Antioquia"},
   {"empresa": "Comfama", "slug": "comfama", "ubicacion": "Medellín, Antioquia"},
+  {"empresa": "Comfenalco Antioquia", "slug": "comfenalcoantioquia", "ubicacion": "Medellín, Antioquia"},
+  {"empresa": "Coordinadora Mercantil", "slug": "coordinadora", "ubicacion": "Medellín, Antioquia"},
   {"empresa": "Grupo BIOS", "slug": "bios", "ubicacion": "Envigado / Antioquia"},
   {"empresa": "TCC", "slug": "tcc", "ubicacion": "Medellín, Antioquia"},
   {"empresa": "Cueros Vélez", "slug": "velez", "ubicacion": "Medellín / Amagá, Antioquia"},
-  {"empresa": "Emtelco", "slug": "emtelco", "ubicacion": "Medellín, Antioquia"}
+  {"empresa": "Emtelco", "slug": "emtelco", "ubicacion": "Medellín, Antioquia"},
+  {"empresa": "Bold", "slug": "bold", "ubicacion": "Colombia"},
+  {"empresa": "Casa Luker", "slug": "casaluker", "ubicacion": "Colombia"},
+  {"empresa": "Fanalca", "slug": "fanalca", "ubicacion": "Colombia"},
+  {"empresa": "Grupo Vitro", "slug": "vitro", "ubicacion": "Colombia"},
+  {"empresa": "Challenger", "slug": "challenger", "ubicacion": "Colombia"}
 ]

@@ -4,9 +4,9 @@ BOT DE RASTREO DE PRÁCTICAS - INGENIERÍA FÍSICA (UNAL MEDELLÍN) · PORTAL IP
 Autor: Jimmy Stebym Rosero Barrera <jiroserob@unal.edu.co>
 Licencia: PolyForm Noncommercial 1.0.0 con descargo de responsabilidad (ver LICENSE)
 =============================================================================
-Rastrea prácticas en LinkedIn, Magneto365, Computrabajo, ElEmpleo, FirstJob,
-portales corporativos y búsqueda web, y las prioriza según el pénsum de
-Ingeniería Física UNAL.
+Rastrea prácticas en LinkedIn, Magneto365, Computrabajo, ElEmpleo, Pandapé,
+Workday, SmartRecruiters, GetOnBoard, Greenhouse, RSS universitarios y búsqueda
+web, y las prioriza según el pénsum de Ingeniería Física UNAL.
 Alcance: Antioquia con cualquier modalidad; fuera de Antioquia (resto de
 Colombia) solo remoto o híbrido.
 Salida: vacantes_practicas.json y vacantes_practicas.csv (la página la arma
@@ -109,13 +109,27 @@ REMOTE_COLOMBIA_QUERIES = [
     "practicante ingenieria remoto",
     "practicante ingenieria hibrido",
     "practicante datos remoto",
+    "practicante inteligencia artificial remoto",
+    "practicante cloud remoto",
+    "practicante rpa remoto",
+    "practicante data governance Colombia",
     "practicante ciberseguridad remoto",
     "practicante analitica hibrido",
     "practicante desarrollo python remoto",
     "practicante ingenieria fisica",
     "practicante fisica",
+    "practicante actuaria Colombia",
+    "practicante riesgos remoto",
+    "practicante energia solar Colombia",
+    "practicante biomedica Colombia",
+    "practicante mineria petroleo Colombia",
     "pasantia remota ingenieria",
     "intern remote Colombia",
+    "intern data Colombia",
+    "intern software Colombia",
+    "intern engineering Colombia",
+    "intern cybersecurity Colombia",
+    "intern operations Colombia",
     "practicante teletrabajo",
     "practicante automatizacion plc remoto",
 ]
@@ -129,6 +143,12 @@ WEB_SEARCH_QUERIES = [
     ("practicante electromecánica PLC Medellín", "LOCAL"),
     ("practicante automatización industrial PLC SCADA Antioquia", "LOCAL"),
     ("practicante datos simulación ingeniería Antioquia afines", "LOCAL"),
+    ("practicante ciencia de datos IA Python Medellín", "LOCAL"),
+    ("practicante ciberseguridad seguridad información Medellín", "LOCAL"),
+    ("practicante robótica IoT sistemas embebidos Medellín", "LOCAL"),
+    ("practicante confiabilidad mantenimiento ingeniería Antioquia", "LOCAL"),
+    ("practicante actuaría riesgos cuantitativos Medellín", "LOCAL"),
+    ("practicante propiedad intelectual vigilancia tecnológica Medellín", "LOCAL"),
     ("practicante física médica radioterapia dosimetría Medellín", "LOCAL"),
     ("practicante ingeniería biomédica hospital clínica Medellín", "LOCAL"),
     ("practicante laboratorio materiales ensayos metrología Medellín", "LOCAL"),
@@ -147,7 +167,7 @@ OUTPUT_CSV = os.path.join(BASE_DIR, "vacantes_practicas.csv")
 OUTPUT_JSON = os.path.join(BASE_DIR, "vacantes_practicas.json")
 HISTORIAL_DETECCIONES_PATH = os.path.join(BASE_DIR, "historial_detecciones.json")
 
-SEARCH_QUERIES = [
+SEARCH_QUERIES = list(dict.fromkeys([
     # Tronco común y perfil UNAL Ingeniería Física (todas las variantes posibles)
     "practicante ingenieria fisica",
     "practicante fisica",
@@ -158,14 +178,24 @@ SEARCH_QUERIES = [
     "laboratorio fisica",
     "modelado fisico",
     "intern engineering medellin",
+    "data intern medellin",
+    "software intern medellin",
+    "operations intern medellin",
+    "cybersecurity intern medellin",
     "practicante investigacion i+d",
-    # Análisis de Datos, IA y Simulaciones
+    # Análisis de Datos, IA, RPA, Cloud, Riesgos y Simulaciones
     "practicante datos",
     "practicante analitica",
+    "practicante data governance",
+    "practicante datos maestros",
+    "practicante power bi",
+    "practicante rpa",
+    "practicante cloud",
     "practicante inteligencia artificial",
     "practicante python",
     "practicante machine learning",
     "practicante simulacion",
+    "practicante gemelos digitales",
     "practicante modelado cuantitativo",
     "practicante riesgos datos",
     "practicante ciberseguridad",
@@ -176,6 +206,9 @@ SEARCH_QUERIES = [
     "practicante robotica",
     "practicante mineria",
     "practicante petroleo",
+    "practicante geofisica",
+    "practicante meteorologia",
+    "practicante confiabilidad",
     "practicante procesos ingenieria",
     "practicante proyectos ingenieria",
     "practicante actuaria",
@@ -208,6 +241,7 @@ SEARCH_QUERIES = [
     "practicante fisica medica",
     # Óptica y Visión Artificial
     "practicante optica",
+    "practicante optica fotonica",
     "practicante vision artificial",
     # Ciencia de Materiales y Nanotecnología
     "practicante materiales",
@@ -228,7 +262,7 @@ SEARCH_QUERIES = [
     "engineering internship student",
     "engineering co-op student",
     *CARRERAS_ESPEJO_QUERIES,
-]
+]))
 
 EXCLUDED_ROLES = [
     r"\brecepcionista\b",
@@ -339,11 +373,13 @@ TITULO_DATOS_O_ING_RE = re.compile(
 
 # Avisos exclusivos para nivel técnico o tecnólogo (SENA) que no incluyen nivel profesional/universitario ni ingeniería.
 SOLO_TECNICO_TECNOLOGO_RE = re.compile(
-    r"\b(?:aprendiz\s+sena|cuota\s+sena|t[eé]cnic[oa]s?\s+laboral(?:es)?|"
+    r"\b(?:aprendiz\s+sena|cuota\s+sena|aprendiz\s+t[eé]cnic[oa]|t[eé]cnic[oa]s?\s+laboral(?:es)?|"
     r"t[eé]cnic[oa]s?\s+o\s+tecn[oó]log[oa]s?|t[eé]cnic[oa]s?\s*/\s*tecn[oó]log[oa]s?|"
     r"t[eé]cnica\s+o\s+tecnolog[ií]a|t[eé]cnicas?\s+o\s+tecnolog[ií]as?|tecnolog[ií]a\s+en|"
+    r"(?:estudios?|programas?|formaci[oó]n)\s+t[eé]cnic[oa]s?\s+o\s+tecnol[oó]gic[oa]s?|"
     r"estudiantes?\s+(?:de\s+)?t[eé]cnic[oa]s?|estudiantes?\s+(?:de\s+)?tecnolog[ií]a|"
-    r"formaci[oó]n\s+t[eé]cnica\s+o\s+tecnol[oó]gica|etapa\s+lectiva\s+y\s+productiva|etapa\s+lectiva\b|"
+    r"etapa\s+lectiva\s+y\s+productiva|etapa\s+lectiva\b|"
+    r"nivel\s+de\s+estudio\s*:?\s*t[eé]cnic[oa]s?\b|"
     r"nivel\s+de\s+educaci[oó]n:\s*t[eé]cnic|nivel\s+de\s+educaci[oó]n:\s*tecn[oó]log[oa](?!\s+hasta\s+profesional))\b",
     re.IGNORECASE,
 )
@@ -354,11 +390,12 @@ SOLO_TECNICO_TITULO_RE = re.compile(
 # No usar bare "universidad" porque Computrabajo imprime "Educación mínima: Universidad / Carrera técnica"
 # incluso en ofertas 100% técnicas/SENA.
 COMPUTRABAJO_BOILERPLATE_RE = re.compile(
-    r"Requerimientos\s+Educaci[oó]n\s+m[ií]nima:\s*Universidad\s*/\s*Carrera\s+t[eé]cnica",
+    r"Requerimientos\s+Educaci[oó]n\s+m[ií]nima:\s*Universidad\s*/\s*Carrera\s+t[eé]cn(?:ica|ol[oó]gica)",
     re.IGNORECASE,
 )
 NIVEL_UNIVERSITARIO_RE = re.compile(
-    r"\b(?:universitari[oa]s?|pregrado|carrera\s+profesional|formaci[oó]n\s+profesional|"
+    r"\b(?:universitari[oa]s?|pregrado|(?<!tu\s)(?<!su\s)carrera\s+profesional|"
+    r"formaci[oó]n\s+profesional(?!\s+en\s+(?:una?|el|la|nuestra)\s+(?:multinacional|empresa|compa[nñ][ií]a|organizaci[oó]n))|"
     r"programas?\s+profesional(?:es)?|estudiantes?\s+profesional(?:es)?|practicantes?\s+profesional(?:es)?|"
     r"profesionales?,?\s+t[eé]cnicos|t[eé]cnic[oa]s?,?\s+tecn[oó]log[oa]s?\s+o\s+(?:profesional(?:es)?|universitari[oa]s?|pregrado)|"
     r"t[eé]cnica,?\s+tecnol[oó]gica\s+o\s+(?:profesional|pregrado|universitaria)|hasta\s+profesional|"
@@ -434,6 +471,14 @@ def title_is_out_of_profile(title, descripcion=None, company=None):
     if is_sena_or_tech_only(title, descripcion):
         return True
     if re.search(r"mantenimiento\s+de\s+(?:equipos\s+de\s+)?c[oó]mputo|mantenimiento\s+de\s+computadores|ensamble\s+y\s+mantenimiento|mesa\s+de\s+ayuda|help\s*desk", title, re.IGNORECASE):
+        return True
+    # Descartar soporte técnico PC / mesa de ayuda nivel 1 escondidos bajo "Aprendiz de Sistemas" o "Soporte TI".
+    if descripcion and re.search(
+        r"mesa\s+de\s+ayuda|help\s*desk|equipos\s+de\s+c[oó]mputo\s+e\s+impresoras|"
+        r"soporte\s+t[eé]cnico,?\s+mantenimiento\s+de\s+equipos",
+        str(descripcion),
+        re.IGNORECASE,
+    ) and not re.search(r"\b(?:ingenier[ií]a|desarrollo\s+de\s+software|ciencia\s+de\s+datos|ciberseguridad|automatizaci[oó]n|electr[oó]nica)\b", title, re.IGNORECASE):
         return True
     if re.search(r"\bsoporte\s+t[eé]cnico\b", title, re.IGNORECASE) and not re.search(r"\bingenier[ií]a\b", title, re.IGNORECASE):
         return True
@@ -588,11 +633,19 @@ PRIORIDAD_FUENTE = ("magneto", "computrabajo", "elempleo", "portal corporativo",
 TITULO_RELLENO_DUP = {
     "de", "del", "en", "y", "o", "para", "la", "el", "los", "las", "a",
     "medellin", "antioquia", "envigado", "sabaneta", "itagui", "bello", "rionegro", "bogota", "colombia",
-    "2026", "2027", "i", "ii",
+    "2026", "2027", "i", "ii", "1", "2", "adc", "remote", "remoto",
+}
+ABURRA_CIUDADES_DUP = {
+    "medellin", "envigado", "itagui", "sabaneta", "bello", "caldas",
+    "la estrella", "copacabana", "girardota", "barbosa", "antioquia",
+}
+BOGOTA_CIUDADES_DUP = {
+    "bogota", "bogota d c", "fontibon", "chapinero", "usaquen", "suba",
+    "chia", "soacha", "cota", "colombia",
 }
 
 def clave_duplicado(job):
-    """Clave (título, empresa, ciudad) para reconocer el mismo aviso en varios portales."""
+    """Clave (título, empresa, zona) para reconocer el mismo aviso en varios portales."""
     def tokens(value):
         return [t for t in re.split(r"[^a-z0-9]+", normalize_match_text(value)) if t]
     empresa_raw = normalize_match_text(job.get("empresa"))
@@ -601,10 +654,16 @@ def clave_duplicado(job):
     empresa = [t for t in tokens(empresa_raw) if t not in EMPRESA_RELLENO]
     # Quitar conectores, ciudades y años sueltos para fusionar avisos gemelos entre portales.
     titulo = [t for t in tokens(job.get("titulo")) if t not in TITULO_RELLENO_DUP and not (t.isdigit() and len(t) == 1)]
-    ciudad = tokens(str(job.get("ubicacion") or "").split(",")[0].split("·")[0])
+    ciudad_raw = " ".join(tokens(str(job.get("ubicacion") or "").split(",")[0].split("·")[0]))
+    if ciudad_raw in ABURRA_CIUDADES_DUP:
+        zona = "aburra"
+    elif ciudad_raw in BOGOTA_CIUDADES_DUP:
+        zona = "bogota_co"
+    else:
+        zona = ciudad_raw
     if not empresa or not titulo:
         return None
-    return (" ".join(titulo), empresa[0], " ".join(ciudad))
+    return (" ".join(titulo), empresa[0], zona)
 
 def deduplicate_across_sources(jobs):
     """Deja una sola tarjeta por aviso cuando varios portales publican la misma práctica."""
@@ -900,9 +959,9 @@ def scrape_linkedin_query(query, location="Antioquia, Colombia", pages=1, requir
                     pass
 
             job = {
-                "titulo": title,
-                "empresa": company,
-                "ubicacion": loc,
+                "titulo": re.sub(r"\s+", " ", title).strip(),
+                "empresa": re.sub(r"\s+", " ", company).strip(),
+                "ubicacion": re.sub(r"\s+", " ", loc).strip(),
                 "url": link,
                 "fecha_publicacion": iso_date or pub_date,
                 "fuente": "LinkedIn Jobs",
@@ -1274,6 +1333,9 @@ GREENHOUSE_BOARDS = [
     ("gitlab", "GitLab"),
     ("canonical", "Canonical"),
     ("vercel", "Vercel"),
+    ("twilio", "Twilio"),
+    ("datadog", "Datadog"),
+    ("clara", "Clara"),
 ]
 
 def scrape_greenhouse_board(board_tuple):
@@ -1321,6 +1383,9 @@ SMARTRECRUITERS_COMPANIES = [
     ("AveryDennison", "Avery Dennison"),
     ("Sutherland", "Sutherland"),
     ("Continental", "Continental"),
+    ("NielsenIQ", "NielsenIQ"),
+    ("Experian", "Experian"),
+    ("Endava", "Endava"),
 ]
 
 def scrape_smartrecruiters_company(comp_tuple):
@@ -1472,7 +1537,7 @@ WORKDAY_BUSQUEDAS = [
 ]
 
 def scrape_pandape_portal(portal):
-    """Prácticas publicadas directamente en portales corporativos Pandapé de empresas de Antioquia."""
+    """Prácticas publicadas directamente en portales corporativos Pandapé de empresas de Antioquia y Colombia."""
     slug = portal.get("slug", "").strip()
     empresa = portal.get("empresa", "").strip()
     if not slug or not empresa:
@@ -1489,13 +1554,15 @@ def scrape_pandape_portal(portal):
                 raw_t = unescape(m.group(3)).strip()
                 if not raw_t or PRACTICE_RE.search(raw_t):
                     detail_ids.add(oid)
-            if suffix == "/":
-                for oid in re.findall(r"/Detail/(\d+)", r.text)[:25]:
-                    detail_ids.add(oid)
+            # Algunas plantillas Pandapé anidan etiquetas <span>/<h2> dentro de <a href="/Detail/...">
+            # por lo que la expresión anterior no captura el texto. Respaldar siempre con el ID.
+            for oid in re.findall(r"/Detail/(\d+)", r.text)[:20]:
+                detail_ids.add(oid)
         except Exception:
             continue
     results = []
-    for oid in list(detail_ids)[:20]:
+    default_loc = portal.get("ubicacion", "Colombia")
+    for oid in list(detail_ids)[:25]:
         url = f"{base}/Detail/{oid}"
         try:
             r = requests.get(url, headers=HEADERS, timeout=8)
@@ -1508,7 +1575,7 @@ def scrape_pandape_portal(portal):
             job = {
                 "titulo": title,
                 "empresa": empresa,
-                "ubicacion": portal.get("ubicacion", "Medellín, Antioquia"),
+                "ubicacion": default_loc,
                 "url": url,
                 "fecha_publicacion": "Reciente",
                 "fuente": f"Portal corporativo {empresa} (Pandapé)",
@@ -1516,6 +1583,9 @@ def scrape_pandape_portal(portal):
             desc = extract_page_description(r.text, job=job)
             if desc:
                 job["descripcion_fuente"] = desc
+            loc_final = str(job.get("ubicacion") or "")
+            if not LOCAL_LOCATION_RE.search(loc_final):
+                job["search_scope"] = "COLOMBIA"
             results.append(job)
         except Exception:
             continue
@@ -1620,6 +1690,10 @@ def scrape_web_query(query, search_scope="LOCAL"):
 
 def classify_and_score_job(job, config_ramas):
     """Calcula el Score de Afinidad con el Pénsum UNAL con priorización y filtrado de roles no técnicos."""
+    if job.get("titulo"):
+        job["titulo"] = re.sub(r"\s+", " ", str(job["titulo"])).strip()
+    if job.get("empresa"):
+        job["empresa"] = re.sub(r"\s+", " ", str(job["empresa"])).strip()
     title_lower = job.get("titulo", "").lower()
     company_lower = job.get("empresa", "").lower()
     # El "perfil sugerido" que arma este bot ("Ingeniería Física, ... o afines")
@@ -1894,6 +1968,24 @@ def extract_page_description(page_html, job=None):
                                 pass
                     if str(item.get("jobLocationType") or "").upper() == "TELECOMMUTE" and not job.get("modalidad"):
                         job["modalidad"] = "Remoto"
+                    raw_loc = item.get("jobLocation")
+                    loc_items = raw_loc if isinstance(raw_loc, list) else ([raw_loc] if isinstance(raw_loc, dict) else [])
+                    for li in loc_items:
+                        addr = li.get("address") if isinstance(li, dict) else None
+                        if isinstance(addr, dict):
+                            parts = [
+                                str(addr.get(k) or "").strip()
+                                for k in ("addressLocality", "addressRegion")
+                                if str(addr.get(k) or "").strip()
+                            ]
+                            if parts:
+                                resolved_loc = ", ".join(dict.fromkeys(parts))
+                                cur_loc = str(job.get("ubicacion") or "").strip().lower()
+                                if not cur_loc or cur_loc in ("colombia", "ubicación por confirmar", "ubicacion por confirmar") or (
+                                    "pandapé" in str(job.get("fuente") or "").lower()
+                                ):
+                                    job["ubicacion"] = resolved_loc
+                                break
     if not desc_found:
         anchor = DESCRIPTION_ANCHOR_RE.search(page_html)
         if anchor:
@@ -2194,38 +2286,73 @@ def main():
     target_companies = load_target_companies()
 
     # 2. Computrabajo Antioquia (2 páginas por búsqueda, en paralelo)
-    computrabajo_queries = [
+    computrabajo_queries = list(dict.fromkeys([
+        # Base universitaria e ingeniería general
         "practicante universitario",
         "practicante ingenieria",
         "practicante ingenieria fisica",
-        "practicante electronica",
-        "practicante automatizacion",
-        "practicante datos",
-        "practicante ciberseguridad",
-        "practicante software",
-        "practicante electromecanico",
-        "practicante instrumentacion",
-        "practicante metrologia",
         "practicante fisica",
-        "practicante mecatronica",
-        "practicante electrica",
-        "practicante mecanica",
-        "practicante biomedica",
-        "practicante energia solar",
-        "practicante materiales",
-        "practicante laboratorio",
-        "practicante proyectos",
         "estudiante en practica",
         "aprendiz universitario",
         "practica profesional",
-        *CARRERAS_ESPEJO_QUERIES,
-    ]
+        # Electrónica, Control, Automatización, Electromecánica, Energía y Telecom
+        "practicante electronica",
+        "practicante automatizacion",
+        "practicante electromecanico",
+        "practicante instrumentacion",
+        "practicante metrologia",
+        "practicante mecatronica",
+        "practicante electrica",
+        "practicante mecanica",
+        "practicante mantenimiento",
+        "practicante energia",
+        "practicante energia solar",
+        "practicante robotica",
+        "practicante iot",
+        "practicante embebidos",
+        "practicante telecomunicaciones",
+        # Datos, IA, RPA, Cloud, Software, Ciberseguridad y Finanzas Cuantitativas
+        "practicante datos",
+        "practicante analitica",
+        "practicante power bi",
+        "practicante rpa",
+        "practicante data governance",
+        "practicante software",
+        "practicante desarrollo",
+        "practicante python",
+        "practicante cloud",
+        "practicante inteligencia artificial",
+        "practicante ciberseguridad",
+        "practicante seguridad de la informacion",
+        "practicante riesgos",
+        "practicante actuaria",
+        # Materiales, Biomédica, Procesos, Operaciones, Calidad, Confiabilidad y Nichos
+        "practicante biomedica",
+        "practicante materiales",
+        "practicante laboratorio",
+        "practicante quimica",
+        "practicante procesos",
+        "practicante operaciones",
+        "practicante produccion",
+        "practicante calidad",
+        "practicante confiabilidad",
+        "practicante proyectos",
+        "practicante innovacion",
+        "practicante mineria",
+        "practicante ambiental",
+        "practicante geofisica",
+        "practicante acustica",
+        "practicante industrial",
+        "practicante sistemas",
+        "practicante estadistica",
+        "practicante matematicas",
+    ]))
     print(f"\n[*] Rastreando Computrabajo Antioquia ({len(computrabajo_queries)} búsquedas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         for q_ct, jobs in zip(computrabajo_queries, executor.map(scrape_computrabajo_query, computrabajo_queries)):
             add_jobs(jobs, f"Computrabajo '{q_ct}'")
 
-    computrabajo_nacional_queries = [
+    computrabajo_nacional_queries = list(dict.fromkeys([
         "practicante ingenieria fisica",
         "practicante fisica",
         "practicante ciberseguridad",
@@ -2233,20 +2360,50 @@ def main():
         "practicante remoto",
         "practicante hibrido",
         "practicante datos remoto",
+        "practicante ciencia de datos",
+        "practicante analitica",
+        "practicante inteligencia artificial",
+        "practicante software remoto",
+        "practicante cloud",
+        "practicante power bi",
+        "practicante rpa",
+        "practicante riesgos",
+        "practicante actuaria",
         "practicante automatizacion remoto",
-    ]
+        "practicante electronica",
+        "practicante biomedica",
+        "practicante energia solar",
+        "practicante mineria",
+        "practicante petroleo",
+    ]))
     print(f"\n[*] Rastreando Computrabajo Colombia Remoto/Híbrido ({len(computrabajo_nacional_queries)} búsquedas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         ct_nac_futs = [executor.submit(scrape_computrabajo_query, q, 2, "nacional") for q in computrabajo_nacional_queries]
         for q_ct, fut in zip(computrabajo_nacional_queries, ct_nac_futs):
             add_jobs(fut.result(), f"Computrabajo Nacional '{q_ct}'")
 
-    # 3. Magneto365 (API pública): búsquedas dedicadas a Medellín/Antioquia + ramas de Ingeniería Física
-    # para que las vacantes de Antioquia no queden enterradas detrás de Bogotá.
-    magneto_queries = [
+    # 3. Magneto365 (API pública): búsquedas dedicadas a Antioquia, Medellín y municipios del
+    # Valle de Aburrá + Oriente + todas las ramas de Ingeniería Física para no perder cupos con Bogotá.
+    magneto_queries = list(dict.fromkeys([
+        # Cobertura regional 100% Antioquia y municipios industriales
+        "practicante antioquia",
+        "practicante ingenieria antioquia",
+        "practicante datos antioquia",
+        "practicante automatizacion antioquia",
+        "practicante mantenimiento antioquia",
+        "practicante energia antioquia",
+        "practicante calidad antioquia",
+        "practicante procesos antioquia",
+        "practicante operaciones antioquia",
+        "practicante mineria antioquia",
         "practicante universitario medellin",
         "practicante ingenieria medellin",
         "practicante datos medellin",
+        "practicante analitica medellin",
+        "practicante power bi medellin",
+        "practicante inteligencia artificial medellin",
+        "practicante cloud medellin",
+        "practicante ciberseguridad medellin",
         "practicante sistemas medellin",
         "practicante software medellin",
         "practicante electronica medellin",
@@ -2254,20 +2411,44 @@ def main():
         "practicante automatizacion medellin",
         "practicante mecatronica medellin",
         "practicante mecanica medellin",
+        "practicante mantenimiento medellin",
+        "practicante procesos medellin",
+        "practicante operaciones medellin",
+        "practicante calidad medellin",
         "practicante energia medellin",
         "practicante biomedica medellin",
         "practicante fisica medellin",
-        "practicante ciberseguridad",
-        "practicante seguridad de la informacion",
         "practicante materiales medellin",
+        "practicante laboratorio medellin",
         "practicante proyectos medellin",
+        "practicante innovacion medellin",
+        "practicante investigacion medellin",
+        "practicante telecomunicaciones medellin",
+        "practicante iot medellin",
+        "practicante robotica medellin",
+        "practicante riesgos medellin",
+        "practicante actuaria medellin",
+        "practicante ambiental medellin",
         "practicante 2027 medellin",
         "practicante envigado",
         "practicante itagui",
         "practicante sabaneta",
         "practicante rionegro",
+        "practicante bello",
+        "practicante copacabana",
+        "practicante guarne",
+        "practicante la estrella",
+        "practicante girardota",
+        "practicante caldas antioquia",
+        # Especialidades y pilares de Ingeniería Física (Colombia + Remoto/Híbrido)
         "practicante ingenieria fisica",
         "practicante fisica",
+        "practicante ciberseguridad",
+        "practicante seguridad de la informacion",
+        "practicante datos maestros",
+        "practicante gobierno de datos",
+        "practicante rpa",
+        "practicante confiabilidad",
         "practicante electronica",
         "practicante automatizacion plc scada",
         "practicante instrumentacion",
@@ -2297,7 +2478,7 @@ def main():
         "trainee ingenieria",
         "pasantia ingenieria",
         "practicas universitarias 2027-1",
-    ]
+    ]))
     print(f"\n[*] Rastreando Magneto365 en tiempo real ({len(magneto_queries)} búsquedas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         for q_mag, jobs in zip(magneto_queries, executor.map(scrape_magneto_query, magneto_queries)):
@@ -2313,43 +2494,68 @@ def main():
                 pass
 
     # 4. ElEmpleo.com (rutas SEO oficiales /trabajo-{slug}/medellin y /antioquia)
-    elempleo_queries = [
+    elempleo_queries = list(dict.fromkeys([
         "practicante ingenieria",
         "practicante universitario",
         "practicante electronica",
         "practicante automatizacion",
         "practicante datos",
+        "practicante analitica",
+        "practicante power bi",
         "practicante software",
         "practicante ciberseguridad",
         "practicante fisica",
         "practicante mecatronica",
         "practicante electrica",
         "practicante mecanica",
+        "practicante mantenimiento",
+        "practicante procesos",
+        "practicante operaciones",
+        "practicante produccion",
+        "practicante calidad",
+        "practicante proyectos",
         "practicante biomedica",
         "practicante energia",
         "practicante instrumentacion",
+        "practicante metrologia",
         "practicante materiales",
+        "practicante laboratorio",
+        "practicante quimica",
+        "practicante riesgos",
+        "practicante telecomunicaciones",
+        "practicante robotica",
+        "practicante innovacion",
+        "practicante mineria",
         "aprendiz universitario",
-    ]
+    ]))
     print(f"\n[*] Rastreando ElEmpleo.com Medellín y Antioquia ({len(elempleo_queries)} búsquedas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         for q_ee, jobs in zip(elempleo_queries, executor.map(scrape_elempleo_query, elempleo_queries)):
             add_jobs(jobs, f"ElEmpleo Medellín '{q_ee}'")
-        ee_ant_futs = [executor.submit(scrape_elempleo_query, q, "antioquia", 1) for q in elempleo_queries[:10]]
-        for q_ee, fut in zip(elempleo_queries[:10], ee_ant_futs):
+        ee_ant_futs = [executor.submit(scrape_elempleo_query, q, "antioquia", 1) for q in elempleo_queries[:16]]
+        for q_ee, fut in zip(elempleo_queries[:16], ee_ant_futs):
             add_jobs(fut.result(), f"ElEmpleo Antioquia '{q_ee}'")
 
-    elempleo_nacional_queries = [
+    elempleo_nacional_queries = list(dict.fromkeys([
         "practicante ingenieria fisica",
         "practicante fisica",
         "practicante ciberseguridad",
         "practicante seguridad de la informacion",
         "practicante remoto",
         "practicante datos remoto",
+        "practicante inteligencia artificial",
+        "practicante cloud",
+        "practicante rpa",
+        "practicante actuaria",
         "practicante metrologia",
         "practicante automatizacion",
         "practicante electronica",
-    ]
+        "practicante biomedica",
+        "practicante energia solar",
+        "practicante materiales",
+        "practicante mineria",
+        "practicante petroleo",
+    ]))
     print(f"\n[*] Rastreando ElEmpleo.com Nacional ({len(elempleo_nacional_queries)} búsquedas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         ee_nac_futs = [executor.submit(scrape_elempleo_query, q, "nacional", 1) for q in elempleo_nacional_queries]
@@ -2405,6 +2611,9 @@ def main():
         "aprendiz universitario",
         "semillero practicantes",
         "intern engineering",
+        "intern medellin",
+        "data intern",
+        "software intern",
         "trainee ingenieria",
     ]
     print(f"\n[*] Rastreando LinkedIn Antioquia (consultas paraguas de cobertura total)...")

@@ -931,6 +931,16 @@
   },
   {
     "ano": "2026",
+    "pais": "España",
+    "institucion": "Centro De Estudios Universitarios (Cedeu)",
+    "nombre": "CONVENIO MARCO DE COOPERACIÓN INTERINSTITUCIONAL CENTRO DE ESTUDIOS UNIVERSITARIOS - CEDEU - ADSCRITO A LA UNIVERSIDAD REY JUAN CARLOS Y LA UNIVERSIDAD NACIONAL DE COLOMBIA",
+    "tipo": "Cooperación",
+    "link": "https://drive.google.com/file/d/1jRImJiYg1GyuWXQPvU4UHAw1Z33DH1xX/view?usp=sharing",
+    "area": "Todas Las Áreas",
+    "_sello": "ec1da14eb180"
+  },
+  {
+    "ano": "2026",
     "pais": "Estados Unidos",
     "institucion": "Fulbright Colombia",
     "nombre": "CONVENIO DE COOPERACIÓN ACADÉMICA PROGRAMA FULBRIGHT ENGLISH TEACHING ASSISTANT (ETA)- 2026 - Convenio UNAL Número 141 de 2026.",
@@ -8381,16 +8391,6 @@
   },
   {
     "ano": "2021",
-    "pais": "Ecuador",
-    "institucion": "Universidad Técnica Particular De Loja (Utpl)",
-    "nombre": "ACUERDO DE COOPERACIÓN E INTERCAMBIO ACADÉMICO ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA",
-    "tipo": "Cooperación E Intercambio Académico",
-    "link": "https://drive.google.com/file/d/1DI9mfzdlVwseF3s9iB8tcmZh5--UEMWr/view?usp=sharing",
-    "area": "Todas Las Áreas",
-    "_sello": "7683fed4fdad"
-  },
-  {
-    "ano": "2021",
     "pais": "El Salvador",
     "institucion": "Universidad De Oriente (Univo)",
     "nombre": "ACUERDO DE COOPERACIÓN E INTERCAMBIO ACADÉMICO ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD DE ORIENTE UNIVO (EL SALVADOR)",
@@ -10188,16 +10188,6 @@
     "link": "https://drive.google.com/file/d/1n2HRfdYAlTpUUMgj-Hnu8tS1XKxLF0po/view?usp=sharing",
     "area": "Todas Las Áreas",
     "_sello": "0e50d99bc98f"
-  },
-  {
-    "ano": "2016",
-    "pais": "Ecuador",
-    "institucion": "Pontificia Universidad Católica Del Ecuador",
-    "nombre": "CONVENIO MARCO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA PONTIFICIA UNIVERSIDAD CATÓLICA DEL ECUADOR",
-    "tipo": "Cooperación E Intercambio Académico",
-    "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CI_2016_Universidad_Catolica_del_Ecuador_Ambato_01.pdf",
-    "area": "Todas Las Áreas",
-    "_sello": "31d4e5ce7e38"
   },
   {
     "ano": "2016",

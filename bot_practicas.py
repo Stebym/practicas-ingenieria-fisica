@@ -72,6 +72,7 @@ CARRERAS_ESPEJO_QUERIES = [
     "practicante ingenieria mecatronica afines",
     "practicante ingenieria electrica afines",
     "practicante ingenieria mecanica afines",
+    "practicante ingenieria electromecanica",
     "practicante ingenieria materiales afines",
     "practicante ciencia de datos afines",
     "practicante analitica estadistica matematicas afines",
@@ -79,7 +80,12 @@ CARRERAS_ESPEJO_QUERIES = [
     "practicante instrumentacion metrologia afines",
     "practicante ingenieria biomedica bioingenieria afines",
     "practicante electromecanica",
-    "practicante tecnologo electromecanico",
+    "practicante ciberseguridad",
+    "practicante seguridad de la informacion",
+    "practicante iot embebidos",
+    "practicante hardware firmware",
+    "practicante energia solar fotovoltaica",
+    "practicante robotica",
     "practicante mantenimiento electromecanico",
     "practicante automatizacion plc",
     "practicante instrumentacion plc scada",
@@ -103,6 +109,7 @@ REMOTE_COLOMBIA_QUERIES = [
     "practicante ingenieria remoto",
     "practicante ingenieria hibrido",
     "practicante datos remoto",
+    "practicante ciberseguridad remoto",
     "practicante analitica hibrido",
     "practicante desarrollo python remoto",
     "practicante ingenieria fisica",
@@ -110,7 +117,6 @@ REMOTE_COLOMBIA_QUERIES = [
     "pasantia remota ingenieria",
     "intern remote Colombia",
     "practicante teletrabajo",
-    "practicante electromecanica remoto",
     "practicante automatizacion plc remoto",
 ]
 
@@ -268,31 +274,84 @@ CARRERA_NO_AFIN_RE = re.compile(
 CARRERA_AFIN_RE = re.compile(
     r"\b(?:f[ií]sic|electr[oó]nic|el[eé]ctric|electricidad|mecatr[oó]nic|mec[aá]nic|electromec[aá]nic|automatizaci|"
     r"instrumentaci|control\s+(?:autom|de\s+procesos|industrial|el[eé]ctric|electr[oó]nic)|ingenier[ií]a\s+de\s+control|materiales|metal[uú]rg|metrolog|datos|data\b|anal[ií]tic|estad[ií]stic|matem[aá]tic|"
-    r"biom[eé]dic|bioingenier|telecomunicaci|energ[ií]a|renovable|solar|"
+    r"biom[eé]dic|bioingenier|telecomunicaci|energ[ií]a|renovable|solar|fotovoltaic|"
     r"ciencias(?!\s+(?:agropecuarias|forenses|sociales|pol[ií]ticas|de\s+la\s+salud|econ[oó]micas|del\s+deporte|de\s+la\s+educaci[oó]n))|stem\b|"
     r"todas\s+las\s+ingenier[ií]as|cualquier\s+ingenier[ií]a|python|programaci|software|sotfware|"
     r"desarroll(?:o(?!\s+(?:social|humano|organizacional|comunitario|empresarial|de\s+mercados|para\s+el\s+talento|del?\s+talento|de\s+medios))|ador)|"
-    r"sistemas(?!\s+(?:integrados\s+de\s+gesti[oó]n|de\s+gesti[oó]n))|inform[aá]tica|ciberseguridad|ciberseguirdad|\bti\b|\bit\b|"
+    r"sistemas(?!\s+integrados?\s+de\s+gesti[oó]n|\s+de\s+gesti[oó]n)|inform[aá]tica|ciberseguridad|ciberseguirdad|seguridad\s+de\s+la\s+informaci[oó]n|\bti\b|\bit\b|"
     r"tecnolog[ií]as?\s+de\s+(?:la\s+)?informaci[oó]n|digital\s+tecnolog[ií]a|"
-    r"inteligencia\s+artificial|machine\s+learning|\bia\b|\bai\b|iot\b|embebid|rob[oó]tic|[oó]ptic|"
-    r"l[aá]ser|ingenier[ií]a\s+qu[ií]mica|fisicoqu[ií]mica|nanotecnolog|simulaci|investigaci[oó]n(?!\s+de\s+mercados)|i\+d|innovaci|laboratorio|mantenimiento|"
+    r"inteligencia\s+artificial|machine\s+learning|\bia\b|\bai\b|iot\b|embebid|firmware|rob[oó]tic|[oó]ptic|"
+    r"l[aá]ser|ingenier[ií]a\s+qu[ií]mica|fisicoqu[ií]mica|nanotecnolog|simulaci|investigaci[oó]n(?!\s+de\s+mercados)|i\+d|"
+    r"innovaci[oó]n\s+(?:tecnol[oó]g|cient[ií]fic|industrial|digital)|"
+    r"laboratorio\s+(?:de\s+)?(?:f[ií]sic|materiales|ensayos|metrolog|calibraci|electr[oó]nic|qu[ií]mic|investigaci)|"
+    r"mantenimiento\s+(?:el[eé]ctric|electromec[aá]nic|industrial|predictiv|biom[eé]dic|de\s+planta)|"
     r"engineer|physics|scien(?!ces?\s+(?:forensic|social))|developer|software\s+development|infraestructura|infrastructure|hardware|research|electrical|mechanical|"
-    r"r&d|automation|robotics|optics|photonics|semiconductor|quantum|cu[aá]ntic|radiation)",
+    r"r&d|automation|robotics|optics|photonics|semiconductor|quantum|cu[aá]ntic|radiation|cybersecurity)",
     re.IGNORECASE,
 )
 # Áreas técnicas genéricas: no rescatan un título de otra carrera, pero sí
 # permiten conservar un aviso universitario de ingeniería sin rama específica.
-AREA_TECNICA_RE = re.compile(r"\b(?:ingenier|calidad|procesos|producci[oó]n|proyectos|planta)\b", re.IGNORECASE)
+AREA_TECNICA_RE = re.compile(r"\b(?:ingenier[ií]a|ingenier[oa]s?|procesos\s+industriales|proyectos\s+de\s+ingenier)\b", re.IGNORECASE)
+
+# Títulos que pertenecen inequívocamente a áreas no afines a Ingeniería Física
+# incluso si mencionan "datos", "sistemas", "innovación" o "mantenimiento".
+TITULO_AJENO_ESTRICTO_RE = re.compile(
+    r"\b(?:marketing|mercadeo|gesti[oó]n\s+humana|talento\s+humano|talent\s+acquisition|recruiter|reclutamiento|"
+    r"gesti[oó]n\s+documental|archiv[oí]|sst\b|seguridad\s+y\s+salud\s+en\s+el\s+trabajo|salud\s+ocupacional|"
+    r"sistemas?\s+integrados?\s+de\s+gesti[oó]n|primera\s+infancia|contabilidad|contadur[ií]a|derecho|jur[ií]dic|"
+    r"psicolog[ií]a|hoteler[ií]a|turismo|cocina|gastronom[ií]a|enfermer[ií]a|odontolog[ií]a|veterinari|zootecn|"
+    r"dise[nñ]o\s+de\s+modas|dise[nñ]o\s+gr[aá]fico|licenciatura|lenguas|deportes|actividad\s+f[ií]sica|"
+    r"comunicaci[oó]n\s+social|periodismo|publicidad|administraci[oó]n\s+de\s+empresas|mercaderista|almac[eé]n|bodega)\b",
+    re.IGNORECASE,
+)
 
 # Avisos exclusivos para nivel técnico o tecnólogo (SENA) que no incluyen nivel profesional/universitario ni ingeniería.
 SOLO_TECNICO_TECNOLOGO_RE = re.compile(
-    r"\b(?:t[eé]cnic[oa]s?|tecn[oó]log[oa]s?|t[eé]cnica\s+o\s+tecnolog[ií]a|t[eé]cnicas?\s+o\s+tecnolog[ií]as?|tecnolog[ií]a\s+en)\b",
+    r"\b(?:aprendiz\s+sena|cuota\s+sena|t[eé]cnic[oa]s?\s+laboral(?:es)?|"
+    r"t[eé]cnic[oa]s?\s+o\s+tecn[oó]log[oa]s?|t[eé]cnic[oa]s?\s*/\s*tecn[oó]log[oa]s?|"
+    r"t[eé]cnica\s+o\s+tecnolog[ií]a|t[eé]cnicas?\s+o\s+tecnolog[ií]as?|tecnolog[ií]a\s+en|"
+    r"estudiantes?\s+(?:de\s+)?t[eé]cnic[oa]s?|estudiantes?\s+(?:de\s+)?tecnolog[ií]a|"
+    r"formaci[oó]n\s+t[eé]cnica\s+o\s+tecnol[oó]gica|etapa\s+lectiva\s+y\s+productiva|etapa\s+lectiva\b|"
+    r"nivel\s+de\s+educaci[oó]n:\s*t[eé]cnic|nivel\s+de\s+educaci[oó]n:\s*tecn[oó]log[oa](?!\s+hasta\s+profesional))\b",
+    re.IGNORECASE,
+)
+SOLO_TECNICO_TITULO_RE = re.compile(
+    r"\b(?:sena|t[eé]cnic[oa]s?|tecn[oó]log[oa]s?|t[eé]cnica\s+o\s+tecnolog[ií]a|tecnolog[ií]a\s+en|etapa\s+lectiva)\b",
+    re.IGNORECASE,
+)
+# No usar bare "universidad" porque Computrabajo imprime "Educación mínima: Universidad / Carrera técnica"
+# incluso en ofertas 100% técnicas/SENA.
+COMPUTRABAJO_BOILERPLATE_RE = re.compile(
+    r"Requerimientos\s+Educaci[oó]n\s+m[ií]nima:\s*Universidad\s*/\s*Carrera\s+t[eé]cnica",
     re.IGNORECASE,
 )
 NIVEL_UNIVERSITARIO_RE = re.compile(
-    r"\b(?:profesional(?:es)?|universitari[oa]s?|ingenier[ií]a|ingenier[oa]s?|pregrado|undergraduate|graduate)\b",
+    r"\b(?:universitari[oa]s?|pregrado|carrera\s+profesional|formaci[oó]n\s+profesional|"
+    r"programas?\s+profesional(?:es)?|estudiantes?\s+profesional(?:es)?|practicantes?\s+profesional(?:es)?|"
+    r"profesionales?,?\s+t[eé]cnicos|t[eé]cnic[oa]s?,?\s+tecn[oó]log[oa]s?\s+o\s+(?:profesional(?:es)?|universitari[oa]s?|pregrado)|"
+    r"t[eé]cnica,?\s+tecnol[oó]gica\s+o\s+(?:profesional|pregrado|universitaria)|hasta\s+profesional|"
+    r"estudiantes?\s+(?:activos?\s+)?de\s+ingenier[ií]a|[uú]ltimos?\s+semestres?\s+de\s+ingenier|"
+    r"undergraduate|bachelor|graduate\s+program|university\s+student)\b",
     re.IGNORECASE,
 )
+HOTEL_COMPANY_RE = re.compile(r"\b(?:hotel|hotels|hoteles|hostal|resort)\b", re.IGNORECASE)
+
+def is_sena_or_tech_only(title, descripcion=None):
+    """True si el aviso es exclusivo para aprendices SENA / técnicos / tecnólogos sin pregrado universitario."""
+    title_txt = str(title or "")
+    if SOLO_TECNICO_TITULO_RE.search(title_txt) and not NIVEL_UNIVERSITARIO_RE.search(title_txt) and not re.search(r"\bingenier[ií]a\b", title_txt, re.IGNORECASE):
+        return True
+    if not descripcion:
+        return False
+    desc_clean = COMPUTRABAJO_BOILERPLATE_RE.sub(" ", str(descripcion))
+    has_univ = bool(NIVEL_UNIVERSITARIO_RE.search(f"{title_txt} {desc_clean}"))
+    if re.search(r"educaci[oó]n\s+m[ií]nima:\s*(?:bachillerato|educaci[oó]n\s+b[aá]sica)", desc_clean, re.IGNORECASE) and not has_univ:
+        return True
+    if SOLO_TECNICO_TECNOLOGO_RE.search(desc_clean) and not has_univ:
+        return True
+    if re.search(r"contrato\s+de\s+aprendizaje\s+sena|estudiantes?\s+sena\b", desc_clean, re.IGNORECASE) and not has_univ:
+        return True
+    return False
 
 # Otras carreras técnicas: el aviso entra si, además, nombra una carrera afín
 # ("Practicante de ingeniería industrial, mecatrónica o electrónica").
@@ -325,22 +384,30 @@ FISICA_FALSA_RE = re.compile(
     re.IGNORECASE,
 )
 
-def title_is_out_of_profile(title, descripcion=None):
-    """True si el aviso es ajeno al perfil de Ingeniería Física UNAL.
+def title_is_out_of_profile(title, descripcion=None, company=None):
+    """True si el aviso es ajeno al perfil universitario de Ingeniería Física UNAL.
 
-    Roles no técnicos (administrativo, ventas, comercio exterior, logística de almacén,
-    soporte técnico PC) o exclusivos para técnicos/tecnólogos SENA se descartan desde el título.
-    Si el título menciona una carrera o área afín (ej. 'Gestión Humana y Analítica' o
-    'Ingeniería Industrial, Ciencias de Datos o afines'), se conserva.
+    Roles no técnicos (marketing, gestión humana, SST, archivo, ventas, hotelería,
+    soporte PC básico) o exclusivos para técnicos/tecnólogos SENA se descartan usando
+    tanto el título como la descripción real del aviso.
     """
     if any(re.search(p, title, re.IGNORECASE) for p in EXCLUDED_ROLES):
         return True
     if FISICA_FALSA_RE.search(title):
         return True
-    # Descartar vacantes exclusivas de nivel técnico/tecnólogo SENA que no incluyen universitarios/profesionales.
-    if SOLO_TECNICO_TECNOLOGO_RE.search(title) and not NIVEL_UNIVERSITARIO_RE.search(title):
+    # Descartar hoteles buscando mantenimiento básico o soporte IT no ingenieril.
+    if company and HOTEL_COMPANY_RE.search(str(company)) and not re.search(r"\bingenier[ií]a\b", title, re.IGNORECASE):
         return True
-    if re.search(r"mantenimiento\s+de\s+(?:equipos\s+de\s+)?c[oó]mputo|mantenimiento\s+de\s+computadores|ensamble\s+y\s+mantenimiento", title, re.IGNORECASE):
+    # Descartar vacantes exclusivas de nivel técnico/tecnólogo SENA en título O descripción.
+    if is_sena_or_tech_only(title, descripcion):
+        return True
+    if re.search(r"mantenimiento\s+de\s+(?:equipos\s+de\s+)?c[oó]mputo|mantenimiento\s+de\s+computadores|ensamble\s+y\s+mantenimiento|soporte\s+t[eé]cnico|mesa\s+de\s+ayuda|help\s*desk", title, re.IGNORECASE):
+        return True
+    # Títulos inequívocamente de áreas ajenas (Marketing, Gestión Humana, SST, Archivo, Alimentos puro...)
+    # se descartan ANTES de que palabras sueltas como "datos", "sistemas" o "innovación" los rescaten.
+    if TITULO_AJENO_ESTRICTO_RE.search(title):
+        return True
+    if re.search(r"ingenier[ií]a\s+de\s+alimentos", title, re.IGNORECASE) and not CARRERA_AFIN_EXPLICITA_RE.search(title):
         return True
     if CARRERA_AFIN_RE.search(title):
         return False
@@ -482,6 +549,12 @@ EMPRESA_ANONIMA_RE = re.compile(r"confidencial|por identificar|agencia de empleo
 # Portales cuyo enlace abre sin iniciar sesión van primero al elegir el duplicado que se publica.
 PRIORIDAD_FUENTE = ("magneto", "computrabajo", "elempleo", "portal corporativo", "convocatoria")
 
+TITULO_RELLENO_DUP = {
+    "de", "del", "en", "y", "o", "para", "la", "el", "los", "las", "a",
+    "medellin", "antioquia", "envigado", "sabaneta", "itagui", "bello", "rionegro", "bogota", "colombia",
+    "2026", "2027", "i", "ii",
+}
+
 def clave_duplicado(job):
     """Clave (título, empresa, ciudad) para reconocer el mismo aviso en varios portales."""
     def tokens(value):
@@ -490,8 +563,8 @@ def clave_duplicado(job):
     if not empresa_raw or EMPRESA_ANONIMA_RE.search(empresa_raw):
         return None
     empresa = [t for t in tokens(empresa_raw) if t not in EMPRESA_RELLENO]
-    # LinkedIn agrega contadores sueltos al final ("2027 I 1"): los dígitos solos no cuentan.
-    titulo = [t for t in tokens(job.get("titulo")) if not (t.isdigit() and len(t) == 1)]
+    # Quitar conectores, ciudades y años sueltos para fusionar avisos gemelos entre portales.
+    titulo = [t for t in tokens(job.get("titulo")) if t not in TITULO_RELLENO_DUP and not (t.isdigit() and len(t) == 1)]
     ciudad = tokens(str(job.get("ubicacion") or "").split(",")[0].split("·")[0])
     if not empresa or not titulo:
         return None
@@ -1021,19 +1094,26 @@ def _scrape_magneto_page(query, page):
     except Exception:
         return []
 
-def scrape_elempleo_query(query, scope="medellin", pages=2):
-    """Consulta ofertas de prácticas de ingeniería en ElEmpleo.com para Medellín/Antioquia o nivel nacional."""
+def scrape_elempleo_query(query, scope="medellin", pages=1):
+    """Consulta ofertas de prácticas de ingeniería en ElEmpleo.com usando rutas SEO oficiales /trabajo-{slug}/{ciudad}.
+
+    Importante: NO anexar ?page=1 en la primera página porque ElEmpleo ignora la ruta SEO y devuelve ofertas sin filtrar.
+    """
     results = []
     seen = set()
+    slug = re.sub(r"[^a-z0-9]+", "-", normalize_match_text(query)).strip("-")
+    if not slug:
+        return results
     for page in range(1, pages + 1):
+        suffix = f"/pagina-{page}" if page > 1 else ""
         if scope == "nacional":
-            url = f"https://www.elempleo.com/co/ofertas-empleo/?trabajo={quote(query)}&page={page}"
+            url = f"https://www.elempleo.com/co/ofertas-empleo/trabajo-{slug}{suffix}"
         elif scope == "antioquia":
-            url = f"https://www.elempleo.com/co/ofertas-empleo/antioquia?trabajo={quote(query)}&page={page}"
+            url = f"https://www.elempleo.com/co/ofertas-empleo/trabajo-{slug}/antioquia{suffix}"
         else:
-            url = f"https://www.elempleo.com/co/ofertas-empleo/medellin?trabajo={quote(query)}&page={page}"
+            url = f"https://www.elempleo.com/co/ofertas-empleo/trabajo-{slug}/medellin{suffix}"
         try:
-            r = requests.get(url, headers=HEADERS, timeout=6)
+            r = requests.get(url, headers=HEADERS, timeout=8)
             if r.status_code != 200:
                 break
             pairs = re.findall(r'data-url="([^"]+)"\s+data-ga4-offerdata="([^"]+)"', r.text)
@@ -1046,8 +1126,10 @@ def scrape_elempleo_query(query, scope="medellin", pages=2):
                     if clean_url in seen:
                         continue
                     seen.add(clean_url)
-                    title = data.get("title", "").strip()
-                    company = data.get("company", "").strip() or "Empresa Confidencial"
+                    title = unescape(data.get("title", "")).strip()
+                    if not title or not PRACTICE_RE.search(title):
+                        continue
+                    company = unescape(data.get("company", "")).strip() or "Empresa Confidencial"
                     loc = unescape(data.get("location", "").strip()) or "Ubicación por confirmar"
                     sal = data.get("salary", "").strip()
                     comp = sal if sal and "confidencial" not in sal.lower() and "convenir" not in sal.lower() else ""
@@ -1071,6 +1153,62 @@ def scrape_elempleo_query(query, scope="medellin", pages=2):
             break
     return results
 
+GETONBOARD_CATEGORIES = [
+    "data-science-analytics",
+    "programming",
+    "machine-learning-ai",
+    "sysadmin-devops-qa",
+    "cybersecurity",
+    "hardware-electronics",
+]
+
+def _parse_getonboard_items(items):
+    results = []
+    for item in items:
+        attr = item.get("attributes", {})
+        title = (attr.get("title") or "").strip()
+        link = (item.get("links") or {}).get("public_url") or ""
+        if not title or not link or not PRACTICE_RE.search(title):
+            continue
+        countries = [str(c) for c in (attr.get("countries") or [])]
+        cities = [str(c) for c in (attr.get("location_cities") or [])]
+        is_remote = bool(attr.get("remote"))
+        is_colombia = (
+            any("colombia" in c.lower() for c in countries)
+            or any(LOCAL_LOCATION_RE.search(c) for c in cities)
+            or (is_remote and (not countries or any(x in " ".join(countries).lower() for x in ("latam", "latin america", "worldwide", "anywhere"))))
+        )
+        if not is_colombia:
+            continue
+        comp_data = ((attr.get("company") or {}).get("data") or {}).get("attributes") or {}
+        empresa = (comp_data.get("name") or "Empresa en GetOnBoard").strip()
+        desc_raw = f"{attr.get('description') or ''} {attr.get('functions') or ''} {attr.get('desirable') or ''}"
+        desc = html_to_text(desc_raw)[:2500]
+        min_sal = attr.get("min_salary") or 0
+        max_sal = attr.get("max_salary") or 0
+        compensacion = f"${min_sal:,} - ${max_sal:,} USD/mes" if min_sal and max_sal else (f"${min_sal:,} USD/mes" if min_sal else "")
+        loc_str = ", ".join(cities or countries) or "Colombia"
+        if is_remote and "remot" not in loc_str.lower():
+            loc_str = f"{loc_str} · remoto"
+        pub_ts = attr.get("published_at")
+        pub_date = datetime.fromtimestamp(pub_ts).date().isoformat() if isinstance(pub_ts, (int, float)) else "Reciente"
+        job = {
+            "titulo": title,
+            "empresa": empresa,
+            "ubicacion": loc_str,
+            "modalidad": "Remoto" if is_remote else "",
+            "url": link,
+            "fecha_publicacion": pub_date,
+            "fuente": "GetOnBoard",
+            "compensacion": compensacion,
+            "descripcion_fuente": desc,
+            "mision": desc[:250] if desc else "",
+        }
+        if not LOCAL_LOCATION_RE.search(loc_str):
+            job["search_scope"] = "COLOMBIA"
+        results.append(job)
+    return results
+
 def scrape_getonboard_query(query):
     """Consulta la API pública de GetOnBoard (prácticas de Datos, IA, IoT y Software en Colombia y Remoto LatAm)."""
     url = f"https://www.getonbrd.com/api/v0/search/jobs?query={quote(query)}&per_page=30&page=1&expand=[\"company\"]"
@@ -1078,48 +1216,18 @@ def scrape_getonboard_query(query):
         r = requests.get(url, headers=HEADERS, timeout=8)
         if r.status_code != 200:
             return []
-        items = r.json().get("data", [])
-        results = []
-        for item in items:
-            attr = item.get("attributes", {})
-            title = (attr.get("title") or "").strip()
-            link = (item.get("links") or {}).get("public_url") or ""
-            if not title or not link or not PRACTICE_RE.search(title):
-                continue
-            countries = [str(c) for c in (attr.get("countries") or [])]
-            cities = [str(c) for c in (attr.get("location_cities") or [])]
-            is_remote = bool(attr.get("remote"))
-            is_colombia = any("colombia" in c.lower() for c in countries) or any(LOCAL_LOCATION_RE.search(c) for c in cities)
-            if not is_colombia:
-                continue
-            comp_data = ((attr.get("company") or {}).get("data") or {}).get("attributes") or {}
-            empresa = (comp_data.get("name") or "Empresa en GetOnBoard").strip()
-            desc_raw = f"{attr.get('description') or ''} {attr.get('functions') or ''} {attr.get('desirable') or ''}"
-            desc = html_to_text(desc_raw)[:2500]
-            min_sal = attr.get("min_salary") or 0
-            max_sal = attr.get("max_salary") or 0
-            compensacion = f"${min_sal:,} - ${max_sal:,} USD/mes" if min_sal and max_sal else (f"${min_sal:,} USD/mes" if min_sal else "")
-            loc_str = ", ".join(cities or countries) or "Colombia"
-            if is_remote and "remot" not in loc_str.lower():
-                loc_str = f"{loc_str} · remoto"
-            pub_ts = attr.get("published_at")
-            pub_date = datetime.fromtimestamp(pub_ts).date().isoformat() if isinstance(pub_ts, (int, float)) else "Reciente"
-            job = {
-                "titulo": title,
-                "empresa": empresa,
-                "ubicacion": loc_str,
-                "modalidad": "Remoto" if is_remote else "",
-                "url": link,
-                "fecha_publicacion": pub_date,
-                "fuente": "GetOnBoard",
-                "compensacion": compensacion,
-                "descripcion_fuente": desc,
-                "mision": desc[:250] if desc else "",
-            }
-            if not LOCAL_LOCATION_RE.search(loc_str):
-                job["search_scope"] = "COLOMBIA"
-            results.append(job)
-        return results
+        return _parse_getonboard_items(r.json().get("data", []))
+    except Exception:
+        return []
+
+def scrape_getonboard_category(category):
+    """Consulta una categoría técnica de GetOnBoard (endpoint estable cuando /search devuelve vacío)."""
+    url = f"https://www.getonbrd.com/api/v0/categories/{category}/jobs?per_page=50&page=1&expand=[\"company\"]"
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=8)
+        if r.status_code != 200:
+            return []
+        return _parse_getonboard_items(r.json().get("data", []))
     except Exception:
         return []
 
@@ -1175,66 +1283,63 @@ SMARTRECRUITERS_COMPANIES = [
     ("BoschGroup", "Bosch Group"),
     ("Eurofins", "Eurofins"),
     ("AveryDennison", "Avery Dennison"),
+    ("Sutherland", "Sutherland"),
+    ("Continental", "Continental"),
 ]
 
 def scrape_smartrecruiters_company(comp_tuple):
-    """Consulta la API pública de SmartRecruiters (solo sedes en Colombia)."""
+    """Consulta la API pública de SmartRecruiters filtrada directamente por Colombia (country=co)."""
     comp_id, comp_name = comp_tuple
     results = []
     seen = set()
-    for term in ("practicante", "intern", "student", "aprendiz"):
-        url = f"https://api.smartrecruiters.com/v1/companies/{comp_id}/postings?q={quote(term)}&limit=25"
-        try:
-            r = requests.get(url, headers=HEADERS, timeout=8)
-            if r.status_code != 200:
+    url = f"https://api.smartrecruiters.com/v1/companies/{comp_id}/postings"
+    try:
+        r = requests.get(url, params={"country": "co", "limit": 100}, headers=HEADERS, timeout=8)
+        if r.status_code != 200:
+            return []
+        for p in r.json().get("content", []):
+            pid = p.get("id")
+            title = (p.get("name") or "").strip()
+            if not pid or pid in seen or not title or not PRACTICE_RE.search(title):
                 continue
-            for p in r.json().get("content", []):
-                pid = p.get("id")
-                title = (p.get("name") or "").strip()
-                if not pid or pid in seen or not title or not PRACTICE_RE.search(title):
-                    continue
-                loc_obj = p.get("location") or {}
-                city = (loc_obj.get("city") or "").strip()
-                country = (loc_obj.get("country") or "").strip().lower()
-                is_remote = bool(loc_obj.get("remote"))
-                is_colombia = country in ("co", "col", "colombia") or bool(LOCAL_LOCATION_RE.search(city))
-                if not is_colombia:
-                    continue
-                seen.add(pid)
-                detail_url = f"https://api.smartrecruiters.com/v1/companies/{comp_id}/postings/{pid}"
-                desc = ""
-                apply_url = f"https://jobs.smartrecruiters.com/{comp_id}/{pid}"
-                try:
-                    dr = requests.get(detail_url, headers=HEADERS, timeout=8)
-                    if dr.status_code == 200:
-                        djson = dr.json()
-                        apply_url = djson.get("postingUrl") or apply_url
-                        sections = ((djson.get("jobAd") or {}).get("sections") or {})
-                        raw_parts = [
-                            (sections.get(k) or {}).get("text") or ""
-                            for k in ("jobDescription", "qualifications", "additionalInformation")
-                        ]
-                        desc = html_to_text(" ".join(raw_parts))[:2500]
-                except Exception:
-                    pass
-                loc_label = f"{city}, Colombia" if city else "Colombia"
-                if is_remote and "remot" not in loc_label.lower():
-                    loc_label = f"{loc_label} · remoto"
-                pub_date = (p.get("releasedDate") or "").split("T")[0] or "Reciente"
-                results.append({
-                    "titulo": title,
-                    "empresa": comp_name,
-                    "ubicacion": loc_label,
-                    "modalidad": "Remoto" if is_remote else "",
-                    "url": apply_url,
-                    "fecha_publicacion": pub_date,
-                    "fuente": f"Portal corporativo {comp_name} (SmartRecruiters)",
-                    "descripcion_fuente": desc,
-                    "mision": desc[:250] if desc else "",
-                    "search_scope": "LOCAL" if LOCAL_LOCATION_RE.search(loc_label) else "COLOMBIA",
-                })
-        except Exception:
-            continue
+            loc_obj = p.get("location") or {}
+            city = (loc_obj.get("city") or "").strip()
+            is_remote = bool(loc_obj.get("remote"))
+            seen.add(pid)
+            detail_url = f"https://api.smartrecruiters.com/v1/companies/{comp_id}/postings/{pid}"
+            desc = ""
+            apply_url = f"https://jobs.smartrecruiters.com/{comp_id}/{pid}"
+            try:
+                dr = requests.get(detail_url, headers=HEADERS, timeout=8)
+                if dr.status_code == 200:
+                    djson = dr.json()
+                    apply_url = djson.get("postingUrl") or apply_url
+                    sections = ((djson.get("jobAd") or {}).get("sections") or {})
+                    raw_parts = [
+                        (sections.get(k) or {}).get("text") or ""
+                        for k in ("jobDescription", "qualifications", "additionalInformation")
+                    ]
+                    desc = html_to_text(" ".join(raw_parts))[:2500]
+            except Exception:
+                pass
+            loc_label = f"{city}, Colombia" if city else "Colombia"
+            if is_remote and "remot" not in loc_label.lower():
+                loc_label = f"{loc_label} · remoto"
+            pub_date = (p.get("releasedDate") or "").split("T")[0] or "Reciente"
+            results.append({
+                "titulo": title,
+                "empresa": comp_name,
+                "ubicacion": loc_label,
+                "modalidad": "Remoto" if is_remote else "",
+                "url": apply_url,
+                "fecha_publicacion": pub_date,
+                "fuente": f"Portal corporativo {comp_name} (SmartRecruiters)",
+                "descripcion_fuente": desc,
+                "mision": desc[:250] if desc else "",
+                "search_scope": "LOCAL" if LOCAL_LOCATION_RE.search(loc_label) else "COLOMBIA",
+            })
+    except Exception:
+        return []
     return results
 
 def scrape_torre_opportunities():
@@ -1322,10 +1427,66 @@ def scrape_firstjob_query(query):
         return []
 
 PORTALES_WORKDAY_PATH = os.path.join(BASE_DIR, "portales_workday.json")
-WORKDAY_BUSQUEDAS = ["intern", "internship", "practicante", "pasantia", "trainee", "aprendiz", "estudiante"]
+PORTALES_PANDAPE_PATH = os.path.join(BASE_DIR, "portales_pandape.json")
+WORKDAY_BUSQUEDAS = [
+    "intern Colombia",
+    "practicante Colombia",
+    "practicante Medellin",
+    "pasantia Colombia",
+]
+
+def scrape_pandape_portal(portal):
+    """Prácticas publicadas directamente en portales corporativos Pandapé de empresas de Antioquia."""
+    slug = portal.get("slug", "").strip()
+    empresa = portal.get("empresa", "").strip()
+    if not slug or not empresa:
+        return []
+    base = f"https://{slug}.pandape.computrabajo.com"
+    detail_ids = set()
+    for suffix in ("/?keyword=practicante", "/?keyword=aprendiz", "/"):
+        try:
+            r = requests.get(base + suffix, headers=HEADERS, timeout=8)
+            if r.status_code != 200:
+                continue
+            for m in re.finditer(r'href="([^"]*/Detail/(\d+)[^"]*)"[^>]*>([^<]{0,120})<', r.text):
+                oid = m.group(2)
+                raw_t = unescape(m.group(3)).strip()
+                if not raw_t or PRACTICE_RE.search(raw_t):
+                    detail_ids.add(oid)
+            if suffix == "/":
+                for oid in re.findall(r"/Detail/(\d+)", r.text)[:25]:
+                    detail_ids.add(oid)
+        except Exception:
+            continue
+    results = []
+    for oid in list(detail_ids)[:20]:
+        url = f"{base}/Detail/{oid}"
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=8)
+            if r.status_code != 200 or CLOSED_PAGE_RE.search(html_to_text(r.text)):
+                continue
+            mt = re.search(r"<h1[^>]*>(.*?)</h1>", r.text, re.DOTALL | re.IGNORECASE)
+            title = html_to_text(mt.group(1)) if mt else ""
+            if not title or not PRACTICE_RE.search(title):
+                continue
+            job = {
+                "titulo": title,
+                "empresa": empresa,
+                "ubicacion": portal.get("ubicacion", "Medellín, Antioquia"),
+                "url": url,
+                "fecha_publicacion": "Reciente",
+                "fuente": f"Portal corporativo {empresa} (Pandapé)",
+            }
+            desc = extract_page_description(r.text, job=job)
+            if desc:
+                job["descripcion_fuente"] = desc
+            results.append(job)
+        except Exception:
+            continue
+    return results
 
 def scrape_workday_portal(portal):
-    """Prácticas publicadas directamente en el portal Workday de una empresa.
+    """Prácticas publicadas directamente en el portal Workday de una empresa (filtradas para Colombia/Medellín).
 
     Para agregar empresas, edita portales_workday.json: la dirección de su
     portal tiene la forma https://<tenant>.<servidor>.myworkdayjobs.com/<sitio>.
@@ -1337,18 +1498,33 @@ def scrape_workday_portal(portal):
     for termino in WORKDAY_BUSQUEDAS:
         try:
             r = requests.post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": termino},
-                              headers=headers, timeout=12)
+                              headers=headers, timeout=8)
             postings = r.json().get("jobPostings", []) if r.status_code == 200 else []
         except (requests.RequestException, ValueError):
             postings = []
         for posting in postings:
-            if PRACTICE_RE.search(posting.get("title", "")):
-                rutas[posting["externalPath"]] = posting
-        time.sleep(0.3)
+            title = posting.get("title", "")
+            loc_preview = str(posting.get("locationsText") or "")
+            if not PRACTICE_RE.search(title):
+                continue
+            # Si Workday ya muestra una ciudad claramente fuera de Colombia, omitir descarga del detalle.
+            if loc_preview and not (
+                LOCAL_LOCATION_RE.search(loc_preview)
+                or "colombia" in loc_preview.lower()
+                or "bogot" in loc_preview.lower()
+                or "cali" in loc_preview.lower()
+                or "barranquilla" in loc_preview.lower()
+                or "locations" in loc_preview.lower()
+                or "remote" in loc_preview.lower()
+                or "latam" in loc_preview.lower()
+            ):
+                continue
+            rutas[posting["externalPath"]] = posting
+        time.sleep(0.2)
     results = []
-    for ruta, posting in rutas.items():
+    for ruta, posting in list(rutas.items())[:15]:
         try:
-            info = requests.get(f"{api}{ruta}", headers=headers, timeout=12).json().get("jobPostingInfo", {})
+            info = requests.get(f"{api}{ruta}", headers=headers, timeout=8).json().get("jobPostingInfo", {})
         except (requests.RequestException, ValueError):
             continue
         ubicacion = info.get("location") or posting.get("locationsText") or ""
@@ -1367,7 +1543,7 @@ def scrape_workday_portal(portal):
             "descripcion_fuente": html_to_text(info.get("jobDescription", ""))[:2500],
             "search_scope": "LOCAL" if LOCAL_LOCATION_RE.search(ubicacion) else "COLOMBIA",
         })
-        time.sleep(0.3)
+        time.sleep(0.2)
     return results
 
 def scrape_web_query(query, search_scope="LOCAL"):
@@ -1428,8 +1604,12 @@ def classify_and_score_job(job, config_ramas):
     career_text = f"{title_lower} {perfil_lower} {mision_lower} {tareas} {resumen} {descripcion}"
     es_curada = bool(job.get("curada"))
 
-    # Descartar roles no técnicos u orientados a otras carreras
-    if not es_curada and title_is_out_of_profile(job.get("titulo", ""), f"{perfil_lower} {mision_lower} {resumen} {descripcion}"):
+    # Descartar roles no técnicos, exclusivos SENA/técnico u orientados a otras carreras (título + descripción real)
+    if not es_curada and title_is_out_of_profile(
+        job.get("titulo", ""),
+        f"{perfil_lower} {mision_lower} {resumen} {descripcion}",
+        company=job.get("empresa", ""),
+    ):
         return None
 
     # Detección de programas especiales (con límites de palabra para evitar falsos positivos como 'systems' -> 'stem')
@@ -1546,16 +1726,16 @@ def classify_and_score_job(job, config_ramas):
     total_score += max_rama_score
     ramas_coincidentes.sort(key=lambda x: x["score"], reverse=True)
 
-    # Sin ninguna rama técnica ni mención de física, solo se conserva si el
-    # título pide perfiles de ingeniería o de áreas técnicas afines.
+    # Sin ninguna rama técnica ni mención de física, solo se conserva si pide explícitamente
+    # una carrera de ingeniería (evita tarjetas genéricas de "calidad" o "mantenimiento" con score 0).
     titulo = job.get("titulo", "")
     titulo_tecnico = bool(CARRERA_AFIN_RE.search(titulo) or AREA_TECNICA_RE.search(titulo))
-    if not titulo_tecnico and not es_exclusiva_fisica and not es_curada:
-        # Un título sin área ("Practicantes 2027 Medellín") vale si la
-        # descripción encaja en una rama; uno con área ajena ("Practicante de
-        # Eventos") no.
-        if not ramas_coincidentes or not title_is_generic_program(titulo):
+    if not es_curada and not es_exclusiva_fisica:
+        if not ramas_coincidentes and not re.search(r"\bingenier[ií]a\b", f"{titulo} {descripcion}", re.IGNORECASE):
             return None
+        if not titulo_tecnico:
+            if not ramas_coincidentes or not title_is_generic_program(titulo):
+                return None
 
     es_empresa_objetivo = company_is_target(job.get("empresa", ""))
     if es_empresa_objetivo:
@@ -1780,7 +1960,7 @@ def verify_job_url(job):
     if (
         job.get("encontrada_ultima_corrida")
         and job.get("descripcion_fuente")
-        and any(dom in url_lower for dom in ("myworkdayjobs.com", "getonbrd.com", "psiquantum.com", "greenhouse.io", "smartrecruiters.com"))
+        and any(dom in url_lower for dom in ("myworkdayjobs.com", "getonbrd.com", "psiquantum.com", "greenhouse.io", "smartrecruiters.com", "pandape.computrabajo.com"))
     ):
         job["estado_vigencia"] = "Aviso abierto al momento del rastreo"
         return True
@@ -1856,7 +2036,10 @@ def needs_detail_before_location(job):
 
 def filter_verified_jobs(jobs, max_workers=10):
     """Verifica enlaces en paralelo separando LinkedIn de los demás portales para no bloquear hilos."""
-    in_profile = [job for job in jobs if job.get("curada") or not title_is_out_of_profile(job.get("titulo", ""))]
+    in_profile = [
+        job for job in jobs
+        if job.get("curada") or not title_is_out_of_profile(job.get("titulo", ""), job.get("descripcion_fuente"), company=job.get("empresa", ""))
+    ]
     print(f"[*] Perfil: {len(in_profile)} de {len(jobs)} ofertas con título afín (descartadas {len(jobs) - len(in_profile)})")
     candidates = [job for job in in_profile if needs_detail_before_location(job) or is_in_target_location(job)]
     print(f"[*] Cobertura geográfica preliminar: {len(candidates)} candidatas (descartadas {len(in_profile) - len(candidates)})")
@@ -1976,12 +2159,14 @@ def main():
 
     # 2. Computrabajo Antioquia (2 páginas por búsqueda, en paralelo)
     computrabajo_queries = [
-        "practicante",
+        "practicante universitario",
         "practicante ingenieria",
+        "practicante ingenieria fisica",
         "practicante electronica",
-        "practicante mantenimiento",
         "practicante automatizacion",
         "practicante datos",
+        "practicante ciberseguridad",
+        "practicante software",
         "practicante electromecanico",
         "practicante instrumentacion",
         "practicante metrologia",
@@ -1989,9 +2174,10 @@ def main():
         "practicante mecatronica",
         "practicante electrica",
         "practicante mecanica",
+        "practicante biomedica",
+        "practicante energia solar",
+        "practicante materiales",
         "practicante laboratorio",
-        "practicante calidad",
-        "practicante produccion",
         "practicante proyectos",
         "estudiante en practica",
         "aprendiz universitario",
@@ -2006,6 +2192,8 @@ def main():
     computrabajo_nacional_queries = [
         "practicante ingenieria fisica",
         "practicante fisica",
+        "practicante ciberseguridad",
+        "practicante seguridad de la informacion",
         "practicante remoto",
         "practicante hibrido",
         "practicante datos remoto",
@@ -2017,48 +2205,49 @@ def main():
         for q_ct, fut in zip(computrabajo_nacional_queries, ct_nac_futs):
             add_jobs(fut.result(), f"Computrabajo Nacional '{q_ct}'")
 
-    # 3. Magneto365 (API pública, 4 páginas por búsqueda): Antioquia con
-    # cualquier modalidad y el resto de Colombia si es remoto o híbrido.
+    # 3. Magneto365 (API pública): búsquedas dedicadas a Medellín/Antioquia + ramas de Ingeniería Física
+    # para que las vacantes de Antioquia no queden enterradas detrás de Bogotá.
     magneto_queries = [
-        "practicante",
-        "practicante ingenieria",
-        "practica ingenieria",
+        "practicante universitario medellin",
+        "practicante ingenieria medellin",
+        "practicante datos medellin",
+        "practicante sistemas medellin",
+        "practicante software medellin",
+        "practicante electronica medellin",
+        "practicante electrica medellin",
+        "practicante automatizacion medellin",
+        "practicante mecatronica medellin",
+        "practicante mecanica medellin",
+        "practicante energia medellin",
+        "practicante biomedica medellin",
+        "practicante fisica medellin",
+        "practicante ciberseguridad",
+        "practicante seguridad de la informacion",
+        "practicante materiales medellin",
+        "practicante proyectos medellin",
+        "practicante 2027 medellin",
+        "practicante envigado",
+        "practicante itagui",
+        "practicante sabaneta",
+        "practicante rionegro",
         "practicante ingenieria fisica",
         "practicante fisica",
         "practicante electronica",
-        "practicante electrica",
-        "practicante automatizacion",
-        "practicante electromecanica plc",
         "practicante automatizacion plc scada",
-        "practicante mantenimiento electromecanico",
-        "practicante instrumentacion plc",
-        "practicante mecatronica",
-        "practicante mecanica",
+        "practicante instrumentacion",
+        "practicante metrologia",
+        "practicante iot",
+        "practicante biomedica",
+        "practicante energia solar",
+        "practicante telecomunicaciones",
+        "practicante simulacion",
         "practicante datos",
         "practicante analitica",
-        "practicante desarrollo",
-        "practicante mantenimiento",
-        "practicante energia",
-        "practicante materiales",
-        "practicante calidad laboratorio",
-        "practicante proyectos",
-        "practicante procesos",
-        "practicante planta",
-        "practicante investigacion",
-        "practicante biomedica",
-        "practicante telecomunicaciones",
-        "practicante quimica",
-        "practicante simulacion",
-        "estudiante en practica",
         "aprendiz universitario",
         "semillero",
         "trainee ingenieria",
         "pasantia ingenieria",
-        "practicas universitarias",
-        "practicas 2026",
-        "practicas 2027",
         "practicas universitarias 2027-1",
-        "aprendices y practicantes 2027-1",
     ]
     print(f"\n[*] Rastreando Magneto365 en tiempo real ({len(magneto_queries)} búsquedas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
@@ -2074,79 +2263,79 @@ def main():
             except Exception:
                 pass
 
-    # 4. ElEmpleo.com (Medellín)
+    # 4. ElEmpleo.com (rutas SEO oficiales /trabajo-{slug}/medellin y /antioquia)
     elempleo_queries = [
-        "practicante",
         "practicante ingenieria",
-        "practicante automatizacion",
-        "practicante electromecanico",
+        "practicante universitario",
         "practicante electronica",
+        "practicante automatizacion",
         "practicante datos",
+        "practicante software",
+        "practicante ciberseguridad",
         "practicante fisica",
-        "practicante mantenimiento",
         "practicante mecatronica",
         "practicante electrica",
         "practicante mecanica",
+        "practicante biomedica",
+        "practicante energia",
+        "practicante instrumentacion",
+        "practicante materiales",
         "aprendiz universitario",
-        *CARRERAS_ESPEJO_QUERIES,
     ]
     print(f"\n[*] Rastreando ElEmpleo.com Medellín y Antioquia ({len(elempleo_queries)} búsquedas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         for q_ee, jobs in zip(elempleo_queries, executor.map(scrape_elempleo_query, elempleo_queries)):
             add_jobs(jobs, f"ElEmpleo Medellín '{q_ee}'")
-        ee_ant_futs = [executor.submit(scrape_elempleo_query, q, "antioquia", 1) for q in elempleo_queries[:12]]
-        for q_ee, fut in zip(elempleo_queries[:12], ee_ant_futs):
+        ee_ant_futs = [executor.submit(scrape_elempleo_query, q, "antioquia", 1) for q in elempleo_queries[:10]]
+        for q_ee, fut in zip(elempleo_queries[:10], ee_ant_futs):
             add_jobs(fut.result(), f"ElEmpleo Antioquia '{q_ee}'")
 
     elempleo_nacional_queries = [
         "practicante ingenieria fisica",
         "practicante fisica",
+        "practicante ciberseguridad",
+        "practicante seguridad de la informacion",
         "practicante remoto",
-        "practicante hibrido",
         "practicante datos remoto",
         "practicante metrologia",
         "practicante automatizacion",
         "practicante electronica",
-        "practicante mecatronica",
     ]
     print(f"\n[*] Rastreando ElEmpleo.com Nacional ({len(elempleo_nacional_queries)} búsquedas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
-        ee_nac_futs = [executor.submit(scrape_elempleo_query, q, "nacional") for q in elempleo_nacional_queries]
+        ee_nac_futs = [executor.submit(scrape_elempleo_query, q, "nacional", 1) for q in elempleo_nacional_queries]
         for q_ee, fut in zip(elempleo_nacional_queries, ee_nac_futs):
             add_jobs(fut.result(), f"ElEmpleo Nacional '{q_ee}'")
 
-    # 5. FirstJob Colombia (Semilleros Multinacionales)
-    firstjob_queries = ["practicante", "intern", "ingenieria", "trainee"]
-    print(f"\n[*] Rastreando FirstJob Colombia ({len(firstjob_queries)} búsquedas)...")
-    for q_fj in firstjob_queries:
-        add_jobs(scrape_firstjob_query(q_fj), f"FirstJob '{q_fj}'")
+    # 5. Portales corporativos Pandapé en Antioquia (Antioquia Gold, Comfama, BIOS, TCC, Vélez, Emtelco...)
+    portales_pandape = load_json(PORTALES_PANDAPE_PATH) or []
+    print(f"\n[*] Rastreando {len(portales_pandape)} portales corporativos Pandapé (Antioquia)...")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
+        for portal, jobs in zip(portales_pandape, executor.map(scrape_pandape_portal, portales_pandape)):
+            add_jobs(jobs, f"Pandapé {portal['empresa']}")
 
-    # 5b. Portales corporativos en Workday (prácticas que a veces no llegan a LinkedIn).
+    # 5b. Portales corporativos en Workday (filtrados para Colombia y Medellín).
     portales = load_json(PORTALES_WORKDAY_PATH) or []
-    print(f"\n[*] Rastreando {len(portales)} portales corporativos Workday...")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
+    print(f"\n[*] Rastreando {len(portales)} portales corporativos Workday (Colombia/Medellín)...")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
         for portal, jobs in zip(portales, executor.map(scrape_workday_portal, portales)):
             add_jobs(jobs, f"Workday {portal['empresa']}")
 
-    # 5c. GetOnBoard y Torre.ai (Datos, IA, IoT, Física Computacional y Software en Colombia).
-    getonboard_queries = ["practicante", "pasantia", "aprendiz", "intern", "internship", "trainee", "estudiante"]
-    print(f"\n[*] Rastreando GetOnBoard ({len(getonboard_queries)} búsquedas)...")
+    # 5c. GetOnBoard por categorías técnicas (Datos, IA, Programación, Ciberseguridad, Hardware).
+    print(f"\n[*] Rastreando GetOnBoard ({len(GETONBOARD_CATEGORIES)} categorías técnicas)...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
-        for q_gob, jobs in zip(getonboard_queries, executor.map(scrape_getonboard_query, getonboard_queries)):
-            add_jobs(jobs, f"GetOnBoard '{q_gob}'")
+        for cat, jobs in zip(GETONBOARD_CATEGORIES, executor.map(scrape_getonboard_category, GETONBOARD_CATEGORIES)):
+            add_jobs(jobs, f"GetOnBoard '{cat}'")
 
-    print("\n[*] Rastreando Torre.ai (pasantías en Colombia y Antioquia)...")
-    add_jobs(scrape_torre_opportunities(), "Torre.ai Colombia")
-
-    # 5d. Portales corporativos en Greenhouse (Cuántica, Fotónica, IA, Datos).
-    print(f"\n[*] Rastreando {len(GREENHOUSE_BOARDS)} portales corporativos Greenhouse (PsiQuantum, IonQ, Anthropic, Databricks...)...")
+    # 5d. Portales corporativos en Greenhouse (Colombia/Remoto).
+    print(f"\n[*] Rastreando {len(GREENHOUSE_BOARDS)} portales corporativos Greenhouse...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         for (_, cname), jobs in zip(GREENHOUSE_BOARDS, executor.map(scrape_greenhouse_board, GREENHOUSE_BOARDS)):
             add_jobs(jobs, f"Greenhouse {cname}")
 
-    # 5e. Portales corporativos en SmartRecruiters (CERN, SGS, Bosch, Eurofins...).
-    print(f"\n[*] Rastreando {len(SMARTRECRUITERS_COMPANIES)} portales corporativos SmartRecruiters (CERN, SGS, Bosch...)...")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
+    # 5e. Portales corporativos en SmartRecruiters filtrados por Colombia (country=co).
+    print(f"\n[*] Rastreando {len(SMARTRECRUITERS_COMPANIES)} portales corporativos SmartRecruiters (Colombia)...")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
         for (_, cname), jobs in zip(SMARTRECRUITERS_COMPANIES, executor.map(scrape_smartrecruiters_company, SMARTRECRUITERS_COMPANIES)):
             add_jobs(jobs, f"SmartRecruiters {cname}")
 
@@ -2198,9 +2387,16 @@ def main():
                 jobs = []
             add_jobs(jobs, f"Web {scope.lower()} '{query}'")
 
-    # 7. LinkedIn por todas las empresas objetivo en Antioquia (filtrando coincidencias reales de empresa).
-    print(f"\n[*] Rastreando practicantes en las {len(target_companies)} empresas objetivo en LinkedIn...")
-    for comp in target_companies:
+    # 7. LinkedIn por empresas prioritarias de Antioquia y sectores clave de Ingeniería Física
+    # (prioriza empresas de Antioquia primero para aprovechar la cuota de LinkedIn sin saturar 429).
+    antioquia_priority = [
+        re.sub(r"\s*\(.*?\)", "", item["empresa"]).strip()
+        for item in (load_json(EMPRESAS_ANTIOQUIA_PATH) or [])
+        if isinstance(item, dict) and item.get("empresa")
+    ]
+    linked_companies = list(dict.fromkeys(antioquia_priority + target_companies))[:65]
+    print(f"\n[*] Rastreando practicantes en {len(linked_companies)} empresas prioritarias en LinkedIn Antioquia...")
+    for comp in linked_companies:
         if time_budget_exceeded(margin_seconds=300):
             print("    [!] Presupuesto de tiempo alcanzado en empresas LinkedIn; pasando a verificación.")
             break
@@ -2210,8 +2406,8 @@ def main():
         )
 
     print("\n[*] Resultados crudos por fuente:")
-    for fuente_nombre in ("Destacadas", "Convocatorias", "Computrabajo", "Magneto365", "ElEmpleo", "FirstJob",
-                          "Workday", "GetOnBoard", "Torre.ai", "Greenhouse", "SmartRecruiters", "LinkedIn",
+    for fuente_nombre in ("Destacadas", "Convocatorias", "Computrabajo", "Magneto365", "ElEmpleo", "Pandapé",
+                          "Workday", "GetOnBoard", "Greenhouse", "SmartRecruiters", "LinkedIn",
                           "Colombia", "Web"):
         total_fuente = crudos_por_fuente.get(fuente_nombre, 0)
         aviso = "" if total_fuente else "   <-- [!] SIN RESULTADOS: revisar si la fuente cambió o está bloqueando"

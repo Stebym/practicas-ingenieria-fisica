@@ -11,5 +11,10 @@
     "nombre": "Pascual Bravo",
     "feed": "https://pascualbravo.edu.co/feed/",
     "paginas": 4
+  },
+  {
+    "nombre": "Universidad EIA (Antioquia)",
+    "feed": "https://www.eia.edu.co/feed/",
+    "paginas": 3
   }
 ]

@@ -166,6 +166,18 @@ SEARCH_QUERIES = [
     "practicante python",
     "practicante machine learning",
     "practicante simulacion",
+    "practicante modelado cuantitativo",
+    "practicante riesgos datos",
+    "practicante ciberseguridad",
+    "practicante seguridad de la informacion",
+    "practicante desarrollo software python",
+    "practicante energia",
+    "practicante biomedica",
+    "practicante robotica",
+    "practicante mineria",
+    "practicante petroleo",
+    "practicante procesos ingenieria",
+    "practicante proyectos ingenieria",
     # Electrónica Digital, Microcontroladores e IoT
     "practicante iot",
     "practicante embebidos",
@@ -289,19 +301,26 @@ CARRERA_AFIN_RE = re.compile(
     r"r&d|automation|robotics|optics|photonics|semiconductor|quantum|cu[aá]ntic|radiation|cybersecurity)",
     re.IGNORECASE,
 )
-# Áreas técnicas genéricas: no rescatan un título de otra carrera, pero sí
-# permiten conservar un aviso universitario de ingeniería sin rama específica.
-AREA_TECNICA_RE = re.compile(r"\b(?:ingenier[ií]a|ingenier[oa]s?|procesos\s+industriales|proyectos\s+de\s+ingenier)\b", re.IGNORECASE)
+# Áreas técnicas genéricas: no rescatan un título de otra carrera ni un aviso SENA,
+# pero sí permiten conservar vacantes universitarias de ingeniería, procesos, proyectos,
+# producción, calidad industrial o mantenimiento de planta (campos reales de un Ingeniero Físico).
+AREA_TECNICA_RE = re.compile(
+    r"\b(?:ingenier[ií]a|ingenier[oa]s?|procesos|proyectos|producci[oó]n|mantenimiento|planta|manufactura|mejora\s+continua|calidad)\b",
+    re.IGNORECASE,
+)
 
 # Títulos que pertenecen inequívocamente a áreas no afines a Ingeniería Física
-# incluso si mencionan "datos", "sistemas", "innovación" o "mantenimiento".
+# (salvo cuando el cargo es explícitamente de Analítica/Ciencia de Datos/BI o Ingeniería).
 TITULO_AJENO_ESTRICTO_RE = re.compile(
-    r"\b(?:marketing|mercadeo|gesti[oó]n\s+humana|talento\s+humano|talent\s+acquisition|recruiter|reclutamiento|"
-    r"gesti[oó]n\s+documental|archiv[oí]|sst\b|seguridad\s+y\s+salud\s+en\s+el\s+trabajo|salud\s+ocupacional|"
+    r"\b(?:marketing|mercadeo|gesti[oó]n\s+documental|archiv[oí]|sst\b|seguridad\s+y\s+salud\s+en\s+el\s+trabajo|salud\s+ocupacional|"
     r"sistemas?\s+integrados?\s+de\s+gesti[oó]n|primera\s+infancia|contabilidad|contadur[ií]a|derecho|jur[ií]dic|"
     r"psicolog[ií]a|hoteler[ií]a|turismo|cocina|gastronom[ií]a|enfermer[ií]a|odontolog[ií]a|veterinari|zootecn|"
-    r"dise[nñ]o\s+de\s+modas|dise[nñ]o\s+gr[aá]fico|licenciatura|lenguas|deportes|actividad\s+f[ií]sica|"
-    r"comunicaci[oó]n\s+social|periodismo|publicidad|administraci[oó]n\s+de\s+empresas|mercaderista|almac[eé]n|bodega)\b",
+    r"dise[nñ]o\s+de\s+modas|dise[nñ]o\s+gr[aá]fico|licenciatura|lenguas|deportes|actividad\s+f[ií]sica|deportiva|"
+    r"comunicaci[oó]n\s+social|periodismo|publicidad|mercaderista|almac[eé]n|bodega|talent\s+acquisition|recruiter|reclutamiento)\b",
+    re.IGNORECASE,
+)
+TITULO_DATOS_O_ING_RE = re.compile(
+    r"\b(?:anal[ií]tica\s+de\s+datos|ciencia\s+de\s+datos|data\s+bi|business\s+intelligence|data\s+scien|machine\s+learning|ingenier[ií]a\s+(?:f[ií]sica|electr[oó]nica|el[eé]ctrica|mecatr[oó]nica|mec[aá]nica|electromec[aá]nica|de\s+sistemas|de\s+control|de\s+materiales|biom[eé]dica|de\s+software|de\s+telecomunicaciones))\b",
     re.IGNORECASE,
 )
 
@@ -401,13 +420,17 @@ def title_is_out_of_profile(title, descripcion=None, company=None):
     # Descartar vacantes exclusivas de nivel técnico/tecnólogo SENA en título O descripción.
     if is_sena_or_tech_only(title, descripcion):
         return True
-    if re.search(r"mantenimiento\s+de\s+(?:equipos\s+de\s+)?c[oó]mputo|mantenimiento\s+de\s+computadores|ensamble\s+y\s+mantenimiento|soporte\s+t[eé]cnico|mesa\s+de\s+ayuda|help\s*desk", title, re.IGNORECASE):
+    if re.search(r"mantenimiento\s+de\s+(?:equipos\s+de\s+)?c[oó]mputo|mantenimiento\s+de\s+computadores|ensamble\s+y\s+mantenimiento|mesa\s+de\s+ayuda|help\s*desk", title, re.IGNORECASE):
         return True
-    # Títulos inequívocamente de áreas ajenas (Marketing, Gestión Humana, SST, Archivo, Alimentos puro...)
-    # se descartan ANTES de que palabras sueltas como "datos", "sistemas" o "innovación" los rescaten.
+    if re.search(r"\bsoporte\s+t[eé]cnico\b", title, re.IGNORECASE) and not re.search(r"\bingenier[ií]a\b", title, re.IGNORECASE):
+        return True
+    # Títulos inequívocamente de áreas ajenas (Marketing, SST, Archivo, Hotelería, Deportes, etc.)
+    # se descartan ANTES de que palabras sueltas los rescaten.
     if TITULO_AJENO_ESTRICTO_RE.search(title):
         return True
-    if re.search(r"ingenier[ií]a\s+de\s+alimentos", title, re.IGNORECASE) and not CARRERA_AFIN_EXPLICITA_RE.search(title):
+    if re.search(r"\b(?:gesti[oó]n\s+humana|talento\s+humano|administraci[oó]n\s+de\s+empresas)\b", title, re.IGNORECASE) and not TITULO_DATOS_O_ING_RE.search(title):
+        return True
+    if re.search(r"\bcalidad\s+(?:y\s+)?bpm\b|inocuidad\s+alimentaria|ingenier[ií]a\s+de\s+alimentos", f"{title} {descripcion or ''}", re.IGNORECASE) and not CARRERA_AFIN_EXPLICITA_RE.search(f"{title} {descripcion or ''}"):
         return True
     if CARRERA_AFIN_RE.search(title):
         return False
@@ -1727,7 +1750,7 @@ def classify_and_score_job(job, config_ramas):
     ramas_coincidentes.sort(key=lambda x: x["score"], reverse=True)
 
     # Sin ninguna rama técnica ni mención de física, solo se conserva si pide explícitamente
-    # una carrera de ingeniería (evita tarjetas genéricas de "calidad" o "mantenimiento" con score 0).
+    # una carrera universitaria de ingeniería (evita tarjetas vacías sin rama ni perfil).
     titulo = job.get("titulo", "")
     titulo_tecnico = bool(CARRERA_AFIN_RE.search(titulo) or AREA_TECNICA_RE.search(titulo))
     if not es_curada and not es_exclusiva_fisica:
@@ -2241,6 +2264,15 @@ def main():
         "practicante energia solar",
         "practicante telecomunicaciones",
         "practicante simulacion",
+        "practicante modelado cuantitativo",
+        "practicante riesgos datos",
+        "practicante desarrollo software python",
+        "practicante energia",
+        "practicante robotica",
+        "practicante mineria",
+        "practicante petroleo",
+        "practicante procesos ingenieria",
+        "practicante proyectos ingenieria",
         "practicante datos",
         "practicante analitica",
         "aprendiz universitario",

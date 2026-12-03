@@ -781,6 +781,26 @@
   },
   {
     "ano": "2026",
+    "pais": "Colombia",
+    "institucion": "Asociación Colombiana De Legal Tech Y Derecho Tecnológico",
+    "nombre": "CONVENIO ESPECÍFICO DE APOYO INTERINSTITUCIONAL PARA EL DESARROLLO DE PRÁCTICAS Y/O PASANTÍAS ENTRE LA ASOCIACIÓN COLOMBIANA DE LEGAL TECH Y DERECHO TECNOLÓGICO Y LA UNIVERSIDAD NACIONAL DE COLOMBIA - SEDE BOGOTÁ",
+    "tipo": "Prácticas Y Pasantías",
+    "link": "https://drive.google.com/file/d/14ShyEEmCwhbW-ITI6cXss744Eif1MLYG/view?usp=drive_link",
+    "area": "Ciencias Sociales Y Humanas",
+    "_sello": "1b6854c810e7"
+  },
+  {
+    "ano": "2026",
+    "pais": "Colombia",
+    "institucion": "Fundación Comunidad Unificada De Miembros Benefactores Pro Reconstrucción Y Enaltecimiento Social - Cumbres De Colombia",
+    "nombre": "CONVENIO ESPECÍFICO DE APOYO INTERINSTITUCIONAL PARA EL DESARROLLO DE PRÁCTICAS Y/O PASANTÍAS ENTRE LA FUNDACIÓN COMUNIDAD UNIFICADA DE MIEMBROS BENEFACTORES PRO RECONSTRUCCIÓN Y ENALTECIMIENTO SOCIAL - CUMBRES DE COLOMBIA Y LA UNIVERSIDAD NACIONAL DE COLOMBIA - SEDE BOGOTÁ",
+    "tipo": "Prácticas Y Pasantías",
+    "link": "https://drive.google.com/file/d/19CEiFWPMZ64VmwhvGc9FID485dHOhBj1/view?usp=sharing",
+    "area": "Derecho, Ciencias Políticas Y Sociales",
+    "_sello": "8fe67cf003fc"
+  },
+  {
+    "ano": "2026",
     "pais": "Corea Del Sur",
     "institucion": "Dongguk University",
     "nombre": "ACUERDO DE COLABORACIÓN Y MOVILIDAD ACADÉMICA ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA DONGGUK UNIVERSITY",
@@ -818,6 +838,16 @@
     "link": "https://drive.google.com/file/d/17vAIAJ0-13pfPAkxvuqLpESpVAycfnT7/view?usp=sharing",
     "area": "Interdisciplinar",
     "_sello": "c043a36c1891"
+  },
+  {
+    "ano": "2026",
+    "pais": "Ecuador",
+    "institucion": "Universidad De Cuenca",
+    "nombre": "CONVENIO ESPECÍFICO DE COOPERACIÓN Y MOVILIDAD ACADÉMICA ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD DE CUENCA",
+    "tipo": "Cooperación Académica",
+    "link": "https://drive.google.com/file/d/1nHGRghdneeCMs0oOFh_L8Y7J-t20OkBI/view?usp=sharing",
+    "area": "Interdisciplinar",
+    "_sello": "a6ea0d0eaa21"
   },
   {
     "ano": "2026",
@@ -938,6 +968,16 @@
     "link": "https://drive.google.com/file/d/1jRImJiYg1GyuWXQPvU4UHAw1Z33DH1xX/view?usp=sharing",
     "area": "Todas Las Áreas",
     "_sello": "ec1da14eb180"
+  },
+  {
+    "ano": "2026",
+    "pais": "España",
+    "institucion": "La Universidad Europea Del Atlántico",
+    "nombre": "CONVENIO MARCO DE COLABORACIÓN ENTRE LA UNIVERSIDAD EUROPEA DEL ATLÁNTICO (ESPAÑA), LA FUNDACIÓN UNIVERSITARIA IBEROAMERICANA Y LA UNIVERSIDAD NACIONAL DE COLOMBIA",
+    "tipo": "Cooperación",
+    "link": "https://drive.google.com/file/d/14ShyEEmCwhbW-ITI6cXss744Eif1MLYG/view?usp=sharing",
+    "area": "Interdisciplinar",
+    "_sello": "d353cd21381d"
   },
   {
     "ano": "2026",
@@ -1088,6 +1128,16 @@
     "link": "https://drive.google.com/file/d/1a7snNh_o1PSHD_b9S97B9xSIppu3Bo2q/view?usp=sharing",
     "area": "Todas Las Áreas",
     "_sello": "2bfd1e219ce3"
+  },
+  {
+    "ano": "2026",
+    "pais": "Francia",
+    "institucion": "I´Institut National Des Sciences Et Industries Du Vivant Et De I´Environnement - Agroparistech",
+    "nombre": "CONVENIO DE DOBLE TITULACIÓN ENTRE AGROPARISTECH (FRANCIA) Y LA UNIVERSIDAD NACIONAL DE COLOMBIA (COLOMBIA)",
+    "tipo": "Doble Titulación",
+    "link": "https://drive.google.com/file/d/1PDggX95UznQoJIdJaYjxCmEsi6NVd3Rd/view?usp=sharing",
+    "area": "Interdisciplinar",
+    "_sello": "a247fc13c293"
   },
   {
     "ano": "2026",
@@ -4468,16 +4518,6 @@
     "link": "https://drive.google.com/file/d/1YtGIvlc6lPXrbadylGJz1ncec3VFNtcK/view?usp=sharing",
     "area": "Todas Las Áreas",
     "_sello": "10b71da16f47"
-  },
-  {
-    "ano": "2024",
-    "pais": "España",
-    "institucion": "Universidad De Sevilla",
-    "nombre": "PROGRAMA ERASMUS+ CONVENIO INTERINSTITUCIONAL ACCIÓN CLAVE 1 ENTRE LA UNIVERSIDAD DE SEVILLA (ESPAÑA) Y LA UNIVERSIDAD NACIONAL DE COLOMBIA",
-    "tipo": "Erasmus",
-    "link": "https://drive.google.com/file/d/1lJ98-RW6wZkUYTHrbkN_64OThs2GbyN8/view?usp=sharing",
-    "area": "Todas Las Áreas",
-    "_sello": "b9416545d82a"
   },
   {
     "ano": "2024",
@@ -8391,6 +8431,16 @@
   },
   {
     "ano": "2021",
+    "pais": "Ecuador",
+    "institucion": "Universidad Técnica Particular De Loja (Utpl)",
+    "nombre": "ACUERDO DE COOPERACIÓN E INTERCAMBIO ACADÉMICO ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA",
+    "tipo": "Cooperación E Intercambio Académico",
+    "link": "https://drive.google.com/file/d/1DI9mfzdlVwseF3s9iB8tcmZh5--UEMWr/view?usp=sharing",
+    "area": "Todas Las Áreas",
+    "_sello": "7683fed4fdad"
+  },
+  {
+    "ano": "2021",
     "pais": "El Salvador",
     "institucion": "Universidad De Oriente (Univo)",
     "nombre": "ACUERDO DE COOPERACIÓN E INTERCAMBIO ACADÉMICO ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD DE ORIENTE UNIVO (EL SALVADOR)",
@@ -10191,6 +10241,16 @@
   },
   {
     "ano": "2016",
+    "pais": "Ecuador",
+    "institucion": "Pontificia Universidad Católica Del Ecuador",
+    "nombre": "CONVENIO MARCO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA PONTIFICIA UNIVERSIDAD CATÓLICA DEL ECUADOR",
+    "tipo": "Cooperación E Intercambio Académico",
+    "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CI_2016_Universidad_Catolica_del_Ecuador_Ambato_01.pdf",
+    "area": "Todas Las Áreas",
+    "_sello": "31d4e5ce7e38"
+  },
+  {
+    "ano": "2016",
     "pais": "España",
     "institucion": "Universidad De La Rioja (Ur)",
     "nombre": "CONVENIO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD DE LA RIOJA",
@@ -10785,9 +10845,9 @@
     "institucion": "Universidad Nacional Mayor De San Marcos (Unmsm)",
     "nombre": "CONVENIO MARCO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS (UNMSM)",
     "tipo": "Manifestación De Intereses Comunes",
-    "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CI_2010_universidad_nacional_mayor_san_marcos.pdf",
+    "link": "https://drive.google.com/file/d/15sGLBQOUbEL5WJioy1sZAZ1lAAm_j3Tj/view?usp=sharing",
     "area": "Todas Las Áreas",
-    "_sello": "ce29be2306bf"
+    "_sello": "2bdc7d9c8b30"
   },
   {
     "ano": "2009",
@@ -10805,9 +10865,9 @@
     "institucion": "Technische Universität Hamburg",
     "nombre": "CONVENIO DE COOPERACIÓN EN EDUCACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y TECHNISCHE UNIVERSITÄT HAMBURG-HARBURG, ALEMANIA (TUHH)",
     "tipo": "Cooperación E Intercambio Académico",
-    "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CI_2009_technische_universit%C3%A4t_hamburgo_harburg_alemania.pdf",
+    "link": "https://drive.google.com/file/d/1rQ4S0-idt-WAbjzwachCc_XfPSWSmotA/view?usp=sharing",
     "area": "Ingeniería, Arquitectura, Urbanismo Y Afines",
-    "_sello": "5222326c1b71"
+    "_sello": "33e8f56541d8"
   },
   {
     "ano": "2009",
@@ -10985,9 +11045,9 @@
     "institucion": "Servicio Alemán De Intercambio Académico (Daad)",
     "nombre": "ACUERDO DE INTERCAMBIO ACADÉMICO PARA ESTANCIAS DE ESTUDIANTES DE LA UNIVERSIDAD NACIONAL DE COLOMBIA EN UNIVERSIDADES ALEMANAS, CELEBRADO ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y EL SERVICIO ALEMÁN DE INTERCAMBIO ACADÉMICO (DAAD)",
     "tipo": "Cooperación E Intercambio Académico",
-    "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CI_2007_daad_servicio_aleman_intercambio.pdf",
+    "link": "https://drive.google.com/file/d/1mo4N5Dkl9neDbme7tVC36Tl9z7-OnzNO/view?usp=sharing",
     "area": "Interdisciplinar",
-    "_sello": "b31af9a0f29f"
+    "_sello": "60d0daa9e70b"
   },
   {
     "ano": "2007",

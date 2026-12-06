@@ -17,7 +17,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 1,
+    "inscritos": 2,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -46,7 +46,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 1115,
+    "inscritos": 1168,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -55,6 +55,34 @@
     ],
     "score": 55,
     "_sello": "c4c777752cc3"
+  },
+  {
+    "titulo": "FrostByte",
+    "organizador": "FrostByte",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://frost-byte.devpost.com/",
+    "fechas": "Jan 02 - 17, 2027",
+    "fecha_cierre_iso": "2027-01-17",
+    "premio": "$1,000",
+    "temas": [
+      "Health",
+      "Machine Learning/AI",
+      "Beginner Friendly"
+    ],
+    "apto_principiantes": true,
+    "inscritos": 10,
+    "estado": "Próximamente",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación",
+      "Salud y biomédica"
+    ],
+    "score": 55,
+    "_sello": "88bcdf5ada31"
   },
   {
     "titulo": "QNX Global Hackathon",
@@ -74,7 +102,7 @@
       "Open Ended"
     ],
     "apto_principiantes": false,
-    "inscritos": 3794,
+    "inscritos": 3922,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -83,34 +111,6 @@
     ],
     "score": 50,
     "_sello": "49da2177e814"
-  },
-  {
-    "titulo": "FrostByte",
-    "organizador": "Vraelis",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://frost-byte.devpost.com/",
-    "fechas": "Jan 02 - 17, 2027",
-    "fecha_cierre_iso": "2027-01-17",
-    "premio": "$1,000",
-    "temas": [
-      "Health",
-      "Machine Learning/AI",
-      "Social Good"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 3,
-    "estado": "Próximamente",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación",
-      "Salud y biomédica"
-    ],
-    "score": 50,
-    "_sello": "88bcdf5ada31"
   },
   {
     "titulo": "Build with AI - PICO Space Program",
@@ -130,7 +130,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 707,
+    "inscritos": 740,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -158,7 +158,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 566,
+    "inscritos": 577,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -186,7 +186,7 @@
       "Robotic Process Automation"
     ],
     "apto_principiantes": false,
-    "inscritos": 501,
+    "inscritos": 502,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -314,7 +314,7 @@
       "Web"
     ],
     "apto_principiantes": true,
-    "inscritos": 113,
+    "inscritos": 140,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -341,7 +341,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 445,
+    "inscritos": 472,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -361,14 +361,14 @@
     "url": "https://hackstead.devpost.com/",
     "fechas": "Dec 06 - 20, 2026",
     "fecha_cierre_iso": "2026-12-20",
-    "premio": "$2,830",
+    "premio": "$2,930",
     "temas": [
       "Beginner Friendly",
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 61,
-    "estado": "Próximamente",
+    "inscritos": 75,
+    "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
       "Datos, IA y simulación"
@@ -394,7 +394,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 1873,
+    "inscritos": 1921,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -421,7 +421,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 1159,
+    "inscritos": 1201,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -448,7 +448,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 69,
+    "inscritos": 107,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -475,7 +475,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 112,
+    "inscritos": 122,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -483,6 +483,33 @@
     ],
     "score": 35,
     "_sello": "5ae7530cf890"
+  },
+  {
+    "titulo": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+    "organizador": "CodeTheCure",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://codethecure-winter-hackathon.devpost.com/",
+    "fechas": "Dec 19, 2026 - Jan 06, 2027",
+    "fecha_cierre_iso": "2027-01-06",
+    "premio": "$358,620",
+    "temas": [
+      "Education",
+      "Health",
+      "Beginner Friendly"
+    ],
+    "apto_principiantes": true,
+    "inscritos": 28,
+    "estado": "Próximamente",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Salud y biomédica"
+    ],
+    "score": 35,
+    "_sello": "739cb408d62f"
   },
   {
     "titulo": "HackOut! 2027",
@@ -502,7 +529,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 207,
+    "inscritos": 219,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -529,7 +556,7 @@
       "DevOps"
     ],
     "apto_principiantes": true,
-    "inscritos": 280,
+    "inscritos": 284,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -593,33 +620,6 @@
     "_sello": "7b8302b18684"
   },
   {
-    "titulo": "Zyrelyx Global AI Hackathon",
-    "organizador": "Zyrelyx",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "fechas": "Dec 01 - 07, 2026",
-    "fecha_cierre_iso": "2026-12-07",
-    "premio": "$15,000",
-    "temas": [
-      "Machine Learning/AI",
-      "Open Ended",
-      "Web"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 514,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 30,
-    "_sello": "fa9a3a42e5d5"
-  },
-  {
     "titulo": "Deck the Pixels",
     "organizador": "Google",
     "plataforma": "Devpost",
@@ -637,7 +637,7 @@
       "Low/No Code"
     ],
     "apto_principiantes": false,
-    "inscritos": 3484,
+    "inscritos": 3662,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -664,7 +664,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": false,
-    "inscritos": 862,
+    "inscritos": 882,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -691,7 +691,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 719,
+    "inscritos": 731,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -717,7 +717,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 819,
+    "inscritos": 835,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -743,7 +743,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 680,
+    "inscritos": 697,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -769,7 +769,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 1618,
+    "inscritos": 1635,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -795,7 +795,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 812,
+    "inscritos": 838,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -821,7 +821,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 1042,
+    "inscritos": 1066,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -848,7 +848,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 731,
+    "inscritos": 744,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -875,7 +875,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": false,
-    "inscritos": 38,
+    "inscritos": 47,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -902,7 +902,7 @@
       "Health"
     ],
     "apto_principiantes": false,
-    "inscritos": 8,
+    "inscritos": 10,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -929,7 +929,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 7762,
+    "inscritos": 8083,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -937,6 +937,33 @@
     ],
     "score": 30,
     "_sello": "4557fa4c64af"
+  },
+  {
+    "titulo": "Zyrelyx Global AI Hackathon",
+    "organizador": "Zyrelyx",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+    "fechas": "Dec 01 - 31, 2026",
+    "fecha_cierre_iso": "2026-12-31",
+    "premio": "$15,000",
+    "temas": [
+      "Machine Learning/AI",
+      "Open Ended",
+      "Web"
+    ],
+    "apto_principiantes": false,
+    "inscritos": 566,
+    "estado": "Abierto",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 30,
+    "_sello": "fa9a3a42e5d5"
   },
   {
     "titulo": "evensonarisnord",
@@ -955,7 +982,7 @@
       "Databases"
     ],
     "apto_principiantes": false,
-    "inscritos": 151,
+    "inscritos": 155,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -982,7 +1009,7 @@
       "Social Good"
     ],
     "apto_principiantes": false,
-    "inscritos": 207,
+    "inscritos": 217,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1009,7 +1036,7 @@
       "Social Good"
     ],
     "apto_principiantes": false,
-    "inscritos": 3495,
+    "inscritos": 3903,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1036,7 +1063,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": false,
-    "inscritos": 2217,
+    "inscritos": 2327,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1062,7 +1089,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 823,
+    "inscritos": 851,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -1089,7 +1116,7 @@
       "Voice skills"
     ],
     "apto_principiantes": false,
-    "inscritos": 1179,
+    "inscritos": 1586,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1116,7 +1143,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 56,
+    "inscritos": 60,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1142,7 +1169,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 606,
+    "inscritos": 629,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -1169,7 +1196,7 @@
       "Open Ended"
     ],
     "apto_principiantes": false,
-    "inscritos": 22,
+    "inscritos": 24,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1195,7 +1222,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 767,
+    "inscritos": 786,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -1221,7 +1248,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 468,
+    "inscritos": 484,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -1246,7 +1273,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": false,
-    "inscritos": 92,
+    "inscritos": 102,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1300,7 +1327,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 461,
+    "inscritos": 476,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1326,7 +1353,7 @@
       "Quantum"
     ],
     "apto_principiantes": true,
-    "inscritos": 293,
+    "inscritos": 294,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1353,7 +1380,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 233,
+    "inscritos": 269,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1380,7 +1407,7 @@
       "Productivity"
     ],
     "apto_principiantes": true,
-    "inscritos": 129,
+    "inscritos": 133,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1407,7 +1434,7 @@
       "Low/No Code"
     ],
     "apto_principiantes": true,
-    "inscritos": 223,
+    "inscritos": 247,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1434,7 +1461,7 @@
       "Design"
     ],
     "apto_principiantes": true,
-    "inscritos": 10,
+    "inscritos": 110,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1442,6 +1469,33 @@
     ],
     "score": 25,
     "_sello": "b9bea756c3cd"
+  },
+  {
+    "titulo": "Global FinTech Innovation Challenge 2026",
+    "organizador": "GlobalInnovationLeague",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://global-fintech-2026.devpost.com/",
+    "fechas": "Dec 20 - 27, 2026",
+    "fecha_cierre_iso": "2026-12-27",
+    "premio": "",
+    "temas": [
+      "Beginner Friendly",
+      "Fintech",
+      "Machine Learning/AI"
+    ],
+    "apto_principiantes": true,
+    "inscritos": 31,
+    "estado": "Próximamente",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 25,
+    "_sello": "49c3bd749b6b"
   },
   {
     "titulo": "SunnyHacks Jan 2027",
@@ -1461,7 +1515,7 @@
       "Productivity"
     ],
     "apto_principiantes": true,
-    "inscritos": 50,
+    "inscritos": 57,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1488,7 +1542,7 @@
       "Beginner Friendly"
     ],
     "apto_principiantes": true,
-    "inscritos": 286,
+    "inscritos": 305,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1515,7 +1569,7 @@
       "Beginner Friendly"
     ],
     "apto_principiantes": true,
-    "inscritos": 22,
+    "inscritos": 23,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1569,7 +1623,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 38,
+    "inscritos": 39,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1577,58 +1631,6 @@
     ],
     "score": 25,
     "_sello": "3fdc1849a5a8"
-  },
-  {
-    "titulo": "Dev Winter of Creativity",
-    "organizador": "Hackspire AI",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://devwoc.devpost.com/",
-    "fechas": "Dec 02 - 05, 2026",
-    "fecha_cierre_iso": "2026-12-05",
-    "premio": "",
-    "temas": [
-      "Enterprise",
-      "Low/No Code",
-      "Productivity"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 50,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 20,
-    "_sello": "7d8eade7bbfe"
-  },
-  {
-    "titulo": "Artificiathon 2026",
-    "organizador": "Monta Vista",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://artificiathon-2026.devpost.com/",
-    "fechas": "Nov 29 - Dec 06, 2026",
-    "fecha_cierre_iso": "2026-12-06",
-    "premio": "",
-    "temas": [
-      "Machine Learning/AI"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 20,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 20,
-    "_sello": "254a2685367b"
   },
   {
     "titulo": "Creators AI Winter Challenge",
@@ -1648,7 +1650,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 223,
+    "inscritos": 238,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1656,6 +1658,33 @@
     ],
     "score": 20,
     "_sello": "7b72ed4ace4f"
+  },
+  {
+    "titulo": "Dev Winter of Creativity",
+    "organizador": "Hackspire AI",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://devwoc.devpost.com/",
+    "fechas": "Dec 02 - 07, 2026",
+    "fecha_cierre_iso": "2026-12-07",
+    "premio": "",
+    "temas": [
+      "Enterprise",
+      "Low/No Code",
+      "Productivity"
+    ],
+    "apto_principiantes": false,
+    "inscritos": 61,
+    "estado": "Abierto",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 20,
+    "_sello": "7d8eade7bbfe"
   },
   {
     "titulo": "Build Your First AI App",
@@ -1675,7 +1704,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 999,
+    "inscritos": 1015,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1702,7 +1731,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 1376,
+    "inscritos": 1458,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1728,7 +1757,7 @@
       "Design"
     ],
     "apto_principiantes": false,
-    "inscritos": 3,
+    "inscritos": 105,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1755,7 +1784,7 @@
       "Education"
     ],
     "apto_principiantes": false,
-    "inscritos": 12,
+    "inscritos": 110,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1763,33 +1792,6 @@
     ],
     "score": 20,
     "_sello": "fa5deb1d5421"
-  },
-  {
-    "titulo": "CodeTheCure Winter Hackathon",
-    "organizador": "CodeTheCure",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://codethecure-winter-hackathon.devpost.com/",
-    "fechas": "Dec 19, 2026 - Jan 06, 2027",
-    "fecha_cierre_iso": "2027-01-06",
-    "premio": "",
-    "temas": [
-      "Education",
-      "Health",
-      "Social Good"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 21,
-    "estado": "Próximamente",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Salud y biomédica"
-    ],
-    "score": 20,
-    "_sello": "739cb408d62f"
   },
   {
     "titulo": "CSAIC Hack-AI-Thon",
@@ -1809,7 +1811,7 @@
       "Social Good"
     ],
     "apto_principiantes": false,
-    "inscritos": 44,
+    "inscritos": 45,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1836,7 +1838,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 1120,
+    "inscritos": 1126,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1863,7 +1865,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 12,
+    "inscritos": 16,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1965,7 +1967,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 69,
+    "inscritos": 90,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -1989,12 +1991,35 @@
       "Gaming"
     ],
     "apto_principiantes": true,
-    "inscritos": 4412,
+    "inscritos": 4612,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
     "score": 15,
     "_sello": "f16f1acd6713"
+  },
+  {
+    "titulo": "TechArenaX Vibe Coding Challenge — Season 01",
+    "organizador": "TecharenaX",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://techarenax-vcc-s01.devpost.com/",
+    "fechas": "Dec 06 - 09, 2026",
+    "fecha_cierre_iso": "2026-12-09",
+    "premio": "$50",
+    "temas": [
+      "Beginner Friendly"
+    ],
+    "apto_principiantes": true,
+    "inscritos": 35,
+    "estado": "Abierto",
+    "fuente": "Devpost API",
+    "areas_perfil": [],
+    "score": 15,
+    "_sello": "a093502dc119"
   },
   {
     "titulo": "SafeSpace Hacks - Judges Needed",
@@ -2014,35 +2039,12 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 619,
+    "inscritos": 628,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
     "score": 15,
     "_sello": "1615a060ca05"
-  },
-  {
-    "titulo": "TechArenaX Vibe Coding Challenge — Season 01",
-    "organizador": "TecharenaX",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://techarenax-vcc-s01.devpost.com/",
-    "fechas": "Dec 06 - 09, 2026",
-    "fecha_cierre_iso": "2026-12-09",
-    "premio": "$50",
-    "temas": [
-      "Beginner Friendly"
-    ],
-    "apto_principiantes": true,
-    "inscritos": 23,
-    "estado": "Próximamente",
-    "fuente": "Devpost API",
-    "areas_perfil": [],
-    "score": 15,
-    "_sello": "a093502dc119"
   },
   {
     "titulo": "Green Shift Hacks",
@@ -2061,7 +2063,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 358,
+    "inscritos": 364,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2086,7 +2088,7 @@
       "Low/No Code"
     ],
     "apto_principiantes": true,
-    "inscritos": 424,
+    "inscritos": 447,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2104,19 +2106,44 @@
     "url": "https://ryzehacks.devpost.com/",
     "fechas": "Dec 10 - 18, 2026",
     "fecha_cierre_iso": "2026-12-18",
-    "premio": "$2,720",
+    "premio": "$3,260",
     "temas": [
       "Education",
       "Beginner Friendly",
       "Productivity"
     ],
     "apto_principiantes": true,
-    "inscritos": 221,
+    "inscritos": 240,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
     "score": 15,
     "_sello": "0435a71cec16"
+  },
+  {
+    "titulo": "STEM For Tomorrow",
+    "organizador": "GlobalInnovationLeague",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://stem-for-tomorrow.devpost.com/",
+    "fechas": "Nov 30 - Dec 19, 2026",
+    "fecha_cierre_iso": "2026-12-19",
+    "premio": "$100",
+    "temas": [
+      "AR/VR",
+      "Beginner Friendly",
+      "Social Good"
+    ],
+    "apto_principiantes": true,
+    "inscritos": 167,
+    "estado": "Abierto",
+    "fuente": "Devpost API",
+    "areas_perfil": [],
+    "score": 15,
+    "_sello": "f78069d81876"
   },
   {
     "titulo": "Global Perceive Drawing Challenge",
@@ -2136,7 +2163,7 @@
       "Music/Art"
     ],
     "apto_principiantes": true,
-    "inscritos": 62,
+    "inscritos": 66,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2161,7 +2188,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 398,
+    "inscritos": 404,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2186,7 +2213,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 2217,
+    "inscritos": 2300,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2211,7 +2238,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 25,
+    "inscritos": 27,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2236,7 +2263,7 @@
       "Productivity"
     ],
     "apto_principiantes": true,
-    "inscritos": 136,
+    "inscritos": 139,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2261,36 +2288,12 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 95,
+    "inscritos": 99,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
     "score": 15,
     "_sello": "fe6935789b88"
-  },
-  {
-    "titulo": "Hack Cats 2026",
-    "organizador": "ACM",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://hack-cats-2026.devpost.com/",
-    "fechas": "Dec 05 - 06, 2026",
-    "fecha_cierre_iso": "2026-12-06",
-    "premio": "",
-    "temas": [
-      "Beginner Friendly",
-      "Cybersecurity"
-    ],
-    "apto_principiantes": true,
-    "inscritos": 0,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [],
-    "score": 5,
-    "_sello": "57b12dc90c69"
   },
   {
     "titulo": "Minimalist Hack",
@@ -2310,7 +2313,7 @@
       "Mobile"
     ],
     "apto_principiantes": true,
-    "inscritos": 4,
+    "inscritos": 22,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2334,7 +2337,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 60,
+    "inscritos": 69,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2359,7 +2362,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 4,
+    "inscritos": 5,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2384,12 +2387,37 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 299,
+    "inscritos": 309,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
     "score": 5,
     "_sello": "fe53db9b0cc2"
+  },
+  {
+    "titulo": "Meltdown Hacks",
+    "organizador": "Markham Hackers",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://meltdown-hacks.devpost.com/",
+    "fechas": "Dec 10 - 16, 2026",
+    "fecha_cierre_iso": "2026-12-16",
+    "premio": "",
+    "temas": [
+      "Beginner Friendly",
+      "Gaming",
+      "Open Ended"
+    ],
+    "apto_principiantes": true,
+    "inscritos": 0,
+    "estado": "Próximamente",
+    "fuente": "Devpost API",
+    "areas_perfil": [],
+    "score": 5,
+    "_sello": "7b0a2d653ea4"
   },
   {
     "titulo": "Arioron Think 2026",
@@ -2434,37 +2462,12 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 73,
+    "inscritos": 146,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
     "score": 5,
     "_sello": "83b1e676eab3"
-  },
-  {
-    "titulo": "STEM For Tomorrow",
-    "organizador": "GlobalInnovationLeague",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://stem-for-tomorrow.devpost.com/",
-    "fechas": "Nov 30 - Dec 19, 2026",
-    "fecha_cierre_iso": "2026-12-19",
-    "premio": "",
-    "temas": [
-      "AR/VR",
-      "Beginner Friendly",
-      "Social Good"
-    ],
-    "apto_principiantes": true,
-    "inscritos": 105,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [],
-    "score": 5,
-    "_sello": "f78069d81876"
   },
   {
     "titulo": "hack55",
@@ -2483,7 +2486,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 0,
+    "inscritos": 1,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2508,7 +2511,7 @@
       "Web"
     ],
     "apto_principiantes": true,
-    "inscritos": 120,
+    "inscritos": 132,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2533,7 +2536,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 1,
+    "inscritos": 101,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2558,7 +2561,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 1,
+    "inscritos": 100,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2583,7 +2586,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 39,
+    "inscritos": 41,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2608,7 +2611,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 48,
+    "inscritos": 56,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2633,7 +2636,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 428,
+    "inscritos": 432,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2658,7 +2661,7 @@
       "Design"
     ],
     "apto_principiantes": true,
-    "inscritos": 4,
+    "inscritos": 5,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2683,7 +2686,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 46,
+    "inscritos": 50,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2708,7 +2711,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 6,
+    "inscritos": 7,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2758,7 +2761,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 16,
+    "inscritos": 19,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2781,7 +2784,7 @@
       "Open Ended"
     ],
     "apto_principiantes": false,
-    "inscritos": 183,
+    "inscritos": 197,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],

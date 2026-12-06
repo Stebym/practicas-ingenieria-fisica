@@ -29,14 +29,21 @@ HEADERS = {
     "User-Agent": "PortalPracticasIPF/1.0 (+https://stebym.github.io/practicas-ingenieria-fisica/)",
 }
 # Sin fecha de cierre explícita, una convocatoria más vieja que esto se da por cerrada.
-DIAS_MAXIMOS_SIN_CIERRE = 40
+DIAS_MAXIMOS_SIN_CIERRE = 30
 
 TITULO_CONVOCATORIA_RE = re.compile(
     r"pr[aá]cticas?|practicantes?|pasant[ií]as?|aprendices|talento\s+(?:joven|b)\b|semillero", re.IGNORECASE
 )
 # Charlas, ferias y resultados no son convocatorias a las que uno se postule.
 TITULO_NO_CONVOCATORIA_RE = re.compile(
-    r"resultados?|listado|invitaci[oó]n|charla|feria|webinar|taller|seleccionad|ganador|modalidad\s+de\s+pr[aá]cticas", re.IGNORECASE
+    r"resultados?|listado|invitaci[oó]n|charla|feria|webinar|taller|seleccionad|ganador|modalidad\s+de\s+pr[aá]cticas|"
+    r"etapa\s+lectiva|aprendiz\s+sena|auxiliar\s+administrativ|servicio\s+al\s+cliente|call\s+center|enfermer[ií]a",
+    re.IGNORECASE,
+)
+CERRADA_TEXTO_RE = re.compile(
+    r"(?:ya\s+)?no\s+se\s+aceptan\s+(?:solicitudes|postulaciones|aplicaciones)|"
+    r"convocatoria\s+(?:cerrada|finalizada|vencida)|inscripciones\s+cerradas",
+    re.IGNORECASE,
 )
 CARRERA_AFIN_RE = re.compile(
     r"ingenier[ií]a\s+f[ií]sica|\bf[ií]sica\b|electromec[aá]nic|electr[oó]nic|el[eé]ctric|mecatr[oó]nic|"
@@ -139,6 +146,8 @@ def leer_feed(fuente, hoy=None):
             for patron in fuente.get("ignorar", []):
                 cuerpo = re.sub(patron, " ", cuerpo, flags=re.IGNORECASE)
             texto = f"{titulo} {cuerpo}"
+            if CERRADA_TEXTO_RE.search(texto):
+                continue
             carreras = sorted({m.group(0).lower() for m in CARRERA_AFIN_RE.finditer(texto)})
             if not carreras:
                 continue

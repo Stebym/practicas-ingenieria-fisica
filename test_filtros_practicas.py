@@ -1,0 +1,385 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Pruebas unitarias para los filtros estrictos de prácticas universitarias (bot_practicas.py)."""
+
+from datetime import date, timedelta
+import unittest
+
+import bot_practicas as bp
+import convocatorias_institucionales as ci
+
+
+class TestFiltrosPracticas(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.config_ramas = bp.load_json(bp.CONFIG_RAMAS_PATH)
+        cls.hoy = date.today()
+        cls.fecha_reciente = (cls.hoy - timedelta(days=3)).isoformat()
+        cls.fecha_vieja = (cls.hoy - timedelta(days=45)).isoformat()
+
+    def _make_job(
+        self,
+        titulo,
+        empresa,
+        ubicacion="Medellín, Antioquia",
+        descripcion="",
+        url="https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-prueba-12345",
+        fecha_publicacion=None,
+        tipo_empleo="Práctica",
+        estado_vigencia="Aviso abierto al momento del rastreo",
+    ):
+        return {
+            "titulo": titulo,
+            "empresa": empresa,
+            "ubicacion": ubicacion,
+            "descripcion_fuente": descripcion,
+            "url": url,
+            "fecha_publicacion": fecha_publicacion or self.fecha_reciente,
+            "tipo_empleo": tipo_empleo,
+            "estado_vigencia": estado_vigencia,
+            "fuente": "Test",
+        }
+
+    # ------------------------------------------------------------------
+    # 1. CASOS REALES QUE DEBEN PASAR (5/5)
+    # ------------------------------------------------------------------
+    def test_deben_pasar_casos_reales(self):
+        casos_validos = [
+            self._make_job(
+                titulo="Intern Developer (R26-8114)",
+                empresa="Rockwell Automation",
+                ubicacion="Medellín, Antioquia",
+                descripcion=(
+                    "We are looking for an undergraduate engineering student (Software, Physics, "
+                    "Electronics or Automation) to work with Python, PLC integration and industrial data."
+                ),
+                url="https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Medellin/Intern-Developer_R26-8114",
+            ),
+            self._make_job(
+                titulo="Practicante Transformación Digital y Mejora Continua",
+                empresa="Kimberly-Clark",
+                ubicacion="Medellín, Antioquia",
+                descripcion=(
+                    "Buscamos estudiante universitario de últimos semestres de Ingeniería Industrial, "
+                    "Física, Electrónica o Sistemas para liderar proyectos de automatización, Power BI y mejora continua."
+                ),
+            ),
+            self._make_job(
+                titulo="Practicante Análisis de Datos",
+                empresa="Mercado Libre",
+                ubicacion="Colombia · Remoto",
+                descripcion=(
+                    "Estudiante universitario de Ingeniería, Física, Estadística o Ciencia de Datos "
+                    "con conocimientos en SQL, Python y BI para analítica de operaciones."
+                ),
+            ),
+            self._make_job(
+                titulo="Practicante Universitario de Mantenimiento",
+                empresa="Cabot",
+                ubicacion="Cartagena, Bolívar",
+                descripcion=(
+                    "Estudiante universitario de Ingeniería Mecánica, Electromecánica, Eléctrica o Física "
+                    "para apoyar confiabilidad y mantenimiento industrial de planta."
+                ),
+            ),
+            self._make_job(
+                titulo="Practicante Profesional Ingeniería Industrial",
+                empresa="Leonisa",
+                ubicacion="Medellín, Antioquia",
+                descripcion=(
+                    "Estudiante universitario de pregrado en Ingeniería Industrial o afines para apoyar "
+                    "mejora continua, control de procesos productivos y análisis de indicadores en planta."
+                ),
+            ),
+        ]
+
+        for job in casos_validos:
+            with self.subTest(caso=f"{job['empresa']} - {job['titulo']}"):
+                self.assertFalse(
+                    bp.title_is_out_of_profile(
+                        job["titulo"], job["descripcion_fuente"], company=job["empresa"]
+                    ),
+                    msg=f"No debería descartarse en title_is_out_of_profile: {job['titulo']}",
+                )
+                self.assertTrue(
+                    bp.is_in_target_location(dict(job)),
+                    msg=f"Debería aprobar ubicación objetivo: {job['empresa']} ({job['ubicacion']})",
+                )
+                classified = bp.classify_and_score_job(dict(job), self.config_ramas)
+                self.assertIsNotNone(
+                    classified,
+                    msg=f"Debería aprobar classify_and_score_job: {job['empresa']} - {job['titulo']}",
+                )
+
+    # ------------------------------------------------------------------
+    # 2. CASOS REALES QUE DEBEN RECHAZARSE (11/11)
+    # ------------------------------------------------------------------
+    def test_deben_rechazarse_casos_reales(self):
+        casos_rechazados = [
+            self._make_job(
+                titulo="Auxiliar Administrativo",
+                empresa="IGGA",
+                descripcion="Apoyo administrativo, archivo y documentación general.",
+            ),
+            self._make_job(
+                titulo="Practicante Almacén y Logística",
+                empresa="Interaseo",
+                descripcion="Control de bodega, despachos e inventarios.",
+            ),
+            self._make_job(
+                titulo="Aprendiz Procesamiento de Facturas",
+                empresa="Holcim",
+                descripcion="Verificación y radicación de facturas y pagos a proveedores.",
+            ),
+            self._make_job(
+                titulo="Tecnólogo Electricidad Aprendiz SENA",
+                empresa="Technip",
+                descripcion="Aprendiz SENA en etapa productiva de tecnología en electricidad industrial.",
+            ),
+            self._make_job(
+                titulo="Structural Student (sena)",
+                empresa="Hatch",
+                descripcion="Student (SENA) supporting structural drafting for engineering projects.",
+            ),
+            self._make_job(
+                titulo="Practicante Soporte Técnico",
+                empresa="D1",
+                descripcion="Mesa de ayuda, mantenimiento de computadores e impresoras.",
+            ),
+            self._make_job(
+                titulo="Aprendiz Etapa Lectiva",
+                empresa="Envía",
+                descripcion="Patrocinio SENA en etapa lectiva y productiva.",
+            ),
+            self._make_job(
+                titulo="Practicante Administrativo en Salud",
+                empresa="Omnisalud",
+                descripcion="Apoyo administrativo en IPS, autorizaciones y radicación.",
+            ),
+            self._make_job(
+                titulo="Practicante Ventas",
+                empresa="BIOS",
+                descripcion="Apoyo al equipo comercial y seguimiento de ventas regionales.",
+            ),
+            self._make_job(
+                titulo="Practicante Administrativo",
+                empresa="Aris Mining",
+                descripcion="Apoyo administrativo en oficina de operaciones mineras.",
+            ),
+            self._make_job(
+                titulo="Practicante Almacén de Activos de TI",
+                empresa="Stanley Black & Decker",
+                descripcion="Control de inventario de activos de TI y bodega.",
+            ),
+            # Variante disfrazada real de Stanley Black & Decker: título "Practicante de IT"
+            self._make_job(
+                titulo="Practicante de IT",
+                empresa="Stanley Black & Decker",
+                descripcion=(
+                    "Asistente Administrativo – Almacén de Activos de TI. "
+                    "Entrega de equipos, control de inventarios y archivo de actas."
+                ),
+            ),
+        ]
+
+        for job in casos_rechazados:
+            with self.subTest(caso=f"{job['empresa']} - {job['titulo']}"):
+                self.assertTrue(
+                    bp.title_is_out_of_profile(
+                        job["titulo"], job["descripcion_fuente"], company=job["empresa"]
+                    ),
+                    msg=f"Debería rechazarse en title_is_out_of_profile: {job['empresa']} - {job['titulo']}",
+                )
+                classified = bp.classify_and_score_job(dict(job), self.config_ramas)
+                self.assertIsNone(
+                    classified,
+                    msg=f"Debería rechazarse en classify_and_score_job: {job['empresa']} - {job['titulo']}",
+                )
+
+    # ------------------------------------------------------------------
+    # 3. REGLAS SENA / RESCATE UNIVERSITARIO / LISTA NEGRA EXTENDIDA
+    # ------------------------------------------------------------------
+    def test_sena_y_rescate_universitario(self):
+        # Media (10° - 13°) y solo tecnólogo deben rechazarse
+        self.assertTrue(
+            bp.is_sena_or_tech_only(
+                "Aprendiz de Mantenimiento",
+                "Educación mínima: Educación Media (10° - 13°). Buscamos técnico o tecnólogo.",
+            )
+        )
+        self.assertTrue(
+            bp.is_sena_or_tech_only(
+                "Practicante Desarrollo",
+                "Requisito: solo tecnólogo en análisis y desarrollo de software.",
+            )
+        )
+        # Contrato de aprendizaje SENA que explícitamente pide universitario en ingeniería/datos SÍ pasa
+        self.assertFalse(
+            bp.is_sena_or_tech_only(
+                "Practicante Universitario de Ingeniería de Datos",
+                "Vinculación por contrato de aprendizaje SENA para estudiante universitario de Ingeniería o Ciencia de Datos.",
+            )
+        )
+
+    def test_lista_negra_terminos_normalizados(self):
+        titulos_bloqueados = [
+            "Practicante de Nómina y Talento Humano",
+            "Practicante Contabilidad y Cartera",
+            "Practicante Gestión Humana",
+            "Practicante Servicio al Cliente y Call Center",
+            "Practicante de Compras y Abastecimiento",
+            "Practicante Soporte TI Helpdesk",
+            "Practicante Alimentos y Bebidas",
+            "Practicante Ensamble Electrónico",
+            "Practicante Mercadeo y Comercial",
+            "Practicante de Recepción y Pagos",
+        ]
+        for titulo in titulos_bloqueados:
+            with self.subTest(titulo=titulo):
+                self.assertTrue(bp.title_is_out_of_profile(titulo, ""))
+
+    def test_lista_blanca_positiva_obligatoria(self):
+        # Sin nivel universitario (aprendiz sin mención de pregrado/universitario/ingeniería) debe rechazarse
+        job_sin_univ = self._make_job(
+            titulo="Aprendiz de Mantenimiento",
+            empresa="Empresa Industrial",
+            descripcion="Apoyo en taller de mantenimiento de máquinas de planta.",
+        )
+        self.assertIsNone(bp.classify_and_score_job(job_sin_univ, self.config_ramas))
+
+        # Universitario sin ninguna señal técnica fuerte debe rechazarse
+        job_sin_tech = self._make_job(
+            titulo="Practicante Universitario",
+            empresa="Empresa Genérica",
+            descripcion="Estudiante universitario para apoyo general en oficina y trámites.",
+        )
+        self.assertIsNone(bp.classify_and_score_job(job_sin_tech, self.config_ramas))
+
+    # ------------------------------------------------------------------
+    # 4. METADATOS, FRESCURA (30 DÍAS), CIERRE, CIUDAD Y SENIORIDAD
+    # ------------------------------------------------------------------
+    def test_frescura_30_dias_y_vacantes_cerradas(self):
+        self.assertEqual(bp.MAX_DIAS_PUBLICACION, 30)
+        self.assertEqual(ci.DIAS_MAXIMOS_SIN_CIERRE, 30)
+
+        # > 30 días en ISO -> rechazada
+        job_viejo = self._make_job(
+            titulo="Practicante Universitario Ciencia de Datos",
+            empresa="Tech Corp",
+            descripcion="Estudiante universitario de Ingeniería o Física para Python y SQL.",
+            fecha_publicacion=self.fecha_vieja,
+        )
+        self.assertIsNone(bp.classify_and_score_job(job_viejo, self.config_ramas))
+
+        # Texto relativo > 30 días -> stale
+        self.assertTrue(bp.is_publication_stale("Hace 35 días", today=self.hoy))
+        self.assertTrue(bp.is_publication_stale("Hace 2 meses", today=self.hoy))
+        self.assertTrue(bp.is_publication_stale("10 de octubre", today=date(2026, 12, 6)))
+        self.assertFalse(bp.is_publication_stale("Hace 12 días", today=self.hoy))
+
+        # Vacante cerrada ("No se aceptan solicitudes") -> rechazada
+        job_cerrado = self._make_job(
+            titulo="Practicante Universitario Ciencia de Datos",
+            empresa="Tech Corp",
+            descripcion="No se aceptan solicitudes. Estudiante universitario de Ingeniería para Python y SQL.",
+        )
+        self.assertIsNone(bp.classify_and_score_job(job_cerrado, self.config_ramas))
+
+    def test_coherencia_ciudad_url_y_descripcion(self):
+        # URL de ElEmpleo con "bogota" pero marcada erróneamente como Medellín
+        job_elempleo = self._make_job(
+            titulo="Practicante Universitario Desarrollo de Software",
+            empresa="Tech CO",
+            ubicacion="Medellín, Antioquia",
+            descripcion="Estudiante universitario de Ingeniería de Sistemas o Física con Python y SQL.",
+            url="https://www.elempleo.com/co/ofertas-trabajo/practicante-desarrollo-bogota-1886793989",
+        )
+        bp.validate_and_fix_city_coherence(job_elempleo)
+        self.assertEqual(job_elempleo["ubicacion"], "Bogotá, D.C.")
+        self.assertTrue(job_elempleo.get("ubicacion_corregida"))
+        self.assertEqual(job_elempleo.get("search_scope"), "COLOMBIA")
+
+        # Descripción declara Ubicación: Cali pero reportada como Medellín
+        job_desc_cali = self._make_job(
+            titulo="Practicante Universitario Automatización",
+            empresa="Planta Industrial",
+            ubicacion="Medellín, Antioquia",
+            descripcion="Ubicación: Cali, Valle del Cauca. Estudiante universitario de Ingeniería Electrónica.",
+            url="https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-123",
+        )
+        bp.validate_and_fix_city_coherence(job_desc_cali)
+        self.assertEqual(job_desc_cali["ubicacion"], "Cali, Valle del Cauca")
+
+    def test_excluir_senior_y_experiencia(self):
+        casos_exp = [
+            ("Senior Data Engineer", "Python, SQL, Spark"),
+            ("Principal Automation Engineer", "PLC y SCADA"),
+            ("Lead Software Developer", "Python y AWS"),
+            ("Practicante Ingeniería de Datos", "Requisito obligatorio: +2 años de experiencia en SQL y Power BI."),
+            ("Ingeniero de Automatización", "Mínimo +5 años de experiencia en control industrial."),
+        ]
+        for titulo, desc in casos_exp:
+            with self.subTest(titulo=titulo):
+                self.assertTrue(bp.is_senior_or_experienced_role(titulo, desc))
+                self.assertTrue(bp.title_is_out_of_profile(titulo, desc))
+
+        # Historia de la empresa ("más de 50 años en el mercado") NO debe disparar el filtro
+        self.assertFalse(
+            bp.is_senior_or_experienced_role(
+                "Practicante Universitario de Mantenimiento",
+                "Somos una compañía con más de 50 años en el mercado y 30 años de trayectoria industrial.",
+            )
+        )
+
+    # ------------------------------------------------------------------
+    # 5. ALERTAS DE INGLÉS B2+/C1 Y CERTIFICACIONES PAGAS + PRIORIDAD GEO
+    # ------------------------------------------------------------------
+    def test_alertas_ingles_y_certificaciones_pagas(self):
+        job_con_alertas = self._make_job(
+            titulo="Cloud & FinOps Intern",
+            empresa="Multinacional Tech",
+            ubicacion="Colombia · Remoto",
+            descripcion=(
+                "Undergraduate Engineering student with Python and SQL. "
+                "Mandatory English C1 conversational and AZ-900 + FinOps certification required."
+            ),
+        )
+        classified = bp.classify_and_score_job(job_con_alertas, self.config_ramas)
+        self.assertIsNotNone(classified)
+        self.assertTrue(classified["alerta_ingles_alto"])
+        self.assertTrue(classified["alerta_certificacion_paga"])
+        self.assertTrue(any("B2+/C1" in a for a in classified["alertas_requisitos"]))
+        self.assertTrue(any("AZ-900" in a and "FINOPS" in a for a in classified["alertas_requisitos"]))
+
+        # Nivel B1 lectura técnica NO debe activar alerta
+        alertas_b1 = bp.detect_requirement_alerts(
+            "Practicante Universitario de Datos",
+            "Nivel de inglés B1 (lectura técnica de documentación). Python y Power BI.",
+        )
+        self.assertFalse(alertas_b1["alerta_ingles_alto"])
+        self.assertFalse(alertas_b1["alerta_certificacion_paga"])
+
+    def test_priorizacion_geografica(self):
+        desc = "Estudiante universitario de Ingeniería Física o Electrónica con Python y SQL."
+        job_med = bp.classify_and_score_job(
+            self._make_job("Practicante Universitario de Datos", "Empresa A", "Medellín, Antioquia", desc),
+            self.config_ramas,
+        )
+        job_rem = bp.classify_and_score_job(
+            self._make_job("Practicante Universitario de Datos", "Empresa A", "Bogotá · Remoto", desc),
+            self.config_ramas,
+        )
+        job_ctg = bp.classify_and_score_job(
+            self._make_job("Practicante Universitario de Datos", "Empresa A", "Cartagena, Bolívar", desc),
+            self.config_ramas,
+        )
+        self.assertGreater(job_med["score_pensum"], job_rem["score_pensum"])
+        self.assertGreater(job_rem["score_pensum"], job_ctg["score_pensum"])
+
+        # Fuera de Colombia debe rechazarse en is_in_target_location
+        job_mx = self._make_job("Intern Developer", "Global Tech", "Ciudad de México, México", desc)
+        self.assertFalse(bp.is_in_target_location(job_mx))
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

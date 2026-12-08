@@ -46,7 +46,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 1168,
+    "inscritos": 1219,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -67,14 +67,14 @@
     "url": "https://frost-byte.devpost.com/",
     "fechas": "Jan 02 - 17, 2027",
     "fecha_cierre_iso": "2027-01-17",
-    "premio": "$1,000",
+    "premio": "$35,000",
     "temas": [
       "Health",
       "Machine Learning/AI",
       "Beginner Friendly"
     ],
     "apto_principiantes": true,
-    "inscritos": 10,
+    "inscritos": 12,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -102,7 +102,7 @@
       "Open Ended"
     ],
     "apto_principiantes": false,
-    "inscritos": 3922,
+    "inscritos": 4087,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -130,7 +130,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 740,
+    "inscritos": 806,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -141,32 +141,32 @@
     "_sello": "7f24629eb651"
   },
   {
-    "titulo": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+    "titulo": "AI in Finance: Investing & Financial Decisions",
     "organizador": "Open Health AI Collective",
     "plataforma": "Devpost",
     "tipo": "Hackatón",
     "modalidad": "En línea",
     "ubicacion": "En línea (internacional)",
     "pais": "Internacional",
-    "url": "https://ai-for-medicine.devpost.com/",
-    "fechas": "Nov 04 - Dec 06, 2026",
-    "fecha_cierre_iso": "2026-12-06",
+    "url": "https://ai-in-finance-investing.devpost.com/",
+    "fechas": "Dec 10, 2026 - Jan 10, 2027",
+    "fecha_cierre_iso": "2027-01-10",
     "premio": "",
     "temas": [
       "Beginner Friendly",
-      "Health",
+      "Fintech",
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 577,
-    "estado": "Abierto",
+    "inscritos": 1,
+    "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
       "Datos, IA y simulación",
       "Salud y biomédica"
     ],
     "score": 45,
-    "_sello": "fc89b89c5ad0"
+    "_sello": "c80521c9acd4"
   },
   {
     "titulo": "Syntax Summit",
@@ -186,7 +186,7 @@
       "Robotic Process Automation"
     ],
     "apto_principiantes": false,
-    "inscritos": 502,
+    "inscritos": 505,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -314,7 +314,7 @@
       "Web"
     ],
     "apto_principiantes": true,
-    "inscritos": 140,
+    "inscritos": 173,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -341,7 +341,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 472,
+    "inscritos": 546,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -349,6 +349,33 @@
     ],
     "score": 35,
     "_sello": "330e4d6d6d47"
+  },
+  {
+    "titulo": "AI Sprouts Winter Hackathon",
+    "organizador": "AI Sprouts",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+    "fechas": "Dec 12 - 13, 2026",
+    "fecha_cierre_iso": "2026-12-13",
+    "premio": "$100",
+    "temas": [
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Web"
+    ],
+    "apto_principiantes": true,
+    "inscritos": 6,
+    "estado": "Próximamente",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 35,
+    "_sello": "6dc269b0af64"
   },
   {
     "titulo": "Hackstead: Winterfest",
@@ -367,7 +394,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 75,
+    "inscritos": 109,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -394,7 +421,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 1921,
+    "inscritos": 1978,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -421,7 +448,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 1201,
+    "inscritos": 1257,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -441,14 +468,14 @@
     "url": "https://forgehacks-december-2026.devpost.com/",
     "fechas": "Dec 20 - 27, 2026",
     "fecha_cierre_iso": "2026-12-27",
-    "premio": "$11,808",
+    "premio": "$29,961",
     "temas": [
       "Beginner Friendly",
       "Machine Learning/AI",
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 107,
+    "inscritos": 163,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -468,14 +495,14 @@
     "url": "https://hackthefashion-global-26.devpost.com/",
     "fechas": "Dec 08 - 31, 2026",
     "fecha_cierre_iso": "2026-12-31",
-    "premio": "$10,000",
+    "premio": "$5,000",
     "temas": [
       "AR/VR",
       "Beginner Friendly",
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 122,
+    "inscritos": 143,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -502,7 +529,7 @@
       "Beginner Friendly"
     ],
     "apto_principiantes": true,
-    "inscritos": 28,
+    "inscritos": 37,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -529,7 +556,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 219,
+    "inscritos": 238,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -556,7 +583,7 @@
       "DevOps"
     ],
     "apto_principiantes": true,
-    "inscritos": 284,
+    "inscritos": 288,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -583,7 +610,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 97,
+    "inscritos": 100,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -610,7 +637,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 17,
+    "inscritos": 19,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -618,60 +645,6 @@
     ],
     "score": 35,
     "_sello": "7b8302b18684"
-  },
-  {
-    "titulo": "Deck the Pixels",
-    "organizador": "Google",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://deckthepixels.devpost.com/",
-    "fechas": "Nov 10 - Dec 07, 2026",
-    "fecha_cierre_iso": "2026-12-07",
-    "premio": "$25,000",
-    "temas": [
-      "Design",
-      "Machine Learning/AI",
-      "Low/No Code"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 3662,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 30,
-    "_sello": "d40e21ade6aa"
-  },
-  {
-    "titulo": "Learn AR with SPECS",
-    "organizador": "Devpost",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://learn-specs.devpost.com/",
-    "fechas": "Nov 10 - Dec 07, 2026",
-    "fecha_cierre_iso": "2026-12-07",
-    "premio": "$2,500",
-    "temas": [
-      "AR/VR",
-      "Design",
-      "Machine Learning/AI"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 882,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 30,
-    "_sello": "7acd47a97142"
   },
   {
     "titulo": "AWS MSP AI Hackathon",
@@ -691,7 +664,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 731,
+    "inscritos": 752,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -699,32 +672,6 @@
     ],
     "score": 30,
     "_sello": "60f8ae21586b"
-  },
-  {
-    "titulo": "BENIN Fongbe Tonal ASR Challenge",
-    "organizador": "Zindi",
-    "plataforma": "Zindi",
-    "tipo": "Competencia de datos / IA",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
-    "fechas": "2026-11-20 a 2026-12-13",
-    "fecha_cierre_iso": "2026-12-13",
-    "premio": "$5 000 USD",
-    "temas": [
-      "Ciencia de datos",
-      "IA"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 835,
-    "estado": "Abierto",
-    "fuente": "Zindi API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 30,
-    "_sello": "d92a40515e82"
   },
   {
     "titulo": "HOTOSM African Highway Segmentation Challenge",
@@ -743,7 +690,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 697,
+    "inscritos": 721,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -753,15 +700,15 @@
     "_sello": "29288f140424"
   },
   {
-    "titulo": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
+    "titulo": "BENIN Fongbe Tonal ASR Challenge",
     "organizador": "Zindi",
     "plataforma": "Zindi",
     "tipo": "Competencia de datos / IA",
     "modalidad": "En línea",
     "ubicacion": "En línea (internacional)",
     "pais": "Internacional",
-    "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
-    "fechas": "2026-10-16 a 2026-12-13",
+    "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
+    "fechas": "2026-11-20 a 2026-12-13",
     "fecha_cierre_iso": "2026-12-13",
     "premio": "$5 000 USD",
     "temas": [
@@ -769,14 +716,14 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 1635,
+    "inscritos": 862,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
       "Datos, IA y simulación"
     ],
     "score": 30,
-    "_sello": "31abd1a02304"
+    "_sello": "d92a40515e82"
   },
   {
     "titulo": "Dis-Chem Product Data Enrichment Challenge",
@@ -795,7 +742,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 838,
+    "inscritos": 869,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -803,6 +750,32 @@
     ],
     "score": 30,
     "_sello": "c98f00555dfe"
+  },
+  {
+    "titulo": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
+    "organizador": "Zindi",
+    "plataforma": "Zindi",
+    "tipo": "Competencia de datos / IA",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
+    "fechas": "2026-10-16 a 2026-12-13",
+    "fecha_cierre_iso": "2026-12-13",
+    "premio": "$5 000 USD",
+    "temas": [
+      "Ciencia de datos",
+      "IA"
+    ],
+    "apto_principiantes": false,
+    "inscritos": 1653,
+    "estado": "Abierto",
+    "fuente": "Zindi API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 30,
+    "_sello": "31abd1a02304"
   },
   {
     "titulo": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)",
@@ -821,7 +794,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 1066,
+    "inscritos": 1107,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -848,7 +821,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 744,
+    "inscritos": 763,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -856,33 +829,6 @@
     ],
     "score": 30,
     "_sello": "7b678575a44d"
-  },
-  {
-    "titulo": "Women in Data 2026",
-    "organizador": "women in data",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://women-in-data-2026.devpost.com/",
-    "fechas": "Dec 15 - 18, 2026",
-    "fecha_cierre_iso": "2026-12-18",
-    "premio": "€500",
-    "temas": [
-      "Education",
-      "Fintech",
-      "Machine Learning/AI"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 47,
-    "estado": "Próximamente",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 30,
-    "_sello": "57647fd68733"
   },
   {
     "titulo": "Hack4Service: AcessHack",
@@ -902,14 +848,41 @@
       "Health"
     ],
     "apto_principiantes": false,
-    "inscritos": 10,
-    "estado": "Próximamente",
+    "inscritos": 33,
+    "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
       "Salud y biomédica"
     ],
     "score": 30,
     "_sello": "f17c91ff6c9d"
+  },
+  {
+    "titulo": "Women in Data 2026",
+    "organizador": "women in data",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://women-in-data-2026.devpost.com/",
+    "fechas": "Dec 15 - 18, 2026",
+    "fecha_cierre_iso": "2026-12-18",
+    "premio": "€500",
+    "temas": [
+      "Education",
+      "Fintech",
+      "Machine Learning/AI"
+    ],
+    "apto_principiantes": false,
+    "inscritos": 56,
+    "estado": "Próximamente",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 30,
+    "_sello": "57647fd68733"
   },
   {
     "titulo": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -929,7 +902,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 8083,
+    "inscritos": 8448,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -956,7 +929,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 566,
+    "inscritos": 605,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -964,6 +937,31 @@
     ],
     "score": 30,
     "_sello": "fa9a3a42e5d5"
+  },
+  {
+    "titulo": "CSAI RESEARCH | WINTER 26",
+    "organizador": "Cal Poly San Luis Obispo",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://csai-research-winter-26.devpost.com/",
+    "fechas": "Dec 08 - 31, 2026",
+    "fecha_cierre_iso": "2026-12-31",
+    "premio": "$1,000",
+    "temas": [
+      "Machine Learning/AI"
+    ],
+    "apto_principiantes": false,
+    "inscritos": 0,
+    "estado": "Próximamente",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 30,
+    "_sello": "728405c365ea"
   },
   {
     "titulo": "evensonarisnord",
@@ -982,7 +980,7 @@
       "Databases"
     ],
     "apto_principiantes": false,
-    "inscritos": 155,
+    "inscritos": 156,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -990,6 +988,33 @@
     ],
     "score": 30,
     "_sello": "68b62791560f"
+  },
+  {
+    "titulo": "Codeathon '27",
+    "organizador": "SECE",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://codeathon-27.devpost.com/",
+    "fechas": "Dec 07, 2026 - Jan 06, 2027",
+    "fecha_cierre_iso": "2027-01-06",
+    "premio": "₹35,000",
+    "temas": [
+      "Blockchain",
+      "Cybersecurity",
+      "Machine Learning/AI"
+    ],
+    "apto_principiantes": false,
+    "inscritos": 8,
+    "estado": "Abierto",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 30,
+    "_sello": "b4d5967e6c78"
   },
   {
     "titulo": "checkpoint 1 — games for good",
@@ -1009,7 +1034,7 @@
       "Social Good"
     ],
     "apto_principiantes": false,
-    "inscritos": 217,
+    "inscritos": 229,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1036,7 +1061,7 @@
       "Social Good"
     ],
     "apto_principiantes": false,
-    "inscritos": 3903,
+    "inscritos": 4230,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1063,7 +1088,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": false,
-    "inscritos": 2327,
+    "inscritos": 2496,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1089,7 +1114,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 851,
+    "inscritos": 872,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -1116,7 +1141,7 @@
       "Voice skills"
     ],
     "apto_principiantes": false,
-    "inscritos": 1586,
+    "inscritos": 2177,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1143,7 +1168,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 60,
+    "inscritos": 69,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1169,7 +1194,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 629,
+    "inscritos": 652,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -1196,7 +1221,7 @@
       "Open Ended"
     ],
     "apto_principiantes": false,
-    "inscritos": 24,
+    "inscritos": 28,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1222,7 +1247,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 786,
+    "inscritos": 822,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -1248,7 +1273,7 @@
       "IA"
     ],
     "apto_principiantes": false,
-    "inscritos": 484,
+    "inscritos": 500,
     "estado": "Abierto",
     "fuente": "Zindi API",
     "areas_perfil": [
@@ -1256,6 +1281,32 @@
     ],
     "score": 30,
     "_sello": "f1349319de16"
+  },
+  {
+    "titulo": "CSIR-INSTI FarmEdge TinyML Challenge",
+    "organizador": "Zindi",
+    "plataforma": "Zindi",
+    "tipo": "Competencia de datos / IA",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+    "fechas": "2026-12-04 a 2027-03-01",
+    "fecha_cierre_iso": "2027-03-01",
+    "premio": "$1 000 USD",
+    "temas": [
+      "Ciencia de datos",
+      "IA"
+    ],
+    "apto_principiantes": false,
+    "inscritos": 22,
+    "estado": "Abierto",
+    "fuente": "Zindi API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 30,
+    "_sello": "857c41374b59"
   },
   {
     "titulo": "MACHINE AGE",
@@ -1273,7 +1324,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": false,
-    "inscritos": 102,
+    "inscritos": 116,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1300,7 +1351,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 108,
+    "inscritos": 112,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1308,33 +1359,6 @@
     ],
     "score": 30,
     "_sello": "5c120d11a573"
-  },
-  {
-    "titulo": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-    "organizador": "ML Empowerment Foundation",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://ml-build-challenge-4.devpost.com/",
-    "fechas": "Nov 01 - Dec 09, 2026",
-    "fecha_cierre_iso": "2026-12-09",
-    "premio": "",
-    "temas": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
-      "Social Good"
-    ],
-    "apto_principiantes": true,
-    "inscritos": 476,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 25,
-    "_sello": "6f61e4d9e3c4"
   },
   {
     "titulo": "Taskforge",
@@ -1380,7 +1404,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 269,
+    "inscritos": 294,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1388,6 +1412,33 @@
     ],
     "score": 25,
     "_sello": "ab0e10fff244"
+  },
+  {
+    "titulo": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+    "organizador": "ML Empowerment Foundation",
+    "plataforma": "Devpost",
+    "tipo": "Hackatón",
+    "modalidad": "En línea",
+    "ubicacion": "En línea (internacional)",
+    "pais": "Internacional",
+    "url": "https://ml-build-challenge-4.devpost.com/",
+    "fechas": "Nov 01 - Dec 16, 2026",
+    "fecha_cierre_iso": "2026-12-16",
+    "premio": "",
+    "temas": [
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Social Good"
+    ],
+    "apto_principiantes": true,
+    "inscritos": 494,
+    "estado": "Abierto",
+    "fuente": "Devpost API",
+    "areas_perfil": [
+      "Datos, IA y simulación"
+    ],
+    "score": 25,
+    "_sello": "6f61e4d9e3c4"
   },
   {
     "titulo": "OVO Hack 48",
@@ -1407,7 +1458,7 @@
       "Productivity"
     ],
     "apto_principiantes": true,
-    "inscritos": 133,
+    "inscritos": 135,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1434,7 +1485,7 @@
       "Low/No Code"
     ],
     "apto_principiantes": true,
-    "inscritos": 247,
+    "inscritos": 265,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1461,7 +1512,7 @@
       "Design"
     ],
     "apto_principiantes": true,
-    "inscritos": 110,
+    "inscritos": 150,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1488,7 +1539,7 @@
       "Machine Learning/AI"
     ],
     "apto_principiantes": true,
-    "inscritos": 31,
+    "inscritos": 67,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1515,7 +1566,7 @@
       "Productivity"
     ],
     "apto_principiantes": true,
-    "inscritos": 57,
+    "inscritos": 62,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1542,7 +1593,7 @@
       "Beginner Friendly"
     ],
     "apto_principiantes": true,
-    "inscritos": 305,
+    "inscritos": 319,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1623,7 +1674,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 39,
+    "inscritos": 41,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1633,58 +1684,29 @@
     "_sello": "3fdc1849a5a8"
   },
   {
-    "titulo": "Creators AI Winter Challenge",
-    "organizador": "Creators AI",
+    "titulo": "Artificiathon 2026",
+    "organizador": "Monta Vista",
     "plataforma": "Devpost",
     "tipo": "Hackatón",
     "modalidad": "En línea",
     "ubicacion": "En línea (internacional)",
     "pais": "Internacional",
-    "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "fechas": "Nov 19 - Dec 06, 2026",
-    "fecha_cierre_iso": "2026-12-06",
+    "url": "https://artificiathon-2026.devpost.com/",
+    "fechas": "Nov 29 - Dec 08, 2026",
+    "fecha_cierre_iso": "2026-12-08",
     "premio": "",
     "temas": [
-      "Enterprise",
-      "Fintech",
-      "Productivity"
+      "Machine Learning/AI"
     ],
     "apto_principiantes": false,
-    "inscritos": 238,
+    "inscritos": 27,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
       "Datos, IA y simulación"
     ],
     "score": 20,
-    "_sello": "7b72ed4ace4f"
-  },
-  {
-    "titulo": "Dev Winter of Creativity",
-    "organizador": "Hackspire AI",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://devwoc.devpost.com/",
-    "fechas": "Dec 02 - 07, 2026",
-    "fecha_cierre_iso": "2026-12-07",
-    "premio": "",
-    "temas": [
-      "Enterprise",
-      "Low/No Code",
-      "Productivity"
-    ],
-    "apto_principiantes": false,
-    "inscritos": 61,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [
-      "Datos, IA y simulación"
-    ],
-    "score": 20,
-    "_sello": "7d8eade7bbfe"
+    "_sello": "254a2685367b"
   },
   {
     "titulo": "Build Your First AI App",
@@ -1704,7 +1726,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 1015,
+    "inscritos": 1038,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1731,7 +1753,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 1458,
+    "inscritos": 1529,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1757,7 +1779,7 @@
       "Design"
     ],
     "apto_principiantes": false,
-    "inscritos": 105,
+    "inscritos": 138,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1784,7 +1806,7 @@
       "Education"
     ],
     "apto_principiantes": false,
-    "inscritos": 110,
+    "inscritos": 143,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1811,7 +1833,7 @@
       "Social Good"
     ],
     "apto_principiantes": false,
-    "inscritos": 45,
+    "inscritos": 48,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1838,7 +1860,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 1126,
+    "inscritos": 1134,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1865,7 +1887,7 @@
       "Productivity"
     ],
     "apto_principiantes": false,
-    "inscritos": 16,
+    "inscritos": 25,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [
@@ -1950,29 +1972,344 @@
     "_sello": "c8432b3f4972"
   },
   {
-    "titulo": "Zero-G Hacks",
-    "organizador": "Zero-G CAD",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://zero-g-hacks.devpost.com/",
-    "fechas": "Dec 04 - 07, 2026",
-    "fecha_cierre_iso": "2026-12-07",
-    "premio": "$120",
-    "temas": [
-      "Beginner Friendly",
-      "Design",
-      "Open Ended"
-    ],
-    "apto_principiantes": true,
-    "inscritos": 90,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
+    "titulo": "RETO Stock Price | ReTo Eco-Solutions Inc . Stock Quote (U.S.:...",
+    "organizador": "marketwatch.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://www.marketwatch.com/investing/stock/reto",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · www.marketwatch.com",
     "areas_perfil": [],
-    "score": 15,
-    "_sello": "88ac147e8655"
+    "score": 20,
+    "_sello": "7a3da28502c5"
+  },
+  {
+    "titulo": "RETO : ReTo Eco-Solutions Inc Latest Stock Price, Analysis, News...",
+    "organizador": "stocktwits.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://stocktwits.com/symbol/RETO",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · stocktwits.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "62b78b8e3787"
+  },
+  {
+    "titulo": "ReTo Eco-Solutions ( RETO ) Stock Price & Overview",
+    "organizador": "stockanalysis.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://stockanalysis.com/stocks/reto/",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · stockanalysis.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "f06c829edc84"
+  },
+  {
+    "titulo": "Shop – RETO Project",
+    "organizador": "retoproject.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://retoproject.com/collections/shop",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · retoproject.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "8e37c472efd7"
+  },
+  {
+    "titulo": "ReTo Eco-Solutions ( RETO ) Stock Price, News & Analysis",
+    "organizador": "marketbeat.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://www.marketbeat.com/stocks/NASDAQ/RETO/",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · www.marketbeat.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "3068da0ba911"
+  },
+  {
+    "titulo": "RETO Project",
+    "organizador": "retoproject.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://retoproject.com/",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · retoproject.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "bf16d277bb09"
+  },
+  {
+    "titulo": "ReTo Eco-Solutions, Inc. Class A Shares ( RETO ) - Nasdaq",
+    "organizador": "nasdaq.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://www.nasdaq.com/market-activity/stocks/reto",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · www.nasdaq.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "586c7855fcbc"
+  },
+  {
+    "titulo": "RETO Stock Quote Price and Forecast | CNN",
+    "organizador": "cnn.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://www.cnn.com/markets/stocks/RETO",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · www.cnn.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "1a2725668e47"
+  },
+  {
+    "titulo": "Hackathon - Wikipedia",
+    "organizador": "en.wikipedia.org",
+    "plataforma": "Búsqueda web",
+    "tipo": "Hackatón",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://en.wikipedia.org/wiki/Hackathon",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · en.wikipedia.org",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "ceb35803e084"
+  },
+  {
+    "titulo": "Upcoming Hackathons 2026 | Hackathon Radar",
+    "organizador": "hackathonradar.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Hackatón",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://www.hackathonradar.com/",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · www.hackathonradar.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "1b50eb4cbc38"
+  },
+  {
+    "titulo": "What Is a Hackathon and Why Attend One? - Coursera",
+    "organizador": "coursera.org",
+    "plataforma": "Búsqueda web",
+    "tipo": "Hackatón",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://www.coursera.org/articles/what-is-a-hackathon",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · www.coursera.org",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "f3162775a253"
+  },
+  {
+    "titulo": "Hackathon",
+    "organizador": "hackathon.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Hackatón",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://www.hackathon.com/",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · www.hackathon.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "04c78e4cc017"
+  },
+  {
+    "titulo": "What is a Hackathon ?",
+    "organizador": "tips.hackathon.com",
+    "plataforma": "Búsqueda web",
+    "tipo": "Hackatón",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://tips.hackathon.com/article/what-is-a-hackathon",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · tips.hackathon.com",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "d8ee8109a4e2"
+  },
+  {
+    "titulo": "Home - Hackathon",
+    "organizador": "hackathon.ae",
+    "plataforma": "Búsqueda web",
+    "tipo": "Hackatón",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://hackathon.ae/",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · hackathon.ae",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "870f0f3ab5fd"
+  },
+  {
+    "titulo": "HackIndia - India's Largest Hackathon Platform",
+    "organizador": "hackindia.org",
+    "plataforma": "Búsqueda web",
+    "tipo": "Hackatón",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://hackindia.org/",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · hackindia.org",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "f23dba1667bc"
+  },
+  {
+    "titulo": "Convocatoria - scc.guanajuato.gob.mx",
+    "organizador": "scc.guanajuato.gob.mx",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://scc.guanajuato.gob.mx/print_format/convocatoria.php?ydbb09qx4taws9qa2Nbl3dWnu9W2qZimrJpwyNfg3tir5NS-utfVyKOr",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · scc.guanajuato.gob.mx",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "7fe8167ea08e"
+  },
+  {
+    "titulo": "Convocatoria - scc.guanajuato.gob.mx",
+    "organizador": "scc.guanajuato.gob.mx",
+    "plataforma": "Búsqueda web",
+    "tipo": "Reto / convocatoria",
+    "modalidad": "Confirmar en la fuente",
+    "ubicacion": "Colombia",
+    "pais": "Colombia",
+    "url": "https://scc.guanajuato.gob.mx/print_format/convocatoria.php?ydbb09qx4taws9qa2Nbl3dWnu9W2p5uprZ5wyNfg3tir5NS-utfVyKOr",
+    "fechas": "Verificar vigencia en la fuente",
+    "fecha_cierre_iso": "",
+    "premio": "",
+    "temas": [],
+    "descripcion": "",
+    "estado": "Verificar vigencia",
+    "fuente": "Búsqueda web · scc.guanajuato.gob.mx",
+    "areas_perfil": [],
+    "score": 20,
+    "_sello": "4779f1d44314"
   },
   {
     "titulo": "Reddit’s Game of the Day Hackathon",
@@ -1991,7 +2328,7 @@
       "Gaming"
     ],
     "apto_principiantes": true,
-    "inscritos": 4612,
+    "inscritos": 4897,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2014,7 +2351,7 @@
       "Beginner Friendly"
     ],
     "apto_principiantes": true,
-    "inscritos": 35,
+    "inscritos": 58,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2039,7 +2376,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 628,
+    "inscritos": 655,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2063,7 +2400,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 364,
+    "inscritos": 378,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2088,7 +2425,7 @@
       "Low/No Code"
     ],
     "apto_principiantes": true,
-    "inscritos": 447,
+    "inscritos": 466,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2113,7 +2450,7 @@
       "Productivity"
     ],
     "apto_principiantes": true,
-    "inscritos": 240,
+    "inscritos": 280,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2138,7 +2475,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 167,
+    "inscritos": 217,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2163,7 +2500,7 @@
       "Music/Art"
     ],
     "apto_principiantes": true,
-    "inscritos": 66,
+    "inscritos": 70,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2188,7 +2525,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 404,
+    "inscritos": 414,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2213,7 +2550,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 2300,
+    "inscritos": 2388,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2238,7 +2575,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 27,
+    "inscritos": 30,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2263,7 +2600,7 @@
       "Productivity"
     ],
     "apto_principiantes": true,
-    "inscritos": 139,
+    "inscritos": 140,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2288,37 +2625,12 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 99,
+    "inscritos": 104,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
     "score": 15,
     "_sello": "fe6935789b88"
-  },
-  {
-    "titulo": "Minimalist Hack",
-    "organizador": "GlushkovCompany",
-    "plataforma": "Devpost",
-    "tipo": "Hackatón",
-    "modalidad": "En línea",
-    "ubicacion": "En línea (internacional)",
-    "pais": "Internacional",
-    "url": "https://minimum-hack.devpost.com/",
-    "fechas": "Dec 05 - 07, 2026",
-    "fecha_cierre_iso": "2026-12-07",
-    "premio": "",
-    "temas": [
-      "Beginner Friendly",
-      "Gaming",
-      "Mobile"
-    ],
-    "apto_principiantes": true,
-    "inscritos": 22,
-    "estado": "Abierto",
-    "fuente": "Devpost API",
-    "areas_perfil": [],
-    "score": 5,
-    "_sello": "fa550d8eeef7"
   },
   {
     "titulo": "Peninsula Innovation Hackathon",
@@ -2337,7 +2649,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 69,
+    "inscritos": 73,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2362,7 +2674,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 5,
+    "inscritos": 8,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2387,7 +2699,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 309,
+    "inscritos": 319,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2412,7 +2724,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 0,
+    "inscritos": 3,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2437,7 +2749,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 10,
+    "inscritos": 12,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2462,7 +2774,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 146,
+    "inscritos": 174,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2486,7 +2798,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 1,
+    "inscritos": 2,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2511,7 +2823,7 @@
       "Web"
     ],
     "apto_principiantes": true,
-    "inscritos": 132,
+    "inscritos": 140,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2536,7 +2848,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 101,
+    "inscritos": 133,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2561,7 +2873,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 100,
+    "inscritos": 129,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2586,7 +2898,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 41,
+    "inscritos": 45,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2611,7 +2923,7 @@
       "Education"
     ],
     "apto_principiantes": true,
-    "inscritos": 56,
+    "inscritos": 61,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2636,7 +2948,7 @@
       "Open Ended"
     ],
     "apto_principiantes": true,
-    "inscritos": 432,
+    "inscritos": 440,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2661,7 +2973,7 @@
       "Design"
     ],
     "apto_principiantes": true,
-    "inscritos": 5,
+    "inscritos": 6,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2686,7 +2998,7 @@
       "Social Good"
     ],
     "apto_principiantes": true,
-    "inscritos": 50,
+    "inscritos": 55,
     "estado": "Abierto",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2761,7 +3073,7 @@
       "Web"
     ],
     "apto_principiantes": false,
-    "inscritos": 19,
+    "inscritos": 20,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],
@@ -2784,7 +3096,7 @@
       "Open Ended"
     ],
     "apto_principiantes": false,
-    "inscritos": 197,
+    "inscritos": 216,
     "estado": "Próximamente",
     "fuente": "Devpost API",
     "areas_perfil": [],

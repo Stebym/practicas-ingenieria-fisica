@@ -380,6 +380,113 @@ class TestFiltrosPracticas(unittest.TestCase):
         job_mx = self._make_job("Intern Developer", "Global Tech", "Ciudad de México, México", desc)
         self.assertFalse(bp.is_in_target_location(job_mx))
 
+        # Presencial fuera de Antioquia: aceptar núcleo técnico (Mantenimiento/Metrología) y rechazar Industrial genérico en Bogotá
+        job_bog_ind = self._make_job(
+            "Practicante Ingeniería Industrial",
+            "Alkosto",
+            "Bogotá, D.C.",
+            "Estudiante universitario de Ingeniería Industrial para apoyo en tienda Bogotá.",
+        )
+        self.assertFalse(bp.is_in_target_location(job_bog_ind))
+        job_cali_met = self._make_job(
+            "Practicante Metrología Ingeniería Cali",
+            "SYNLAB Colombia",
+            "Cali, Valle del Cauca",
+            "Estudiante universitario de Ingeniería Física, Electrónica o Biomédica para metrología.",
+        )
+        self.assertTrue(bp.is_in_target_location(job_cali_met))
+
+    def test_regresiones_falsos_positivos_github_actions(self):
+        """Casos reales filtrados tras revisar la corrida automática de GitHub Actions."""
+        falsos_positivos = [
+            self._make_job(
+                titulo="Civil Engineer Intern",
+                empresa="Arup",
+                ubicacion="Bogotá, D.C.",
+                descripcion="Undergraduate civil engineering student for built environment projects.",
+            ),
+            self._make_job(
+                titulo="Practicante - Arquitectura e Ingenieria Civil",
+                empresa="Genfar",
+                ubicacion="Cali, Valle del Cauca",
+                descripcion="Práctica Universitaria Ingeniería Civil & Arquitectura Full time.",
+            ),
+            self._make_job(
+                titulo="Aprendiz en Sistema, Desarrollo de Software o Afines",
+                empresa="emtelco",
+                ubicacion="Medellín, Antioquia",
+                descripcion="¿Estudias una técnica o tecnología en Sistemas? Tu futuro profesional es nuestra prioridad.",
+            ),
+            self._make_job(
+                titulo="Aprendiz de Analítica de datos",
+                empresa="Jiro S.A.",
+                ubicacion="Medellín, Antioquia",
+                descripcion="Buscamos estudiante de tecnica o tecnologia en gestion de analitica para crecer profesionalmente.",
+            ),
+            self._make_job(
+                titulo="Aprendiz Calidad",
+                empresa="Medical Supplies",
+                ubicacion="La Estrella, Antioquia",
+                descripcion="Preferiblemente tecnólogo(a) en Calidad en área de Producción.",
+            ),
+            self._make_job(
+                titulo="Practicante Universitario - Control Interno",
+                empresa="Arturo Calle",
+                ubicacion="Bogotá, D.C.",
+                descripcion="Ingeniería Industrial o Administración para el control y la gestión comercial.",
+            ),
+            self._make_job(
+                titulo="Practicante Profesional Control de Activos",
+                empresa="IFCO SYSTEMS",
+                ubicacion="Bogotá, D.C.",
+                descripcion="Practicante Profesional (Control de Activos y Cobros), gestión documental y cartera.",
+            ),
+            self._make_job(
+                titulo="Practicante universitario(a) de protección de datos - bogotá",
+                empresa="GRUPO MOK COLOMBIA SAS",
+                ubicacion="Bogotá, D.C.",
+                descripcion="Gestión jurídica, documental y Protección de Datos Personales (habeas data).",
+            ),
+            self._make_job(
+                titulo="Go-to-Market & Business Operations Intern",
+                empresa="Motorola Mobility",
+                ubicacion="Bogotá, D.C.",
+                descripcion="Supporting Go-to-Market operations and commercial reporting.",
+            ),
+            self._make_job(
+                titulo="Practicante Universitario de Gestión de Proyectos y Operaciones",
+                empresa="vivo Colombia",
+                ubicacion="Bogotá, D.C.",
+                descripcion="Apoyar los procesos de Inventarios y Shop Display y gestión administrativa de las áreas.",
+            ),
+            self._make_job(
+                titulo="Practicante en Soporte y Telecomunicaciones",
+                empresa="Empresa Confidencial",
+                ubicacion="Medellín, Antioquia",
+                descripcion="Estudiantes de telecomunicaciones.",
+                url="https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-en-soporte-y-telecomunicaciones-tecnico-o-tecnologo-en-medellin-1234",
+            ),
+            self._make_job(
+                titulo="Practicante Universitario Ingeniería Civil",
+                empresa="Empresa Confidencial",
+                ubicacion="Bogotá, D.C.",
+                descripcion="Multinacional retail busca aprendices técnicos para crecimiento profesional.",
+                url="https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-universitario-ingenieria-civil-administracion-de-empresas-o-programas-administrativos-en-bogota-dc-1234",
+            ),
+            self._make_job(
+                titulo="Practicante",
+                empresa="MetLife Colombia",
+                ubicacion="Bogotá, D.C.",
+                descripcion="Liderando la transformación global de la industria de seguros con más de 150 años de trayectoria.",
+            ),
+        ]
+        for job in falsos_positivos:
+            with self.subTest(caso=f"{job['empresa']} - {job['titulo']}"):
+                self.assertIsNone(
+                    bp.classify_and_score_job(dict(job), self.config_ramas),
+                    msg=f"Falso positivo NO debería pasar: {job['empresa']} - {job['titulo']}",
+                )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

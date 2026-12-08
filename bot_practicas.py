@@ -268,6 +268,8 @@ SEARCH_QUERIES = list(dict.fromkeys([
 HARD_EXCLUDE_TITLE_TERMS = (
     "administrativ",
     "auxiliar administrativo",
+    "adm de empresas",
+    "administracion de empresas",
     "logistica",
     "logistico",
     "bodega",
@@ -297,10 +299,26 @@ HARD_EXCLUDE_TITLE_TERMS = (
     "etapa lectiva",
     "soporte tecnico",
     "soporte ti",
+    "soporte y telecomunicaciones",
     "helpdesk",
     "help desk",
     "ensamble",
     "compras y abastecimiento",
+    "control interno",
+    "control de activos",
+    "gestion y control",
+    "proteccion de datos",
+    "go to market",
+    "go-to-market",
+    "business operations",
+    "fraud operations",
+    "prevencion de fraude",
+    "operations intern talent pool",
+    "sampling",
+    "tejeduria",
+    "arquitectura",
+    "ingenieria civil",
+    "civil engineer",
 )
 
 HARD_EXCLUDE_TITLE_RE = re.compile(
@@ -314,17 +332,50 @@ HARD_EXCLUDE_TITLE_RE = re.compile(
 )
 
 # Trampas en la descripción donde el título parece técnico (ej. "Practicante de IT") pero el cargo real
-# es administrativo, almacén de activos, mesa de ayuda o etapa lectiva.
+# es administrativo, almacén de activos, mesa de ayuda, habeas data, auditoría o etapa lectiva.
 HARD_EXCLUDE_DESC_RE = re.compile(
     r"\b(?:"
     r"asistente\s+administrativ[oa]|auxiliar\s+administrativ[oa]|"
     r"almacen\s+de\s+activos|bodega\s+de\s+activos|control\s+de\s+almacen|gestion\s+de\s+almacen|"
+    r"control\s+de\s+activos\s+y\s+cobros|cartera\s+y\s+cobros|gestion\s+de\s+cobros|control\s+administrativo|"
+    r"gestion\s+juridica|proteccion\s+de\s+datos\s+personales|habeas\s+data|"
+    r"inventarios\s+y\s+shop\s+display|gestion\s+administrativa\s+de\s+las\s+areas|"
+    r"aprendiz\s+de\s+tejeduria|control\s+y\s+la\s+gestion\s+comercial|"
     r"administrativ[oa]\s+en\s+salud|auxiliar\s+de\s+enfermeria|"
     r"procesamiento\s+de\s+facturas|facturacion\s+y\s+cartera|cuentas\s+por\s+(?:pagar|cobrar)|"
     r"etapa\s+lectiva|"
     r"compras\s+y\s+abastecimiento|"
     r"alimentos\s+y\s+bebidas|"
     r"mantenimiento\s+de\s+(?:equipos\s+de\s+)?computo|mantenimiento\s+de\s+computadores"
+    r")\b",
+    re.IGNORECASE,
+)
+
+# Trampas ocultas en el slug de la URL (Computrabajo/ElEmpleo suelen recortar "(técnico o tecnólogo)"
+# o "administracion-de-empresas" del título HTML, pero lo dejan intacto en el slug de la URL).
+HARD_EXCLUDE_URL_SLUG_RE = re.compile(
+    r"\b(?:"
+    r"administracion\s+de\s+empresas|programas\s+administrativos|auxiliar\s+administrativ[oa]|"
+    r"area\s+seguridad|seguridad\s+y\s+salud|etapa\s+lectiva|aprendiz\s+sena|"
+    r"soporte\s+tecnico|soporte\s+y\s+telecomunicaciones|logistica|bodega|almacen|ventas|"
+    r"gestion\s+humana|talento\s+humano|contabilidad|proteccion\s+de\s+datos|"
+    r"control\s+interno|control\s+de\s+activos|arquitectura|ingenieria\s+civil|civil\s+engineer|sampling"
+    r")\b",
+    re.IGNORECASE,
+)
+URL_SLUG_TECH_ONLY_RE = re.compile(
+    r"\b(?:tecnico\s+o\s+tecnologo|tecnica\s+o\s+tecnologia|solo\s+tecnologo|aprendiz\s+sena)\b",
+    re.IGNORECASE,
+)
+
+# Señales núcleo de Ingeniería Física / Mantenimiento / Energía / Minería / Instrumentación / Metrología
+# que justifican aceptar una vacante PRESENCIAL fuera de Antioquia (en otra ciudad de Colombia).
+CORE_NATIONAL_TECH_RE = re.compile(
+    r"\b(?:"
+    r"fisic[a-z]*|physics|metrolog[a-z]*|instrumentacion|automatizacion|\bplc\b|\bscada\b|"
+    r"energia|solar|fotovoltaic[a-z]*|renovable[a-z]*|mineria|petroleo|oleoducto|hidrocarburos|"
+    r"mantenimiento|confiabilidad|electromecanic[a-z]*|electric[a-z]*|"
+    r"optica|fotonica|cuantic[a-z]*|materiales|semiconductor[a-z]*|radiacion|dosimetria"
     r")\b",
     re.IGNORECASE,
 )
@@ -342,7 +393,7 @@ POSITIVE_TECH_WHITELIST_RE = re.compile(
     r"mantenimiento|confiabilidad|mejora\s+continua|transformacion\s+digital|"
     r"energia|solar|fotovoltaic[a-z]*|renovable[a-z]*|"
     r"electromecanic[a-z]*|electric[a-z]*|electronic[a-z]*|mecatronic[a-z]*|mecanic[a-z]*|"
-    r"instrumentacion|metrologia|control|procesos|i\+d|r&d|"
+    r"instrumentacion|metrologia|control\s+(?:de\s+procesos|automatico|industrial|electrico|electronico)|procesos|i\+d|r&d|"
     r"laboratorio\s+de\s+(?:ensayos|metrologia|calibracion|fisica|materiales|electronica|investigacion)|"
     r"mineria|petroleo|hidrocarburos|ciberseguridad|cybersecurity|cloud|iot|embebid[a-z]*|firmware|"
     r"optica|materiales|biomedic[a-z]*|actuaria|simulacion|cuantic[a-z]*|semiconductor[a-z]*"
@@ -350,12 +401,13 @@ POSITIVE_TECH_WHITELIST_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Señales explícitas de nivel universitario/profesional (texto normalizado).
+# Señales académicas explícitas de nivel universitario/profesional (texto normalizado).
+# Evita falsos positivos con frases genéricas de RRHH ("tu futuro profesional", "crecimiento profesional", "experiencia profesional").
 UNIVERSITY_LEVEL_STRICT_RE = re.compile(
     r"\b(?:"
     r"universitari[oa]s?|pregrado|practicante\s+universitari[oa]|practicante\s+profesional|"
     r"practica\s+profesional|practica\s+universitaria|practica\s+academica|"
-    r"(?<!tu\s)(?<!su\s)carrera\s+profesional|programas?\s+profesional(?:es)?|"
+    r"carrera\s+profesional\s+(?:en|de)|programas?\s+profesional(?:es)?|"
     r"estudiantes?\s+profesional(?:es)?|estudiantes?\s+(?:activos?\s+)?de\s+ingenier[a-z]*|"
     r"ultimos?\s+semestres?\s+de\s+(?:ingenier|fisic|matemat|estadist|ciencia|datos|pregrado)|"
     r"ingenieria\b|engineering\b|undergraduate|bachelor|university\s+student|graduate\s+program|"
@@ -555,12 +607,13 @@ TITULO_DATOS_O_ING_RE = re.compile(
 
 # Avisos exclusivos para nivel técnico o tecnólogo (SENA) que no incluyen nivel profesional/universitario ni ingeniería.
 SOLO_TECNICO_TECNOLOGO_RE = re.compile(
-    r"\b(?:aprendiz\s+sena|cuota\s+sena|aprendiz\s+tecnic[oa]|tecnic[oa]s?\s+laboral(?:es)?|"
+    r"\b(?:aprendiz\s+sena|cuota\s+sena|aprendiz\s+tecnic[oa]|aprendices?\s+tecnic[oa]s?|tecnic[oa]s?\s+laboral(?:es)?|"
     r"solo\s+tecnolog[oa]s?|solo\s+tecnic[oa]s?|exclusivamente\s+tecnolog[oa]s?|exclusivo\s+sena|"
+    r"preferiblemente\s+tecnolog[oa](?:\s*\(\s*a\s*\))?|tecnolog[oa]\s*\(\s*a\s*\)|"
     r"tecnic[oa]s?\s+o\s+tecnolog[oa]s?|tecnic[oa]s?\s*/\s*tecnolog[oa]s?|"
-    r"tecnica\s+o\s+tecnologia|tecnicas?\s+o\s+tecnologias?|tecnologia\s+en|"
+    r"(?:una?\s+)?tecnica\s+o\s+tecnologia|tecnicas?\s+o\s+tecnologias?|tecnologia\s+en|"
     r"(?:estudios?|programas?|formacion)\s+tecnic[oa]s?\s+o\s+tecnologic[oa]s?|"
-    r"estudiantes?\s+(?:de\s+)?tecnic[oa]s?|estudiantes?\s+(?:de\s+)?tecnologia|"
+    r"estudiantes?\s+(?:de\s+)?(?:una?\s+)?tecnic[oa]s?|estudiantes?\s+(?:de\s+)?(?:una?\s+)?tecnologia|"
     r"etapa\s+lectiva\s+y\s+productiva|etapa\s+lectiva\b|"
     r"media\s*\(\s*10|structural\s+student\s*\(\s*sena\s*\)|"
     r"nivel\s+de\s+estudio\s*:?\s*tecnic[oa]s?\b|"
@@ -599,7 +652,21 @@ NIVEL_UNIVERSITARIO_RE = re.compile(
 )
 HOTEL_COMPANY_RE = re.compile(r"\b(?:hotel|hotels|hoteles|hostal|resort)\b", re.IGNORECASE)
 
-def is_sena_or_tech_only(title, descripcion=None):
+# Rescate académico estricto para ofertas que mencionan SENA / técnica / tecnología en descripción:
+# exige mención inequívoca de pregrado / universitario (NO frases de RRHH como "tu futuro profesional" o "crecimiento profesional").
+UNIV_ACADEMIC_RESCUE_RE = re.compile(
+    r"\b(?:"
+    r"universitari[oa]s?|pregrado|practicante\s+profesional|estudiantes?\s+profesional(?:es)?|"
+    r"carrera\s+profesional\s+(?:en|de)|programas?\s+profesional(?:es)?|"
+    r"estudiantes?\s+(?:activos?\s+)?de\s+ingenier[a-z]*|ultimos?\s+semestres?\s+de\s+ingenier|"
+    r"(?:tecnic[oa]s?,?\s*)?tecnolog[oa]s?\s+o\s+(?:profesional(?:es)?|universitari[oa]s?|pregrado)|"
+    r"(?:tecnica,?\s*)?tecnologica\s+o\s+(?:profesional|pregrado|universitaria)|"
+    r"sea\s+de\s+carrera\s+profesional|hasta\s+profesional|undergraduate|bachelor"
+    r")\b",
+    re.IGNORECASE,
+)
+
+def is_sena_or_tech_only(title, descripcion=None, url=None):
     """True si el aviso es exclusivo para aprendices SENA / técnicos / tecnólogos sin pregrado universitario en ingeniería/datos."""
     title_txt = str(title or "")
     title_norm = normalize_match_text(title_txt)
@@ -611,6 +678,10 @@ def is_sena_or_tech_only(title, descripcion=None):
         # En título, solo se rescata si explícitamente menciona universitario/profesional en ingeniería/datos
         if not (has_univ_in_title and has_tech_in_title):
             return True
+    url_slug_norm = normalize_match_text(urlparse(str(url or "")).path).replace("-", " ").replace("_", " ") if url else ""
+    url_has_tech_only = bool(url_slug_norm and URL_SLUG_TECH_ONLY_RE.search(url_slug_norm))
+    if url_has_tech_only and not descripcion:
+        return True
     if not descripcion:
         return False
     desc_clean = COMPUTRABAJO_BOILERPLATE_RE.sub(" ", str(descripcion))
@@ -618,12 +689,11 @@ def is_sena_or_tech_only(title, descripcion=None):
     if SENA_HARD_DESC_RE.search(desc_norm):
         return True
     combined_norm = f"{title_norm} {desc_norm}"
-    has_univ_explicit = bool(
-        re.search(r"\b(?:universitari[oa]s?|pregrado|practicante\s+profesional|carrera\s+profesional|estudiantes?\s+profesional(?:es)?|o\s+profesional(?:es)?|hasta\s+profesional|undergraduate|bachelor)\b", combined_norm)
-        or NIVEL_UNIVERSITARIO_RE.search(f"{title_txt} {desc_clean}")
-    )
+    has_univ_explicit = bool(UNIV_ACADEMIC_RESCUE_RE.search(combined_norm))
     has_eng_or_data = bool(POSITIVE_TECH_WHITELIST_RE.search(combined_norm))
     can_rescue = has_univ_explicit and has_eng_or_data
+    if url_has_tech_only and not can_rescue:
+        return True
     if re.search(r"educacion\s+minima:\s*(?:bachillerato|educacion\s+basica|educacion\s+media)", desc_norm) and not can_rescue:
         return True
     if SOLO_TECNICO_TECNOLOGO_RE.search(desc_norm) and not can_rescue:
@@ -657,6 +727,19 @@ def has_university_and_technical_whitelist(title, descripcion=None, perfil=None,
     full_clean_phys = normalize_match_text(FISICA_FALSA_RE.sub(" ", f"{title or ''} {perfil or ''} {resumen or ''} {desc_clean}"))
     if not POSITIVE_TECH_WHITELIST_RE.search(full_clean_phys):
         return False
+    # Si el título empieza por "Aprendiz" sin mencionar universitario/ingeniería, exigir prueba académica
+    # explícita de nivel universitario/pregrado en la descripción (evita aprendices técnicos/SENA genéricos).
+    if re.match(r"^\s*aprendiz\b", title_norm) and not re.search(r"\b(?:universitari[oa]|ingenier[a-z]*)\b", title_norm):
+        if not UNIV_ACADEMIC_RESCUE_RE.search(full_norm):
+            return False
+    # Títulos genéricos de una sola palabra ("Practicante", "Intern") requieren carrera técnica explícita en el texto.
+    if title_is_generic_program(str(title or "")):
+        if not CARRERA_AFIN_EXPLICITA_RE.search(f"{perfil or ''} {resumen or ''} {desc_clean}") and not re.search(
+            r"\b(?:ciencia\s+de\s+datos|desarrollo\s+de\s+software|ingenier[ií]a\s+(?:de\s+sistemas|electr[oó]nica|el[eé]ctrica|mec[aá]nica|mecatr[oó]nica|f[ií]sica|de\s+control))\b",
+            f"{perfil or ''} {resumen or ''} {desc_clean}",
+            re.IGNORECASE,
+        ):
+            return False
     if UNIVERSITY_LEVEL_STRICT_RE.search(full_norm):
         return True
     # Títulos universitarios estándar ("Practicante Análisis de Datos", "Practicante Transformación Digital")
@@ -782,7 +865,7 @@ def is_strong_technical_university_role(job):
     desc = " ".join(str(job.get(k) or "") for k in ("perfil", "resumen_fuente", "descripcion_fuente"))
     if not job.get("_mision_generada"):
         desc += " " + str(job.get("mision") or "")
-    if title_is_out_of_profile(title, desc, company=job.get("empresa", "")):
+    if title_is_out_of_profile(title, desc, company=job.get("empresa", ""), url=job.get("url")):
         return False
     return has_university_and_technical_whitelist(
         title,
@@ -792,8 +875,8 @@ def is_strong_technical_university_role(job):
         tipo_empleo=job.get("tipo_empleo", ""),
     )
 
-# Otras carreras técnicas: el aviso entra si, además, nombra una carrera afín
-# (se excluyen industrial, minas y petróleos de esta lista para permitir prácticas universitarias técnicas de procesos/mejora continua/minería/energía).
+# Otras carreras técnicas: el aviso entra solo si, además, nombra explícitamente una carrera núcleo afín
+# (física, electrónica, eléctrica, mecatrónica, mecánica, electromecánica, control, materiales, sistemas/datos).
 CARRERA_OTRA_RE = re.compile(
     r"\b(?:ambiental|alimentos|agr[ií]col|agron[oó]m|agroindustri|agropecuari|civil(?:es)?\b|obras\s+civiles|arquitect|"
     r"log[ií]stic|costos|abastecimiento|compras|zootecn|veterinari|nutrici|odontolog|"
@@ -802,7 +885,7 @@ CARRERA_OTRA_RE = re.compile(
 )
 CARRERA_AFIN_EXPLICITA_RE = re.compile(
     r"\b(?:ingenier[ií]a\s+(?:f[ií]sica|electr[oó]nica|el[eé]ctrica|mecatr[oó]nica|mec[aá]nica|electromec[aá]nica|"
-    r"de\s+control|de\s+materiales|biom[eé]dica|de\s+telecomunicaciones|de\s+sistemas|qu[ií]mica|industrial)|"
+    r"de\s+control|de\s+materiales|biom[eé]dica|de\s+telecomunicaciones|de\s+sistemas|qu[ií]mica)|"
     r"f[ií]sica|f[ií]sicos?|electr[oó]nica|mecatr[oó]nica|electromec[aá]nica|el[eé]ctrica|automatizaci[oó]n|"
     r"instrumentaci[oó]n|todas\s+las\s+ingenier[ií]as|cualquier\s+ingenier[ií]a|physics|electrical|"
     r"mechanical|mechatronics|electronics)\b",
@@ -823,22 +906,25 @@ FISICA_FALSA_RE = re.compile(
     re.IGNORECASE,
 )
 
-def title_is_out_of_profile(title, descripcion=None, company=None):
+def title_is_out_of_profile(title, descripcion=None, company=None, url=None):
     """True si el aviso es ajeno al perfil universitario de Ingeniería Física UNAL.
 
     Aplica en orden estricto:
-    1) Lista negra estricta (hard-exclude) en título normalizado y trampas de descripción.
+    1) Lista negra estricta (hard-exclude) en título normalizado, slug de URL y trampas de descripción.
     2) Exclusión de cargos Senior/Principal/Lead o que exigen >= 2 años de experiencia.
     3) Exclusión de avisos exclusivos SENA / técnico / tecnólogo / etapa lectiva.
-    4) Exclusión de áreas y carreras no afines.
+    4) Exclusión de áreas y carreras ajenas (civil, arquitectura, alimentos, finanzas, etc.) ANTES de rescate amplio.
     """
     title_str = str(title or "")
     title_norm = normalize_match_text(title_str)
     desc_str = str(descripcion or "")
     desc_norm = normalize_match_text(desc_str)
+    url_slug_norm = normalize_match_text(urlparse(str(url or "")).path).replace("-", " ").replace("_", " ") if url else ""
 
-    # 1. Lista negra estricta en título (sin tildes/minúsculas)
+    # 1. Lista negra estricta en título y slug de URL (sin tildes/minúsculas)
     if HARD_EXCLUDE_TITLE_RE.search(title_norm):
+        return True
+    if url_slug_norm and HARD_EXCLUDE_URL_SLUG_RE.search(url_slug_norm):
         return True
     if any(re.search(p, title_str, re.IGNORECASE) for p in EXCLUDED_ROLES):
         return True
@@ -850,11 +936,11 @@ def title_is_out_of_profile(title, descripcion=None, company=None):
     # 3. Cargos Senior / Principal / Lead o con >= 2 años de experiencia laboral
     if is_senior_or_experienced_role(title_str, desc_str if descripcion else None):
         return True
-    # Descartar hoteles buscando mantenimiento básico o soporte IT no ingenieril.
-    if company and HOTEL_COMPANY_RE.search(str(company)) and not re.search(r"\bingenier[ií]a\b", title_str, re.IGNORECASE):
+    # Descartar hoteles salvo ingeniería dura (física/electrónica/eléctrica/mecánica/datos/automatización).
+    if company and HOTEL_COMPANY_RE.search(str(company)) and not CARRERA_AFIN_EXPLICITA_RE.search(title_str):
         return True
-    # 4. Vacantes exclusivas de nivel técnico/tecnólogo SENA en título O descripción.
-    if is_sena_or_tech_only(title_str, descripcion):
+    # 4. Vacantes exclusivas de nivel técnico/tecnólogo SENA en título, URL O descripción.
+    if is_sena_or_tech_only(title_str, descripcion, url=url):
         return True
     if re.search(r"mantenimiento\s+de\s+(?:equipos\s+de\s+)?c[oó]mputo|mantenimiento\s+de\s+computadores|ensamble\s+y\s+mantenimiento|mesa\s+de\s+ayuda|help\s*desk", title_str, re.IGNORECASE):
         return True
@@ -866,20 +952,24 @@ def title_is_out_of_profile(title, descripcion=None, company=None):
         re.IGNORECASE,
     ) and not re.search(r"\b(?:ingenier[ií]a|desarrollo\s+de\s+software|ciencia\s+de\s+datos|ciberseguridad|automatizaci[oó]n|electr[oó]nica)\b", title_str, re.IGNORECASE):
         return True
-    # Títulos inequívocamente de áreas ajenas (Marketing, SST, Archivo, Hotelería, Deportes, etc.)
-    # se descartan ANTES de que palabras sueltas los rescaten.
+    # Títulos inequívocamente de áreas ajenas (Marketing, SST, Archivo, Hotelería, Deportes, Finanzas no cuantitativas, etc.)
     if TITULO_AJENO_ESTRICTO_RE.search(title_str):
         return True
-    if re.search(r"\b(?:gesti[oó]n\s+humana|talento\s+humano|administraci[oó]n\s+de\s+empresas)\b", title_str, re.IGNORECASE) and not TITULO_DATOS_O_ING_RE.search(title_str):
+    if re.search(r"\bfinanzas\b", title_norm) and not re.search(r"\b(?:cuantitativ|actuar|datos|data|analitic|software|desarroll|python|ingenier)\b", title_norm):
+        return True
+    if re.search(r"\b(?:gesti[oó]n\s+humana|talento\s+humano|administraci[oó]n\s+de\s+empresas|adm\.?\s+de\s+empresas)\b", title_str, re.IGNORECASE) and not TITULO_DATOS_O_ING_RE.search(title_str):
         return True
     if re.search(r"\bcalidad\s+(?:y\s+)?bpm\b|inocuidad\s+alimentaria|ingenier[ií]a\s+de\s+alimentos", f"{title_str} {desc_str}", re.IGNORECASE) and not CARRERA_AFIN_EXPLICITA_RE.search(f"{title_str} {desc_str}"):
         return True
+    # 5. Revisar otras carreras ajenas (civil, arquitectura, alimentos, ambiental, etc.) ANTES de CARRERA_AFIN_RE
+    # para que palabras genéricas como "engineer" en "Civil Engineer Intern" no las rescaten por error.
+    if CARRERA_OTRA_RE.search(title_str):
+        if not CARRERA_AFIN_EXPLICITA_RE.search(title_str) and not (descripcion and CARRERA_AFIN_EXPLICITA_RE.search(desc_str)):
+            return True
     if CARRERA_AFIN_RE.search(title_str):
         return False
     if CARRERA_NO_AFIN_RE.search(title_str):
         return True
-    if CARRERA_OTRA_RE.search(title_str):
-        return descripcion is not None and not CARRERA_AFIN_EXPLICITA_RE.search(desc_str)
     if descripcion is not None and title_is_generic_program(title_str):
         if CARRERA_NO_AFIN_RE.search(desc_str) and not CARRERA_AFIN_EXPLICITA_RE.search(desc_str):
             return True
@@ -1009,6 +1099,7 @@ def canonical_job_url(url):
 EMPRESA_RELLENO = {
     "sas", "sa", "s", "a", "ltda", "abs", "adc", "colombia", "de", "del", "la", "el", "grupo", "cia", "y",
     "inc", "corporativo", "co", "tiendas", "industrias", "compania", "laboratorio", "laboratorios", "latam",
+    "asociacion", "caja", "colombiana", "subsidio", "familiar", "servicios", "sociedad",
 }
 EMPRESA_ANONIMA_RE = re.compile(r"confidencial|por identificar|agencia de empleo|servicio de empleo|magneto empleos")
 # Portales cuyo enlace abre sin iniciar sesión van primero al elegir el duplicado que se publica.
@@ -2109,6 +2200,7 @@ def classify_and_score_job(job, config_ramas):
         job.get("titulo", ""),
         f"{perfil_lower} {mision_lower} {resumen} {descripcion}",
         company=job.get("empresa", ""),
+        url=job.get("url"),
     ):
         return None
 
@@ -2579,12 +2671,18 @@ def is_in_target_location(job):
             job["ubicacion"] = f"{location} · remoto o híbrido (confirmar en el aviso)"
         return True
 
-    # Fuera de Antioquia presencial: aceptar solo dentro de Colombia si es rol técnico universitario fuerte
+    # Fuera de Antioquia presencial: aceptar solo dentro de Colombia si es rol técnico universitario
+    # núcleo de Ingeniería Física / Metrología / Instrumentación / Automatización / Mantenimiento / Energía / Minería / Petróleo.
     is_colombia_city = (
         "colombia" in loc_norm
         or any(re.search(r"\b" + re.escape(slug_city) + r"\b", loc_norm) for slug_city, _ in NON_ANTIOQUIA_CO_CITIES)
     )
-    if is_colombia_city and is_strong_technical_university_role(job):
+    title_norm = normalize_match_text(job.get("titulo", ""))
+    if (
+        is_colombia_city
+        and is_strong_technical_university_role(job)
+        and CORE_NATIONAL_TECH_RE.search(title_norm)
+    ):
         job["alcance_geografico"] = "Fuera de Antioquia (Colombia); rol técnico universitario fuerte"
         return True
     return False
@@ -2597,7 +2695,12 @@ def filter_verified_jobs(jobs, max_workers=10):
     """Verifica enlaces en paralelo separando LinkedIn de los demás portales para no bloquear hilos."""
     in_profile = [
         job for job in jobs
-        if job.get("curada") or not title_is_out_of_profile(job.get("titulo", ""), job.get("descripcion_fuente"), company=job.get("empresa", ""))
+        if job.get("curada") or not title_is_out_of_profile(
+            job.get("titulo", ""),
+            job.get("descripcion_fuente"),
+            company=job.get("empresa", ""),
+            url=job.get("url"),
+        )
     ]
     print(f"[*] Perfil: {len(in_profile)} de {len(jobs)} ofertas con título afín (descartadas {len(jobs) - len(in_profile)})")
     candidates = [job for job in in_profile if needs_detail_before_location(job) or is_in_target_location(job)]

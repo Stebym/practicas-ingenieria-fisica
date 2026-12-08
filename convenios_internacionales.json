@@ -7782,16 +7782,6 @@
   {
     "ano": "2022",
     "pais": "México",
-    "institucion": "Universidad Autónoma De Occidente",
-    "nombre": "CONVENIO GENERAL DE COLABORACIÓN ACADÉMICA ENTRE LA UNIVERSIDAD AUTÓNOMA DE OCCIDENTE Y LA UNIVERSIDAD NACIONAL DE COLOMBIA",
-    "tipo": "Manifestación De Intereses Comunes",
-    "link": "https://drive.google.com/file/d/1aAZPVgwO1rbJ8Yn8m1ZWyy01CA0Q3hGR/view?usp=sharing",
-    "area": "Todas Las Áreas",
-    "_sello": "004568812895"
-  },
-  {
-    "ano": "2022",
-    "pais": "México",
     "institucion": "Instituto Nacional De Astrofísica, Óptica Y Electrónica",
     "nombre": "CONVENIO MARCO DE COOPERACIÓN ENTRE EL INSTITUTO NACIONAL DE ASTROFÍSICA, ÓPTICA Y ELECTRÓNICA (MÉXICO) Y LA UNIVERSIDAD NACIONAL DE COLOMBIA",
     "tipo": "Manifestación De Intereses Comunes",
@@ -11308,6 +11298,16 @@
     "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CN_2001_instituto_ortopedia_infantil_roosevert.pdf",
     "area": "Ciencias De La Salud",
     "_sello": "709d007b0039"
+  },
+  {
+    "ano": "2001",
+    "pais": "Estados Unidos",
+    "institucion": "The University Of Texas Medical Branch At Galveston (Utmb)",
+    "nombre": "ACUERDO GENERAL DE COOPERACIÓN ENTRE THE UNIVERSITY OF TEXAS MEDICAL BRANCH AT GALVESTON (UTMB) Y LA UNIVERSIDAD NACIONAL DE COLOMBIA - FACULTAD DE MEDICINA -",
+    "tipo": "Cooperación E Intercambio Académico",
+    "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CI_2001_universidad_de_texas_medical_bramch.pdf",
+    "area": "Ciencias De La Salud",
+    "_sello": "d2cd788b3d5f"
   },
   {
     "ano": "2001",

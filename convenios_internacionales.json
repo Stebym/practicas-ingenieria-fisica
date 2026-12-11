@@ -182,16 +182,6 @@
   {
     "ano": "2026",
     "pais": "Brasil",
-    "institucion": "Universidad Estatal Península De Santa Elena (Upse)",
-    "nombre": "CONVENIO ESPECÍFICO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD ESTATAL PENÍNSULA DE SANTA ELENA (UPS) CONVENIO NoUPSE-P-064-09-2026-C",
-    "tipo": "Cooperación",
-    "link": "https://drive.google.com/file/d/1KlTzVAEYaNLZY7k53xL89G0rbAOn36s2/view?usp=sharing",
-    "area": "Ingeniería",
-    "_sello": "bd22729a301f"
-  },
-  {
-    "ano": "2026",
-    "pais": "Brasil",
     "institucion": "Universidade Federal De Goiás",
     "nombre": "CONVENIO ESPECÍFICO PARA EL DESARROLLO DE PRÁCTICAS O PASANTÍAS ACADÉMICAS CELEBRADO ENTRE UNIVERSIDADE FEDERAL DE GOIÁS Y LA UNIVERSIDAD NACIONAL DE COLOMBIA - ESTUDIANTE JUAN MANUEL RAMÍREZ OSORIO",
     "tipo": "Prácticas Y Pasantías",
@@ -878,6 +868,16 @@
     "link": "https://drive.google.com/file/d/17vAIAJ0-13pfPAkxvuqLpESpVAycfnT7/view?usp=sharing",
     "area": "Interdisciplinar",
     "_sello": "c043a36c1891"
+  },
+  {
+    "ano": "2026",
+    "pais": "Ecuador",
+    "institucion": "Universidad Estatal Península De Santa Elena (Upse)",
+    "nombre": "CONVENIO ESPECÍFICO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD ESTATAL PENÍNSULA DE SANTA ELENA (UPS) CONVENIO NoUPSE-P-064-09-2026-C",
+    "tipo": "Cooperación",
+    "link": "https://drive.google.com/file/d/1KlTzVAEYaNLZY7k53xL89G0rbAOn36s2/view?usp=sharing",
+    "area": "Ingeniería",
+    "_sello": "bd22729a301f"
   },
   {
     "ano": "2026",
@@ -6142,16 +6142,6 @@
   {
     "ano": "2023",
     "pais": "España",
-    "institucion": "Universitat De Girona",
-    "nombre": "PROGRAMA ERASMUS+ CONVENIO INTERINSTITUCIONAL ACCIÓN CLAVE 1 ENTRE LA UNIVER-SIDAD DE GIRONA (ESPAÑA) Y LA UNIVERSIDAD NACIONAL DE COLOMBIA.",
-    "tipo": "Erasmus",
-    "link": "https://drive.google.com/file/d/1ha6P1vWU73UYLtLYySfl1w7768TjgLLy/view?usp=sharing",
-    "area": "Matemáticas Y Ciencias Naturales",
-    "_sello": "6c45d7c3d96d"
-  },
-  {
-    "ano": "2023",
-    "pais": "España",
     "institucion": "Consorci Centre Internacional De Mètodes Numèrics A L'Enginyeria",
     "nombre": "CONVENIO DE COLABORACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y EL CONSORCI CENTRE INTERNACIONAL DE MÈTODES NUMÈRICS A L’ENGINYERIA (ESPAÑA).",
     "tipo": "Cooperación Académica",
@@ -8282,6 +8272,16 @@
   {
     "ano": "2021",
     "pais": "Chile",
+    "institucion": "Universidad Arturo Prat",
+    "nombre": "ACUERDO MARCO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD ARTURO PRAT",
+    "tipo": "Cooperación Académica",
+    "link": "https://drive.google.com/file/d/1m0irHnjVDxhevrgRFmBGjBAxoGo2t1ir/view?usp=sharing",
+    "area": "Todas Las Áreas",
+    "_sello": "2e8f348587e8"
+  },
+  {
+    "ano": "2021",
+    "pais": "Chile",
     "institucion": "Pontificia Universidad Católica De Valparaíso",
     "nombre": "ACUERDO DE COOPERACIÓN E INTERCAMBIO ACADÉMICO ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA PONTIFICIA UNIVERSIDAD CATÓLICA DE VALPARAÍSO",
     "tipo": "Cooperación E Intercambio Académico",
@@ -8348,16 +8348,6 @@
     "link": "https://drive.google.com/file/d/1u4E_GSFSdOZJzi7cbOAmuXc3zXx3tzAd/view?usp=sharing",
     "area": "Todas Las Áreas",
     "_sello": "345aef9c8e22"
-  },
-  {
-    "ano": "2021",
-    "pais": "Colombia",
-    "institucion": "Universidad De La Amazonia (Uniamazonia)",
-    "nombre": "ACUERDO DE COOPERACIÓN E INTERCAMBIO ACADÉMICO ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA - SEDE AMAZONÍA Y LA UNIVERSIDAD DE LA AMAZONÍA",
-    "tipo": "Cooperación E Intercambio Académico",
-    "link": "https://drive.google.com/file/d/1IiWXVAqOdjt9RRjvdncJ_7TBleEmr49_/view?usp=sharing",
-    "area": "Todas Las Áreas",
-    "_sello": "e81784c0b83a"
   },
   {
     "ano": "2021",

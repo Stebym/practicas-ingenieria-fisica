@@ -39,9 +39,11 @@ ENV/
 env.bak/
 venv.bak/
 
-# Registros de depuración y logs
+# Registros de depuración, logs y salidas locales del barrido extra
 *.log
 *.sqlite3
+vacantes_barrido_estricto.json
+reporte_barrido_estricto.md
 
 # Archivos del Sistema Operativo
 Thumbs.db

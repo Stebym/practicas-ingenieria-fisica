@@ -5,6 +5,7 @@
 from datetime import date, timedelta
 import unittest
 
+import bot_barrido_estricto as bbe
 import bot_practicas as bp
 import convocatorias_institucionales as ci
 
@@ -486,6 +487,69 @@ class TestFiltrosPracticas(unittest.TestCase):
                     bp.classify_and_score_job(dict(job), self.config_ramas),
                     msg=f"Falso positivo NO debería pasar: {job['empresa']} - {job['titulo']}",
                 )
+
+    def test_bot_barrido_estricto_dedup_geo_y_reporte(self):
+        """Valida extracción de IDs, deduplicación, cobertura extendida y reporte Markdown del bot extra."""
+        import os
+        import tempfile
+
+        self.assertEqual(
+            bbe.job_id_token("https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-4492236345"),
+            "li:4492236345",
+        )
+        self.assertEqual(
+            bbe.job_id_token("https://www.magneto365.com/co/empleos/practicante-analitica-1173328"),
+            "mg:1173328",
+        )
+        self.assertEqual(
+            bbe.job_id_token("https://rockwellautomation.wd1.myworkdayjobs.com/External/job/Medellin/Intern_R26-8114"),
+            "wd:R26-8114",
+        )
+
+        with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8") as tmp:
+            tmp.write(
+                "| 1 | Rockwell | [Postular](https://co.linkedin.com/jobs/view/4492236345) |\n"
+                "| 2 | Comfama | [Postular](https://www.magneto365.com/co/empleos/analitica-1173328) |\n"
+            )
+            tmp_path = tmp.name
+        try:
+            urls, ids = bbe.extract_existing_fingerprints([tmp_path])
+            # Debe detectar el mismo ID de LinkedIn incluso con slug distinto
+            self.assertTrue(
+                bbe.is_already_seen(
+                    "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492236345",
+                    urls,
+                    ids,
+                )
+            )
+            self.assertFalse(
+                bbe.is_already_seen(
+                    "https://co.linkedin.com/jobs/view/otra-oferta-4499999999",
+                    urls,
+                    ids,
+                )
+            )
+        finally:
+            os.unlink(tmp_path)
+
+        # Nacional técnico fuerte (ej. UPL Manufactura Madrid, Cundinamarca) entra en barrido extendido,
+        # pero queda fuera cuando se activa --solo-antioquia.
+        job_upl = self._make_job(
+            titulo="Practicante Universitario de Procesos e Ingeniería (Manufactura) 2027-1",
+            empresa="UPL",
+            ubicacion="Madrid, Cundinamarca",
+            descripcion="Estudiante universitario de Ingeniería para automatización, confiabilidad y mantenimiento.",
+        )
+        self.assertTrue(bbe.is_in_extended_colombia_geo(dict(job_upl), solo_antioquia=False))
+        self.assertFalse(bbe.is_in_extended_colombia_geo(dict(job_upl), solo_antioquia=True))
+        self.assertEqual(bbe.classify_geo_tier(job_upl), "3_NACIONAL_TECNICO")
+
+        classified = bp.classify_and_score_job(dict(job_upl), self.config_ramas)
+        classified["tier_geo"] = bbe.classify_geo_tier(classified)
+        md = bbe.render_markdown_report([classified], fecha_iso="2026-12-10")
+        self.assertIn("Prioridad 3 — Nacional Técnico Universitario Fuerte", md)
+        self.assertIn("UPL", md)
+        self.assertIn("Madrid, Cundinamarca", md)
 
 
 if __name__ == "__main__":

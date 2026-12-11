@@ -53,6 +53,12 @@ Cada bot tiene su propio workflow (`auto_update.yml`, `retos_update.yml`, `becas
 En local: `./ejecutar_todo.sh` (o `ejecutar_todo.bat` en Windows) corre los cuatro bots y luego la página; `./ejecutar_todo.sh retos` corre solo uno.
 
 Otros archivos:
+* `bot_barrido_estricto.py` *(extra)*: barrido lento anti-429 con filtro estricto universitario (4 áreas técnicas, lista negra dura, sin SENA/técnico-solo/Senior, frescura ≤ 30 días, coherencia ciudad/URL y alertas de inglés B2+/C1 o certificaciones pagas), deduplicación por URL/ID contra archivos previos (`--dedup-file`) y salida ordenada en JSON + Markdown (`Antioquia → Remoto/Híbrido Colombia → Nacional Técnico`). Ejemplo:
+  ```bash
+  python bot_barrido_estricto.py --dedup-file vacantes_practicas.json
+  python bot_barrido_estricto.py --solo-antioquia --fuentes magneto,workday,linkedin
+  ```
+* `test_filtros_practicas.py`: pruebas unitarias de regresión para los filtros de `bot_practicas.py` y `bot_barrido_estricto.py` (`python -m unittest test_filtros_practicas.py -v`).
 * `firma.py` / `verificar_firma.py`: autoría, aviso legal y firma interna del proyecto (ver abajo).
 * `presencia.js`, `firebase_config.json`, `database.rules.json`: contador real de personas en línea y visitas.
 * `empresas_objetivo.json`, `empresas_antioquia.json`, `convocatorias_destacadas.json`, `config_ramas.json`: catálogos que usa el bot de prácticas.

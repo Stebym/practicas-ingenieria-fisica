@@ -244,10 +244,6 @@
       },
       {
         "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-datos-maestros-materiales-2027-i-1-at-holcim-abs-4496838968"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
         "url": "https://co.linkedin.com/jobs/view/practicante-datos-maestros-materiales-2027-i-1-at-holcim-abs-4489185630"
       },
       {
@@ -267,7 +263,7 @@
     "fecha_publicacion": "Reciente",
     "fuente": "Computrabajo",
     "search_scope": "COLOMBIA",
-    "encontrada_ultima_corrida": true,
+    "encontrada_ultima_corrida": false,
     "ultima_deteccion": "2026-12-12",
     "primera_deteccion": "2026-12-02",
     "perfil": "Ingeniería Física, Estadistica o afines",
@@ -277,7 +273,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -312,7 +307,8 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo Presencial y remoto ¡Únete a nuestro equipo como Practicante de Big Data / Business Intelligence! Estamos buscando una persona proactiva, analítica y con altas capacidades de organización para sumarse a nuestro equipo como Practicante Profesional en estadística (o carreras afines) con enfoque en Big Data. Este desafío es p",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "8ce98658bf59"
+    "_sello": "8ce98658bf59",
+    "_perfil_generado": true
   },
   {
     "titulo": "Aprendiz Universitario Ingeniería Mecatrónica, Electrónica y/o de Control",
@@ -326,12 +322,12 @@
     "encontrada_ultima_corrida": true,
     "ultima_deteccion": "2026-12-12",
     "primera_deteccion": "2026-12-12",
+    "perfil": "Ingeniería Física, Ingenieria Electronica, Ingenieria Mecatronica, Ingenieria De Control o afines",
     "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo En la Cooperativa Colanta aportamos al desarrollo económico y social del país y tú también puedes ser parte de esta misión. Aquí encontraras un lugar de crecimiento profesional y personal. ¡Únete a nuestra gran comunidad Cooperativa y sigamos creciendo! Si eres estudiante de Ingeniería Mecatrónica, Electrónica y tienes interés en continuar con tu proceso de formación y deseas realizar tus prácticas con nosotros, sigue las indicaciones y aprovecha la oportunidad de aprender al lado de nuestros profesionales. Requisitos: - Tener disponibilidad para firmar contrato de aprendizaje. - Disponibilidad inmediata para iniciar con la etapa práctica. Lugar de Practicas: San Pedro de los Milagros (Antioquia). Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Conocimientos: Liderazgo, Trabajo en equipo Aptitudes asociadas a esta oferta Nuevo Liderazgo Trabajo en equipo Ver 0 aptitudes más Hay 0 aptitudes que faltan en tu perfil Si las tienes, añádelas a tu perfil para encajar mejor en esta vacante. Mostar competencias Se han añadido correctamente las competencias en tu perfil. Palabras clave: apprentice, internship, traine, engeneering, ingenieria Hace 2 horas (actualizada) Aplicar Postulado <path d=\"m471.382812 44.578125c-26.503906-28.746094-62.871093-44.578125-102.410156-44.578125-29.554687 0-56.621094 9.34375-80.449218 27.769531-12.023438 9.300781-22.917969 20.679688-32.523438 33.960938-9.601562-13.277344-20.5-24.660157-32.527344-33.960938-23.824218-18.425781-50.890625-27.769531-80.445312-27.769531-39.539063 0-75.910156 15.832031-102.414063 44.578125-26.1875 28.410156-40.613281 67.222656-40.613281 109.292969 0 43.300781 16.136719 82.9375 50.78125 124.742187 30.992188 37.394531 75.535156 75.355469 127.117188 119.3125 17.613281 15.011719 37.578124 32.027344 58.308593 50.152344 5.476563 4.796875 12.503907 7.4375 19.792969 7.4375 7.285156 0 14.316406-2.640625 19.785156-7.429687 20.730469-18.128907 40.707032-35.152344 58.328125-50.171876 51.574219-43.949218 96.1",
     "estado_vigencia": "Aviso abierto al momento del rastreo",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "perfil": "Ingeniería Física, Ingenieria Electronica, Ingenieria Mecatronica, Ingenieria De Control o afines",
     "_perfil_generado": true,
     "ramas": [
       {
@@ -384,7 +380,7 @@
     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-en-ingenieria-de-sistemas-afines-2027-1-en-medellin-929F5D6CDFB7436961373E686DCF3405",
     "fecha_publicacion": "Reciente",
     "fuente": "Computrabajo",
-    "encontrada_ultima_corrida": true,
+    "encontrada_ultima_corrida": false,
     "ultima_deteccion": "2026-12-12",
     "primera_deteccion": "2026-10-23",
     "perfil": "Ingeniería Física, Ingenieria De Sistemas, Sistemas, Ingenieria En Telecomunicaciones o afines",
@@ -393,7 +389,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -422,55 +417,7 @@
     "mision": "Descripción de la oferta $ 2.000.000,00 (Mensual) Contrato de aprendizaje Tiempo Completo En SOLVO S.A.S Medellín nos encontramos en búsqueda de estudiantes de Ingeniería de sistemas, Ing informática, Ing en telecomunicaciones, Ing en redes, o afines, que estén interesad@s en realizar tus practicas profesionales, y que estén disponibles para iniciar prácticas y poder firmar contrato de aprendizaje",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "4cca3f50fdfc"
-  },
-  {
-    "titulo": "Practicante de Inteligencia de Negocios (BI)",
-    "empresa": "PTM",
-    "ubicacion": "Medellín, Antioquia",
-    "modalidad": "",
-    "compensacion": "$ 1.750.905",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-inteligencia-de-negocios-bi-en-medellin-85E0FFD3F135B6F861373E686DCF3405",
-    "fecha_publicacion": "Reciente",
-    "fuente": "Computrabajo",
-    "encontrada_ultima_corrida": false,
-    "ultima_deteccion": "2026-12-11",
-    "primera_deteccion": "2026-12-07",
-    "perfil": "Ingeniería Física, Matematicas, Estadistica, Ingenieria De Sistemas, Ciencia De Datos o afines",
-    "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo ¡En PTM queremos que hagas parte de nuestro equipo! Si estás buscando dónde realizar tus prácticas en el área de BI, te gusta aprender, trabajar con datos y poner en práctica tus conocimientos, ¡esta oportunidad es para ti! ¿Qué buscamos? Estudiantes de Estadística, Matemáticas, Ingeniería de Sistemas o carreras afines a la ciencia de datos y/o inteligencia artificial, que tengan conocimientos en programación, preferiblemente en Python, SQL y/o RStudio. ¿Qué harás durante tu práctica? Desarrollar un proyecto de mejora junto al equipo de trabajo. Apoyar la atención de solicitudes del área, realizando consultas a bases de datos y apoyando la extracción y carga de información, con el acompañamiento del equipo. Apoyar la documentación de los procesos del área bajo la metodología CRISP-DM. ¿Qué necesitas? Estar cursando una tecnología o carrera profesional afín. Estar habilitado y disponible para iniciar tu etapa práctica. No haber firmado contrato de aprendizaje anteriormente. ¿Qué te ofrecemos en PTM? Apoyo económico del 100% del SMMLV. Auxilio de transporte y todas las prestaciones sociales. Espacios de aprendizaje y capacitaciones. Un buen ambiente laboral. Actividades y espacios de bienestar para compartir con el equipo. Medellín, Antioquia. Si tienes ganas de aprender, aportar y asumir nuevos retos, ¡queremos conocerte! Requerimientos Educación mínima: Universidad / Carrera tecnológica años de experiencia Palabras clave: intern, practicante, becario, pasante Hace 4 días (actualizada) Aplicar Postulado <a data-create-alert=\"downapplybutton",
-    "estado_vigencia": "Aviso abierto al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "ramas": [
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 102
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 53
-      }
-    ],
-    "rama_principal": "Análisis de Datos, IA y Simulaciones",
-    "color_principal": "#06b6d4",
-    "clave_principal": "simulaciones_datos_ia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 162,
-    "empresa_objetivo": false,
-    "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo ¡En PTM queremos que hagas parte de nuestro equipo! Si estás buscando dónde realizar tus prácticas en el área de BI, te gusta aprender, trabajar con datos y poner en práctica tus conocimientos, ¡esta oportunidad es para ti! ¿Qué buscamos? Estudiantes de Estadística, Matemáticas, Ingeniería de Sistemas o carre",
-    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
-    "_tareas_generadas": true,
-    "_sello": "165d847555a9",
+    "_sello": "4cca3f50fdfc",
     "_perfil_generado": true
   },
   {
@@ -759,7 +706,7 @@
     "empresa": "Holcim ABS",
     "ubicacion": "Medellín, Antioquia, Colombia",
     "url": "https://co.linkedin.com/jobs/view/practicante-desarrollo-automatizaci%C3%B3n-2027-1-at-holcim-abs-4485391806",
-    "fecha_publicacion": "2026-11-21",
+    "fecha_publicacion": "2026-12-12",
     "fuente": "LinkedIn Jobs",
     "linkedin_id": "4485391806",
     "encontrada_ultima_corrida": true,
@@ -1681,63 +1628,6 @@
     "_sello": "03a864f25981"
   },
   {
-    "titulo": "Practicante de Análisis de Datos para Administración y Finanzas",
-    "empresa": "Mercado Libre",
-    "ubicacion": "Bogotá, Distrito Capital, Colombia · remoto o híbrido (confirmar en el aviso)",
-    "url": "https://co.linkedin.com/jobs/view/practicante-de-an%C3%A1lisis-de-datos-para-administraci%C3%B3n-y-finanzas-at-mercado-libre-4488551860",
-    "fecha_publicacion": "2026-11-12",
-    "fuente": "LinkedIn Jobs",
-    "linkedin_id": "4488551860",
-    "search_scope": "COLOMBIA",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-11-13",
-    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Ciencia De Datos, Sistemas o afines",
-    "descripcion_fuente": "¡Haz historia en la democratización del comercio y de los servicios financieros, transformando la vida de millones de personas en América Latina con Mercado Libre! Contribuye a automatizar y mejorar los flujos de información de Administración y Finanzas, generando un impacto en la confiabilidad de los análisis y en la toma de decisiones del negocio. Desafíos: Desarrollar y mejorar consultas y flujos de datos con SQL y BigQuery para automatizar reportes y análisis financieros, facilitando el acceso a información confiable y comprensible. Construir herramientas y soluciones de analítica que conviertan datos en información útil para identificar oportunidades de mejora en los procesos y apoyar las decisiones del negocio. Incorporar validaciones de calidad, trazabilidad y consistencia en los datos; documentar las soluciones desarrolladas para que la información sea confiable y fácil de entender. Aplicar herramientas de IA generativa aprobadas por la compañía para apoyar tareas de análisis, documentación o desarrollo, y comunicar los resultados con claridad a personas técnicas y no técnicas. Experiencia y conocimientos: Aprender con agilidad en base a desafíos, potenciándote con tecnología y GenAI. Apasionarse por salir de la zona de confort, dar el máximo, superar los propios límites y emprender en un ambiente sano, alegre y divertido. Contar con conocimientos de SQL y BigQuery, y de herramientas de analítica de datos como Power BI. Traer experiencia académica o personal con Python, Power BI, Git o herramientas de automatización; tener interés en aprender a usar herramientas de IA generativa aprobadas por la compañía. Estar cursando los últimos semestres de Ciencia de Datos, Ingeniería de Sistemas, Ingeniería Industrial o carreras afines, y tener disponibilidad para realizar prácticas profesionales en 2027-1. Conoce más sobre nuestra cultura y negocio en nuestro Career Site. ¡Lo mejor está llegando! Híbrido",
-    "tipo_empleo": "Jornada completa",
-    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
-    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "_perfil_generado": true,
-    "ramas": [
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 100
-      },
-      {
-        "clave": "instrumentacion_metrologia",
-        "nombre": "Instrumentación, Automatización y Metrología",
-        "color": "#10b981",
-        "score": 61
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 53
-      }
-    ],
-    "rama_principal": "Análisis de Datos, IA y Simulaciones",
-    "color_principal": "#06b6d4",
-    "clave_principal": "simulaciones_datos_ia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 130,
-    "empresa_objetivo": true,
-    "mision": "¡Haz historia en la democratización del comercio y de los servicios financieros, transformando la vida de millones de personas en América Latina con Mercado Libre! Contribuye a automatizar y mejorar los flujos de información de Administración y Finanzas, generando un impacto en la confiabilidad de los análisis y en la toma de decisiones del negocio. Desafíos: Desarrollar y mejorar consultas y fluj",
-    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
-    "_tareas_generadas": true,
-    "_sello": "27f4d3b5f7c4"
-  },
-  {
     "titulo": "Aprendiz de Telecomunicaciones, Infraestructura, redes",
     "empresa": "Empresa Confidencial",
     "ubicacion": "Medellín, Antioquia",
@@ -2010,12 +1900,6 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo Requisitos: Estudiantes en etapa productiva del área de telecomunicaciones, redes o ingeniería de sistemas, sea de carrera profesional, técnica o tecnología Funciones: Manejo de redes Metro Ethernet Configuración de Servicios Banda ancha, IPTV, TOIP Comprensión y administración de plataformas de red. Monitorear los servici",
     "tareas": "Procesamiento de imágenes en Python/OpenCV, calibración de lentes y sensores CMOS/CCD y pruebas espectrofotométricas.",
     "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "Computrabajo",
-        "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-aprendiz-de-redes-y-telecomunicaciones-medellin-en-medellin-906E6CC30E19F5E661373E686DCF3405"
-      }
-    ],
     "_sello": "408f0d9bd74c"
   },
   {
@@ -2856,6 +2740,7 @@
     "fecha_publicacion": "Reciente",
     "fuente": "ElEmpleo.com",
     "compensacion": "$1,5 a $2 millones",
+    "search_scope": "COLOMBIA",
     "encontrada_ultima_corrida": true,
     "ultima_deteccion": "2026-12-12",
     "primera_deteccion": "2026-12-07",
@@ -3293,14 +3178,14 @@
     "titulo": "Intern Developer",
     "empresa": "Rockwell Automation",
     "ubicacion": "Medellin, Antioquia, Colombia",
-    "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492221889",
+    "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230594",
     "fecha_publicacion": "2026-12-10",
     "fuente": "LinkedIn Jobs",
-    "linkedin_id": "4492221889",
+    "linkedin_id": "4492230594",
     "encontrada_ultima_corrida": true,
     "ultima_deteccion": "2026-12-12",
     "primera_deteccion": "2026-11-28",
-    "descripcion_fuente": "Rockwell Automation is a global technology leader focused on helping the world’s manufacturers be more productive, sustainable, and agile. With more than 28,000 employees who make the world better every day, we know we have something special. Behind our customers - amazing companies that help feed the world, provide life-saving medicine on a global scale, and focus on clean water and green mobility - our people are energized problem solvers that take pride in how the work we do changes the world for the better. We welcome all makers, forward thinkers, and problem solvers who are looking for a place to do their best work. And if that’s you we would love to have you join us! Job Description Rockwell Automation, the world's largest company dedicated to industrial automation, employs about 22,000 individuals globally, makes its customers more productive and the world more sustainable. Throughout the world, our flagship Allen-Bradley® and Rockwell Software® product brands are recognized for innovation and excellence, and serves customers in more than 80 countries worldwide. We believe that the Internship Program at Rockwell Automation will give you the opportunity to start your professional career experiencing the challenges of the world's largest company dedicated to the field of Industrial Automation. Directed to senior students of Systems Engineering, BioEngineering, Control and Automation Engineering courses, Electrical, Electronics and Mechatronics Engineering, the program lasts for one year. With great commercial and technical approach, our goal is to empower potential young people through job rotation in main departments of the company, and training and feedback constant. You will report to an Engineering Manager You will work hybrid Your Responsibilities You will be offered with the opportunity to know the different aspects of our business, work in a global and qualified staff, allowing the development of skills for their professional career. You will be provided with the possibility to identify in which area can best contribute according to their abilities and preferences. After the program ends, opportunities may be offered, as hiring in any department and location Rockwell and training or international career. The Essentials - You Will Have Students Systems Engineering, Electrical, Electronics, Mechatronics, Control and Automation Engineerings. The Preferred - You Might Also Have Advanced English / fluent Availability for an internship for a year and",
+    "descripcion_fuente": "Rockwell Automation is a global technology leader focused on helping the world’s manufacturers be more productive, sustainable, and agile. With more than 28,000 employees who make the world better every day, we know we have something special. Behind our customers - amazing companies that help feed the world, provide life-saving medicine on a global scale, and focus on clean water and green mobility - our people are energized problem solvers that take pride in how the work we do changes the world for the better. We welcome all makers, forward thinkers, and problem solvers who are looking for a place to do their best work. And if that’s you we would love to have you join us! Job Description Job Description Rockwell Automation, the world's largest company dedicated to industrial automation, employs about 22,000 individuals globally, makes its customers more productive and the world more sustainable. Throughout the world, our flagship Allen-Bradley® and Rockwell Software® product brands are recognized for innovation and excellence, and serves customers in more than 80 countries worldwide. We believe that the Internship Program at Rockwell Automation will give you the opportunity to start your professional career experiencing the challenges of the world's largest company dedicated to the field of Industrial Automation. Directed to senior students of Systems Engineering, BioEngineering, Control and Automation Engineering courses, Electrical, Electronics and Mechatronics Engineering, the program lasts for one year. With great commercial and technical approach, our goal is to empower potential young people through job rotation in main departments of the company, and training and feedback constant. You will report to an Engineering Manager You will work hybrid Your Responsibilities You will be offered with the opportunity to know the different aspects of our business, work in a global and qualified staff, allowing the development of skills for their professional career. You will be provided with the possibility to identify in which area can best contribute according to their abilities and preferences. After the program ends, opportunities may be offered, as hiring in any department and location Rockwell and training or international career. The Essentials - You Will Have Students Systems Engineering, Electrical, Electronics, Mechatronics, Control and Automation Engineerings. The Preferred - You Might Also Have Advanced English / fluent Availability for an internshi",
     "tipo_empleo": "Jornada completa",
     "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
     "alerta_ingles_alto": true,
@@ -3345,15 +3230,19 @@
     "otras_fuentes": [
       {
         "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230593"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
         "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492235544"
       },
       {
         "fuente": "LinkedIn Jobs",
+        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230593"
+      },
+      {
+        "fuente": "LinkedIn Jobs",
         "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230592"
+      },
+      {
+        "fuente": "LinkedIn Jobs",
+        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492221889"
       },
       {
         "fuente": "LinkedIn Jobs",
@@ -3362,13 +3251,9 @@
       {
         "fuente": "LinkedIn Jobs",
         "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492236345"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230594"
       }
     ],
-    "_sello": "0ff8eae24744"
+    "_sello": "f61968b8b03f"
   },
   {
     "titulo": "Practicante Ingeniería Industrial",
@@ -3414,18 +3299,18 @@
   {
     "titulo": "practicante de Ing Mecánica, ing electromecanica o mecatronica",
     "empresa": "Cemex",
-    "ubicacion": "Bogotá, D.C., Bogotá, D.C.",
+    "ubicacion": "Cali, Valle del Cauca",
     "modalidad": "",
     "compensacion": "",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ing-mecanica-ing-electromecanica-o-mecatronica-bogota-en-bogota-dc-9D94709DF116875461373E686DCF3405",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ing-mecanica-ing-electromecanica-o-mecatronica-cali-sur-en-cali-EB7395C71CBD827A61373E686DCF3405",
     "fecha_publicacion": "Reciente",
     "fuente": "Computrabajo",
     "search_scope": "COLOMBIA",
     "encontrada_ultima_corrida": true,
     "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-11",
+    "primera_deteccion": "2026-12-07",
     "perfil": "Ingeniería Física, Ingenieria Mecatronica, Ingenieria Electromecanica, Ingenieria Mecanica o afines",
-    "descripcion_fuente": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Realizar la gestión de apertura y cierre de avisos y ordenes de trabajo. 2. Cargar insumos o servicios dependiendo de la necesidad a una orden de trabajo. 3. Creación o extensión de códigos de materiales a través del software SAP. 5. Realizar actualización tablero de gestión desde software SAP. 6. Cargue de remisiones de los materiales o servicios prestados de las plantas en el software SAP. 7. Generación de OTs para las actividades de mantenimiento 8. Gestión de reportes de novedades 9. Gestión del mantenimiento predictivo de la planta Condiciones: -Horario de Lunes a Viernes de 7:00 am - 5:00 pm -Salario Competitivo Diversidad e Inclusión en CEMEX En CEMEX, reconocemos la diversidad del mundo en el que vivimos y en el que hacemos negocios. Respetamos la diversidad, abordamos la inclusión y la no-discriminación de cualquier persona con talento, independientemente de su género, capacidad física, edad, orientación sexual, cultura, origen étnico, religión, afiliación política, estado civil, embarazo/maternidad/paternidad y nacionalidad. Promovemos una cultura de equidad para la construcción de un negocio sostenible y el bienestar y desarrollo de los colaboradores de CEMEX. Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Conocimientos: Microsoft excel, Power bi, Diversidad e inclusión Personas con discapacidad: Sí Aptitudes asociadas a esta oferta Nuevo Microsoft excel Power bi Diversidad e inclusión Ver 0 aptitudes más Hay 0 aptitudes que faltan en tu perfil Si las tienes, añádelas a tu perfil para encajar mejor en esta vacante. Mostar competencias Se han añadido correctamente las competencias en tu perfil. Palabras clave: intern, practicante, becario, pasante, ingeniero, engineers, ingeniera, ing, engineer Hace 2 horas (actualizada) Aplicar Postulado <path d=\"m256 455.515625c-7.289062 0-14.316406-2.640625-19.792969-7.4375-20.683593-18.085937-40.625-35.082031-58.21875-50.074219l-.089843-.078125c-51.582032-43.957031-96.125-81.917969-127.117188-119.3125-34.644531-41.804687-50.78125-81.441406-50.78125-124.742187 0-42.070313 14.425781-",
+    "descripcion_fuente": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Realizar la gestión de apertura y cierre de avisos y ordenes de trabajo. 2. Cargar insumos o servicios dependiendo de la necesidad a una orden de trabajo. 3. Creación o extensión de códigos de materiales a través del software SAP. 5. Realizar actualización tablero de gestión desde software SAP. 6. Cargue de remisiones de los materiales o servicios prestados de las plantas en el software SAP. 7. Generación de OTs para las actividades de mantenimiento 8. Gestión de reportes de novedades 9. Gestión del mantenimiento predictivo de la planta Condiciones: -Horario de Lunes a Viernes de 7:00 am - 5:00 pm -Salario Competitivo Diversidad e Inclusión en CEMEX En CEMEX, reconocemos la diversidad del mundo en el que vivimos y en el que hacemos negocios. Respetamos la diversidad, abordamos la inclusión y la no-discriminación de cualquier persona con talento, independientemente de su género, capacidad física, edad, orientación sexual, cultura, origen étnico, religión, afiliación política, estado civil, embarazo/maternidad/paternidad y nacionalidad. Promovemos una cultura de equidad para la construcción de un negocio sostenible y el bienestar y desarrollo de los colaboradores de CEMEX. Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Conocimientos: Microsoft excel, Power bi, Diversidad e inclusión Aptitudes asociadas a esta oferta Nuevo Microsoft excel Power bi Diversidad e inclusión Ver 0 aptitudes más Hay 0 aptitudes que faltan en tu perfil Si las tienes, añádelas a tu perfil para encajar mejor en esta vacante. Mostar competencias Se han añadido correctamente las competencias en tu perfil. Palabras clave: intern, practicante, becario, pasante, ingeniero, engineers, ingeniera, ing, engineer Hace 3 días (actualizada) Aplicar Postulado <path d=\"m256 455.515625c-7.289062 0-14.316406-2.640625-19.792969-7.4375-20.683593-18.085937-40.625-35.082031-58.21875-50.074219l-.089843-.078125c-51.582032-43.957031-96.125-81.917969-127.117188-119.3125-34.644531-41.804687-50.78125-81.441406-50.78125-124.742187 0-42.070313 14.425781-80.882813 40.617188-109.292969 ",
     "alcance_geografico": "Fuera de Antioquia (Colombia); rol técnico universitario fuerte",
     "estado_vigencia": "Aviso abierto al momento del rastreo",
     "alerta_ingles_alto": false,
@@ -3478,7 +3363,7 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Real",
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
-    "_sello": "6da3d8d2052d"
+    "_sello": "5574d05ff4f7"
   },
   {
     "titulo": "practicante de Ing Mecánica, ing electromecanica o mecatronica",
@@ -3552,18 +3437,18 @@
   {
     "titulo": "practicante de Ing Mecánica, ing electromecanica o mecatronica",
     "empresa": "Cemex",
-    "ubicacion": "Cali, Valle del Cauca",
+    "ubicacion": "Bogotá, D.C., Bogotá, D.C.",
     "modalidad": "",
     "compensacion": "",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ing-mecanica-ing-electromecanica-o-mecatronica-cali-sur-en-cali-EB7395C71CBD827A61373E686DCF3405",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ing-mecanica-ing-electromecanica-o-mecatronica-bogota-en-bogota-dc-9D94709DF116875461373E686DCF3405",
     "fecha_publicacion": "Reciente",
     "fuente": "Computrabajo",
     "search_scope": "COLOMBIA",
     "encontrada_ultima_corrida": true,
     "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-07",
+    "primera_deteccion": "2026-12-11",
     "perfil": "Ingeniería Física, Ingenieria Mecatronica, Ingenieria Electromecanica, Ingenieria Mecanica o afines",
-    "descripcion_fuente": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Realizar la gestión de apertura y cierre de avisos y ordenes de trabajo. 2. Cargar insumos o servicios dependiendo de la necesidad a una orden de trabajo. 3. Creación o extensión de códigos de materiales a través del software SAP. 5. Realizar actualización tablero de gestión desde software SAP. 6. Cargue de remisiones de los materiales o servicios prestados de las plantas en el software SAP. 7. Generación de OTs para las actividades de mantenimiento 8. Gestión de reportes de novedades 9. Gestión del mantenimiento predictivo de la planta Condiciones: -Horario de Lunes a Viernes de 7:00 am - 5:00 pm -Salario Competitivo Diversidad e Inclusión en CEMEX En CEMEX, reconocemos la diversidad del mundo en el que vivimos y en el que hacemos negocios. Respetamos la diversidad, abordamos la inclusión y la no-discriminación de cualquier persona con talento, independientemente de su género, capacidad física, edad, orientación sexual, cultura, origen étnico, religión, afiliación política, estado civil, embarazo/maternidad/paternidad y nacionalidad. Promovemos una cultura de equidad para la construcción de un negocio sostenible y el bienestar y desarrollo de los colaboradores de CEMEX. Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Conocimientos: Microsoft excel, Power bi, Diversidad e inclusión Aptitudes asociadas a esta oferta Nuevo Microsoft excel Power bi Diversidad e inclusión Ver 0 aptitudes más Hay 0 aptitudes que faltan en tu perfil Si las tienes, añádelas a tu perfil para encajar mejor en esta vacante. Mostar competencias Se han añadido correctamente las competencias en tu perfil. Palabras clave: intern, practicante, becario, pasante, ingeniero, engineers, ingeniera, ing, engineer Hace 3 días (actualizada) Aplicar Postulado <path d=\"m256 455.515625c-7.289062 0-14.316406-2.640625-19.792969-7.4375-20.683593-18.085937-40.625-35.082031-58.21875-50.074219l-.089843-.078125c-51.582032-43.957031-96.125-81.917969-127.117188-119.3125-34.644531-41.804687-50.78125-81.441406-50.78125-124.742187 0-42.070313 14.425781-80.882813 40.617188-109.292969 ",
+    "descripcion_fuente": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Realizar la gestión de apertura y cierre de avisos y ordenes de trabajo. 2. Cargar insumos o servicios dependiendo de la necesidad a una orden de trabajo. 3. Creación o extensión de códigos de materiales a través del software SAP. 5. Realizar actualización tablero de gestión desde software SAP. 6. Cargue de remisiones de los materiales o servicios prestados de las plantas en el software SAP. 7. Generación de OTs para las actividades de mantenimiento 8. Gestión de reportes de novedades 9. Gestión del mantenimiento predictivo de la planta Condiciones: -Horario de Lunes a Viernes de 7:00 am - 5:00 pm -Salario Competitivo Diversidad e Inclusión en CEMEX En CEMEX, reconocemos la diversidad del mundo en el que vivimos y en el que hacemos negocios. Respetamos la diversidad, abordamos la inclusión y la no-discriminación de cualquier persona con talento, independientemente de su género, capacidad física, edad, orientación sexual, cultura, origen étnico, religión, afiliación política, estado civil, embarazo/maternidad/paternidad y nacionalidad. Promovemos una cultura de equidad para la construcción de un negocio sostenible y el bienestar y desarrollo de los colaboradores de CEMEX. Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Conocimientos: Microsoft excel, Power bi, Diversidad e inclusión Personas con discapacidad: Sí Aptitudes asociadas a esta oferta Nuevo Microsoft excel Power bi Diversidad e inclusión Ver 0 aptitudes más Hay 0 aptitudes que faltan en tu perfil Si las tienes, añádelas a tu perfil para encajar mejor en esta vacante. Mostar competencias Se han añadido correctamente las competencias en tu perfil. Palabras clave: intern, practicante, becario, pasante, ingeniero, engineers, ingeniera, ing, engineer Hace 2 horas (actualizada) Aplicar Postulado <path d=\"m256 455.515625c-7.289062 0-14.316406-2.640625-19.792969-7.4375-20.683593-18.085937-40.625-35.082031-58.21875-50.074219l-.089843-.078125c-51.582032-43.957031-96.125-81.917969-127.117188-119.3125-34.644531-41.804687-50.78125-81.441406-50.78125-124.742187 0-42.070313 14.425781-",
     "alcance_geografico": "Fuera de Antioquia (Colombia); rol técnico universitario fuerte",
     "estado_vigencia": "Aviso abierto al momento del rastreo",
     "alerta_ingles_alto": false,
@@ -3616,7 +3501,7 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Real",
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
-    "_sello": "5574d05ff4f7"
+    "_sello": "6da3d8d2052d"
   },
   {
     "titulo": "Practicante Profesional De Ingeniería Industrial.",
@@ -3675,7 +3560,7 @@
     "perfil": "Ingeniería Física, Sistemas, Ingenieria De Control, Ingenieria Electrica o afines",
     "descripcion_fuente": "¿Te apasiona la ingeniería eléctrica y quieres comenzar a construir tu experiencia profesional en el área de Protecciones Eléctricas? En HMV Ingenieros estamos buscando un estudiante de Ingeniería Eléctrica , con interés en aprender, aportar y fortalecer sus conocimientos en sistemas de protección eléctrica, acompañando proyectos y actividades de ingeniería. ¿Qué harás? Serás parte de nuestro equipo de ingeniería, apoyando diferentes actividades relacionadas con el área de protecciones: Apoyo en la revisión e interpretación de planos y diagramas eléctricos. Acompañamiento en la elaboración y revisión de documentos técnicos de protecciones. Apoyo en actividades relacionadas con sistemas de protección y control de subestaciones eléctricas. Consulta y organización de información técnica de equipos y sistemas eléctricos. Apoyo en la revisión de esquemas de protección, control y señalización. Participación en actividades de ingeniería y desarrollo de proyectos del área. ¿Qué buscamos en ti? Estudiante de Ingeniería Eléctrica. Interés por el área de protecciones eléctricas, sistemas de potencia y subestaciones. Conocimientos básicos en interpretación de planos y diagramas eléctricos. Persona analítica, proactiva, organizada y con disposición para aprender. Contar con aval de la institución educativa para realizar las prácticas. Estar habilitado(a) para realizar prácticas mediante Contrato de Aprendizaje SENA. Tener disponibilidad para iniciar de manera inmediata. Lo que ofrecemos Modalidad: Presencial. Ubicación: Medellín. Vinculación: Contrato de Aprendizaje. Inicio: Inmediato. Si te interesa el mundo de las protecciones eléctricas, quieres fortalecer tus conocimientos en sistemas de potencia y participar en proyectos reales de ingeniería, ¡esta oportunidad es para ti! ¡Postúlate y comienza a construir tu experiencia profesional con nosotros!",
     "tipo_empleo": "Jornada completa",
-    "estado_vigencia": "Aviso detectado en LinkedIn (detalle pendiente por límite de tasa)",
+    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
@@ -4333,16 +4218,16 @@
     "encontrada_ultima_corrida": true,
     "ultima_deteccion": "2026-12-12",
     "primera_deteccion": "2026-12-06",
+    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Sistemas o afines",
     "descripcion_fuente": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer specializing in SAP ABAP, you will design, develop, and support application solutions focusing on SAP Netweaver - Advanced Business Application Programming (ABAP). You will have the opportunity to work on various ABAP variants, including ABAP WebDynpro, ABAP Workflow, ABAP OData Service, ABAP EWM, ABAP HR, ABAP ISU, and ABAP CRM. Your Primary Responsibilities Will Include Assist with Application Development: Participate in designing, developing, and supporting application solutions with a focus on SAP Netweaver - Advanced Business Application Programming (ABAP). You will learn to work with various ABAP variants and contribute to the development of highly complex application components. Explore Integration Opportunities: Engage in integrating software packages, programs, and reusable objects residing on multiple platforms. You will assist in re-engineering application components and explore ways to optimize integration processes. Learn Solution Delivery: Observe and participate in the delivery of application solutions, collaborating with team members to ensure effective solution implementation. Support Application Re-engineering: Contribute to the re-engineering of highly complex application components, learning to design and develop innovative solutions. Engage in Team Collaboration: Participate in team discussions, share knowledge, and learn from experienced team members to enhance your skills in SAP ABAP development. Required Technical And Professional Expertise Educación: Estudiante de Ing en Sistemas, Ing de Software, Ing Informática, Ing en Computación, Ciencias de la Computación o carreras afines Inglés avanzado Experiencia con SAP ABAP: Conocimiento de los conceptos y principios de SAP Netweaver - Advanced Business Applicatio",
     "tipo_empleo": "Jornada completa",
-    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
     "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
+    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
     "alerta_ingles_alto": true,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [
       "Exige inglés B2+/C1 conversacional (tu nivel real: B1 lectura técnica)"
     ],
-    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Sistemas o afines",
     "_perfil_generado": true,
     "ramas": [
       {
@@ -4372,12 +4257,6 @@
     "mision": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consultin",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-de-desarrollo-sap-abap-at-ibm-4496156014"
-      }
-    ],
     "_sello": "093b3567a565"
   },
   {
@@ -4613,47 +4492,6 @@
     "_sello": "31d9d9763fe5"
   },
   {
-    "titulo": "Practicante Ingeniería Industrial",
-    "empresa": "GRUPO BIOS S.A.S",
-    "ubicacion": "Caldas, Antioquia",
-    "modalidad": "",
-    "compensacion": "$ 1.750.905",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-ingenieria-industrial-en-caldas-9F3C14AD382A8A3261373E686DCF3405",
-    "fecha_publicacion": "Reciente",
-    "fuente": "Computrabajo",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-07",
-    "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo En Grupo BIOS somos una población diversa e incluyente donde el valor de nuestra gente radica en su actitud y en sus ganas de sumar, creemos en las segundas oportunidades y abrimos nuestras puertas, promoviendo procesos de selección basados en competencias y valores. En OPAV, compañía de Grupo BIOS, nos encontramos en la búsqueda de un Aprendiz quien se sumará a nuestro equipo para trabajar por el propósito de nutrir a todos desarrollando el campo colombiano. Nos encontramos en la búsqueda de un Practicante para nuestra planta de producción en Caldas Antioquia. Si estudias Ingenieria Industrial, Productividad, Alimentos o afines, esta oportunidad es para ti ¿Qué necesitas para aplicar? Disponibilidad para firmar contrato de aprendizaje. Tener la posibilidad de residir en Antioquia- Valle de Aburrá Nuestra compañía ofrece para ti: Poliza de vida Contrato directo con la compañía Apoyo de sostenimiento en etapa productiva del 100% smmlv Beneficios emocionales. Si compartes nuestro compromiso de nutrir a todos y desarrollar el campo colombiano, ¡Postúlate! Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Palabras clave: intern, practicante, becario, pasante, engeneering, ingenieria, industry, industrial, industria Hace 6 días (actualizada) Aplicar Postulado Avísame con ofertas similares <span class=\"i",
-    "estado_vigencia": "Aviso abierto al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "ramas": [
-      {
-        "clave": "general",
-        "nombre": "Ingeniería General / Operaciones",
-        "color": "#64748b",
-        "score": 5
-      }
-    ],
-    "rama_principal": "Ingeniería General / Operaciones",
-    "color_principal": "#64748b",
-    "clave_principal": "general",
-    "afinidad": "General",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 75,
-    "empresa_objetivo": true,
-    "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo En Grupo BIOS somos una población diversa e incluyente donde el valor de nuestra gente radica en su actitud y en sus ganas de sumar, creemos en las segundas oportunidades y abrimos nuestras puertas, promoviendo procesos de selección basados en competencias y valores. En OPAV, compañía de Grupo BIOS, nos encon",
-    "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
-    "_tareas_generadas": true,
-    "_sello": "0509fb1294f8"
-  },
-  {
     "titulo": "Practicante de ingeniería industrial",
     "empresa": "Concentrix",
     "ubicacion": "Medellín, Antioquia",
@@ -4693,6 +4531,47 @@
     "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
     "_tareas_generadas": true,
     "_sello": "a880f598aebb"
+  },
+  {
+    "titulo": "Practicante Ingeniería Industrial",
+    "empresa": "GRUPO BIOS S.A.S",
+    "ubicacion": "Caldas, Antioquia",
+    "modalidad": "",
+    "compensacion": "$ 1.750.905",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-ingenieria-industrial-en-caldas-9F3C14AD382A8A3261373E686DCF3405",
+    "fecha_publicacion": "Reciente",
+    "fuente": "Computrabajo",
+    "encontrada_ultima_corrida": true,
+    "ultima_deteccion": "2026-12-12",
+    "primera_deteccion": "2026-12-07",
+    "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo En Grupo BIOS somos una población diversa e incluyente donde el valor de nuestra gente radica en su actitud y en sus ganas de sumar, creemos en las segundas oportunidades y abrimos nuestras puertas, promoviendo procesos de selección basados en competencias y valores. En OPAV, compañía de Grupo BIOS, nos encontramos en la búsqueda de un Aprendiz quien se sumará a nuestro equipo para trabajar por el propósito de nutrir a todos desarrollando el campo colombiano. Nos encontramos en la búsqueda de un Practicante para nuestra planta de producción en Caldas Antioquia. Si estudias Ingenieria Industrial, Productividad, Alimentos o afines, esta oportunidad es para ti ¿Qué necesitas para aplicar? Disponibilidad para firmar contrato de aprendizaje. Tener la posibilidad de residir en Antioquia- Valle de Aburrá Nuestra compañía ofrece para ti: Poliza de vida Contrato directo con la compañía Apoyo de sostenimiento en etapa productiva del 100% smmlv Beneficios emocionales. Si compartes nuestro compromiso de nutrir a todos y desarrollar el campo colombiano, ¡Postúlate! Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Palabras clave: intern, practicante, becario, pasante, engeneering, ingenieria, industry, industrial, industria Hace 6 días (actualizada) Aplicar Postulado Avísame con ofertas similares <span class=\"i",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "general",
+        "nombre": "Ingeniería General / Operaciones",
+        "color": "#64748b",
+        "score": 5
+      }
+    ],
+    "rama_principal": "Ingeniería General / Operaciones",
+    "color_principal": "#64748b",
+    "clave_principal": "general",
+    "afinidad": "General",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 75,
+    "empresa_objetivo": true,
+    "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo En Grupo BIOS somos una población diversa e incluyente donde el valor de nuestra gente radica en su actitud y en sus ganas de sumar, creemos en las segundas oportunidades y abrimos nuestras puertas, promoviendo procesos de selección basados en competencias y valores. En OPAV, compañía de Grupo BIOS, nos encon",
+    "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
+    "_tareas_generadas": true,
+    "_sello": "0509fb1294f8"
   },
   {
     "titulo": "Practicante Ing Industrial o Ing Sistemas",

@@ -2769,7 +2769,17 @@ def main():
         config_ramas = load_json(CONFIG_RAMAS_PATH)
         today = datetime.now().date()
         vacantes = []
+        seen_render_urls = set()
+        for c in (load_json(CONVOCATORIAS_DESTACADAS_PATH) or []):
+            if isinstance(c, dict) and c.get("url"):
+                k = canonical_job_url(c.get("url"))
+                if k and k not in seen_render_urls:
+                    seen_render_urls.add(k)
+                    vacantes.append({**c, "curada": True})
         for j in load_json(OUTPUT_JSON):
+            k = canonical_job_url(j.get("url"))
+            if k and k in seen_render_urls:
+                continue
             if not j.get("curada") and not j.get("encontrada_ultima_corrida"):
                 try:
                     last_seen = datetime.fromisoformat(j.get("ultima_deteccion", "")).date()
@@ -2777,6 +2787,8 @@ def main():
                         continue
                 except ValueError:
                     pass
+            if k:
+                seen_render_urls.add(k)
             vacantes.append(j)
         verified = filter_verified_jobs(vacantes, max_workers=25)
         classified = []

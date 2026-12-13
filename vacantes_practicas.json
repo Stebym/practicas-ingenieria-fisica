@@ -19,7 +19,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -65,7 +64,8 @@
     "empresa_objetivo": true,
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "86eac00ddb36"
+    "_sello": "86eac00ddb36",
+    "_perfil_generado": true
   },
   {
     "titulo": "CEID Practicante BI - Análisis de Datos",
@@ -87,7 +87,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -127,7 +126,61 @@
     "empresa_objetivo": true,
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "4310c9f85f51"
+    "_sello": "4310c9f85f51",
+    "_perfil_generado": true
+  },
+  {
+    "titulo": "Practicante de Análisis de Datos (Excel y Power BI)",
+    "empresa": "Aris Mining",
+    "ubicacion": "Segovia, Antioquia",
+    "url": "https://www.magneto365.com/co/empleos/practicante-de-analisis-de-datos-excel-y-power-bi-1162670",
+    "fuente": "Magneto365",
+    "fecha_publicacion": "2026-12-02",
+    "curada": true,
+    "fecha_cierre_iso": "2027-01-31",
+    "compensacion": "$1.750.905 COP",
+    "descripcion_fuente": "Practicante de Análisis de Datos (Excel y Power BI) ¡Convierte datos en decisiones que impulsan la formación y la operación! 📊 Únete como Practicante de Análisis de Datos o Aprendiz Administrativo y aporta a la organización, visualización y seguimiento de información con Excel y Power BI . Tu talento puede hacer más ágiles los procesos de Formación y Mecanizado desarrollando dashboards, reportes e indicadores que faciliten la toma de decisiones y la mejora continua, construyendo experiencia con impacto. Responsabilidades: Consolidar actualizar y administrar las bases de datos del área de Formación y Mecanizado. Diseñar desarrollar y actualizar dashboards e indicadores de gestión relacionados con los procesos de formación entrenamiento habilitación y seguimiento de operadores. Analizar información relacionada con horas de formación competencias evaluaciones instructores equipos mecanizados operadores y centros de trabajo. Apoyar la elaboración actualización y seguimiento de matrices de formación bases de datos registros y herramientas de control. Identificar oportunidades de mejora en el manejo procesamiento consolidación y visualización de la información. Desarrollar herramientas que permitan automatizar tareas optimizar tiempos de procesamiento y facilitar el seguimiento de los procesos del área. Elaborar informes presentaciones y reportes de gestión para seguimiento interno y presentación a diferentes niveles de la organización. Apoyar la gestión seguimiento y análisis de indicadores asociados a los planes de formación y mecanizado. Apoyar la organización trazabilidad y control documental de la información generada por el área. Contribuir al desarrollo de herramientas analíticas que faciliten la toma de decisiones y el fortalecimiento de los procesos de Formación y Mecanizado. Requerimientos: Ser estudiante universitario en etapa de práctica profesional o aprendiz técnico o tecnólogo en etapa productiva en Administración de Empresas Gestión Administrativa Asistencia Administrativa Ingeniería Industrial Ingeniería de Minas Estadística Ingeniería de Procesos o carreras afines. Dominar Microsoft Excel incluyendo tablas dinámicas funciones de búsqueda fórmulas análisis de datos y automatización de tareas. Manejar Microsoft Power BI para la construcción actualización y diseño de dashboards visualización de información y seguimiento de indicadores. Contar con conocimientos en estructuración depuración consolidación y administración de bases de datos. Manejar h",
+    "estado_vigencia": "Aviso abierto en Magneto365 al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "perfil": "Ingeniería Física, Estadistica o afines",
+    "_perfil_generado": true,
+    "ramas": [
+      {
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 99
+      },
+      {
+        "clave": "instrumentacion_metrologia",
+        "nombre": "Instrumentación, Automatización y Metrología",
+        "color": "#10b981",
+        "score": 64
+      },
+      {
+        "clave": "optica_vision_artificial",
+        "nombre": "Óptica, Fotónica y Visión Artificial",
+        "color": "#a855f7",
+        "score": 53
+      }
+    ],
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 174,
+    "empresa_objetivo": true,
+    "mision": "Practicante de Análisis de Datos (Excel y Power BI) ¡Convierte datos en decisiones que impulsan la formación y la operación! 📊 Únete como Practicante de Análisis de Datos o Aprendiz Administrativo y aporta a la organización, visualización y seguimiento de información con Excel y Power BI . Tu talento puede hacer más ágiles los procesos de Formación y Mecanizado desarrollando dashboards, reportes e",
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
+    "_tareas_generadas": true,
+    "_sello": "6b3ec9468146"
   },
   {
     "titulo": "PRACTICANTE QUÍMICA",
@@ -171,87 +224,6 @@
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
     "_sello": "b8d6a8808943"
-  },
-  {
-    "titulo": "Practicante Datos Maestros Materiales / 2027 I",
-    "empresa": "Holcim ABS",
-    "ubicacion": "Medellín, Antioquia · presencial y remoto",
-    "modalidad": "Presencial y remoto",
-    "compensacion": "$ 1.900.000",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-datos-maestros-materiales-2027-i-en-medellin-AF2E0CA648EB124561373E686DCF3405",
-    "fecha_publicacion": "Reciente",
-    "fuente": "Computrabajo",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-11-10",
-    "perfil": "Ingeniería Física, Sistemas, Ingenieria Mecanica o afines",
-    "descripcion_fuente": "Descripción de la oferta $ 1.900.000,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto PRACTICANTE DATOS MAESTROS MATERIALES Profesional de ingeniería analítico, proactivo y orientado al detalle para liderar la gestión, análisis y optimización de nuestros datos maestros, impulsando la toma de decisiones mediante la automatización y la visualización de datos. Principales responsabilidades: Diseñar y elaborar reportes estratégicos para el monitoreo de datos maestros. Analizar la integridad, calidad y consistencia de los datos para la toma de decisiones. Implementar automatizaciones para optimizar y simplificar los flujos de trabajo del área. Desarrollar tableros de control (dashboards) interactivos para el seguimiento y gobierno de datos. Lugar de trabajo: Medellín/híbrido. Requisitos indispensables: No haber firmado contrato de Aprendizaje. Estudiantes activo de carreras de Ingeniería (Sistemas, Industrial, Mecánica, Materiales o afines) Estar habilitado para iniciar etapa práctica inmediata. Inglés intermedio-avanzado - B2 Cuota de sostenimiento: $1.900.000 Conoce nuestros beneficios: Trabajo híbrido. 6 medios días libres. Oportunidades de crecimiento. ¿Quiénes somos en Holcim ABS? Somos el Centro de Servicios del Grupo Holcim en el continente americano. Desde Americas Business Services (ABS) nos encargamos de gestionar los procesos clave para nuestros negocios siendo socios estratégicos a través de la generación de valor. Tenemos como objetivo brindar soluciones de clase mundial en áreas como: compras, comercial, talento humano, finanzas, contabilidad y servicio al cliente. Hacemos parte de Holcim, líder mundial en soluciones innovadoras y sostenibles para la construcción. Tenemos la misión de descarbonizar la construcción para mejorar los estándares de vida en todo el mundo, de la mano de nuestros 60.000 colaboradores. Nos enorgullece ser una compañía Top Employer, lo cual nos certifica como un empleador de primer nivel. Estamos comprometidos con brindar un entorno de trabajo excepcional donde todos puedan crecer y prosperar, a través de sólidas prácticas en Recursos Humanos y gestión de personas. ¡NO TE PIERDAS LA OPORTUNIDAD DE SER PARTE DE NUESTRO EQUIPO! ¡CONSTRUYE PROGRESO CON NOSOTROS! Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Palabras clave: intern, practicante, becario, pasante, data, componentes, materials, components, materiales Hace 17 horas (actualizada) Aplicar Postulado <pa",
-    "estado_vigencia": "Aviso abierto al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "_perfil_generado": true,
-    "ramas": [
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 93
-      },
-      {
-        "clave": "materiales_nanotecnologia",
-        "nombre": "Ciencia de Materiales y Nanotecnología",
-        "color": "#14b8a6",
-        "score": 65
-      },
-      {
-        "clave": "instrumentacion_metrologia",
-        "nombre": "Instrumentación, Automatización y Metrología",
-        "color": "#10b981",
-        "score": 64
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 53
-      },
-      {
-        "clave": "diseno_mecanico_cad",
-        "nombre": "Diseño Mecánico y Dibujo Técnico",
-        "color": "#f97316",
-        "score": 23
-      }
-    ],
-    "rama_principal": "Análisis de Datos, IA y Simulaciones",
-    "color_principal": "#06b6d4",
-    "clave_principal": "simulaciones_datos_ia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 168,
-    "empresa_objetivo": true,
-    "mision": "Descripción de la oferta $ 1.900.000,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto PRACTICANTE DATOS MAESTROS MATERIALES Profesional de ingeniería analítico, proactivo y orientado al detalle para liderar la gestión, análisis y optimización de nuestros datos maestros, impulsando la toma de decisiones mediante la automatización y la visualización de datos. Principales resp",
-    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
-    "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "ElEmpleo.com",
-        "url": "https://www.elempleo.com/co/ofertas-trabajo/practicante-datos-maestros-materiales-2027-i-1886791622"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-datos-maestros-materiales-2027-i-1-at-holcim-abs-4489185630"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-datos-maestros-materiales-2027-i-at-holcim-abs-4491417502"
-      }
-    ],
-    "_sello": "aa293ddd8401"
   },
   {
     "titulo": "Practicante profesional de análisis de datos ( Big Data)",
@@ -311,6 +283,78 @@
     "_perfil_generado": true
   },
   {
+    "titulo": "Practicante Datos Maestros Materiales - 2027-I",
+    "empresa": "Holcim ABS",
+    "ubicacion": "Medellín, Antioquia",
+    "url": "https://co.linkedin.com/jobs/view/practicante-datos-maestros-materiales-2027-i-1-at-holcim-abs-4496838968",
+    "fuente": "LinkedIn Jobs",
+    "fecha_publicacion": "2026-12-08",
+    "curada": true,
+    "descripcion_fuente": "Enviar candidatura ahora » Ubicación Medellín, Antioquía, CO, 050010 Número de empleo: 20068 Somos el Centro de Servicios del Grupo Holcim en latinoamérica. Desde Americas Business Services (ABS) nos encargamos de gestionar los procesos clave para nuestros negocios siendo socios estratégicos a través de la generación de valor. Tenemos como objetivo brindar soluciones de clase mundial en áreas como: compras, comercial, talento humano, finanzas, contabilidad y servicio al cliente. Hacemos parte de Holcim, líder mundial en soluciones innovadoras y sostenibles para la construcción. Tenemos la misión de descarbonizar la construcción para mejorar los estándares de vida en todo el mundo, de la mano de nuestros 45.000 colaboradores. Nos enorgullece ser una compañía Top Employer, lo cual nos certifica como un empleador de primer nivel. Estamos comprometidos con brindar un entorno de trabajo excepcional donde todos puedan crecer y prosperar, a través de sólidas prácticas en Recursos Humanos y gestión de personas. PRACTICANTE DATOS MAESTROS MATERIALES Profesional de ingeniería analítico, proactivo y orientado al detalle para liderar la gestión, análisis y optimización de nuestros datos maestros, impulsando la toma de decisiones mediante la automatización y la visualización de datos. Principales Responsabilidades Diseñar y elaborar reportes estratégicos para el monitoreo de datos maestros. Analizar la integridad, calidad y consistencia de los datos para la toma de decisiones. Implementar automatizaciones para optimizar y simplificar los flujos de trabajo del área. Desarrollar tableros de control (dashboards) interactivos para el seguimiento y gobierno de datos. Lugar de trabajo: Medellín/híbrido. Requisitos Indispensables No haber firmado contrato de Aprendizaje. Estudiantes activo de carreras de Ingeniería (Sistemas, Industrial, Mecánica, Materiales o afines) Estar habilitado para iniciar etapa práctica inmediata. Inglés intermedio-avanzado - B2 Cuota de sostenimiento: $1.900.000 Conoce Nuestros Beneficios Trabajo híbrido. 6 medios días libres. Oportunidades de crecimiento. #HolcimABS ¡NO TE PIERDAS LA OPORTUNIDAD DE SER PARTE DE NUESTRO EQUIPO! ¡CONSTRUYE PROGRESO CON NOSOTROS! Enviar candidatura ahora »",
+    "tipo_empleo": "Jornada completa",
+    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "compensacion": "$1.900.000 COP",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "perfil": "Ingeniería Física, Sistemas, Ingenieria Mecanica o afines",
+    "_perfil_generado": true,
+    "ramas": [
+      {
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 90
+      },
+      {
+        "clave": "materiales_nanotecnologia",
+        "nombre": "Ciencia de Materiales y Nanotecnología",
+        "color": "#14b8a6",
+        "score": 65
+      },
+      {
+        "clave": "instrumentacion_metrologia",
+        "nombre": "Instrumentación, Automatización y Metrología",
+        "color": "#10b981",
+        "score": 64
+      },
+      {
+        "clave": "optica_vision_artificial",
+        "nombre": "Óptica, Fotónica y Visión Artificial",
+        "color": "#a855f7",
+        "score": 53
+      },
+      {
+        "clave": "diseno_mecanico_cad",
+        "nombre": "Diseño Mecánico y Dibujo Técnico",
+        "color": "#f97316",
+        "score": 23
+      }
+    ],
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 165,
+    "empresa_objetivo": true,
+    "mision": "Enviar candidatura ahora » Ubicación Medellín, Antioquía, CO, 050010 Número de empleo: 20068 Somos el Centro de Servicios del Grupo Holcim en latinoamérica. Desde Americas Business Services (ABS) nos encargamos de gestionar los procesos clave para nuestros negocios siendo socios estratégicos a través de la generación de valor. Tenemos como objetivo brindar soluciones de clase mundial en áreas como",
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
+    "_tareas_generadas": true,
+    "primera_deteccion": "2026-11-10",
+    "otras_fuentes": [
+      {
+        "fuente": "Computrabajo",
+        "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-datos-maestros-materiales-2027-i-en-medellin-AF2E0CA648EB124561373E686DCF3405"
+      }
+    ],
+    "_sello": "8b42b44f2bee"
+  },
+  {
     "titulo": "Aprendiz Universitario Ingeniería Mecatrónica, Electrónica y/o de Control",
     "empresa": "COOPERATIVA COLANTA S.A",
     "ubicacion": "Medellín, Antioquia",
@@ -328,7 +372,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "instrumentacion_metrologia",
@@ -369,55 +412,7 @@
     "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo En la Cooperativa Colanta aportamos al desarrollo económico y social del país y tú también puedes ser parte de esta misión. Aquí encontraras un lugar de crecimiento profesional y personal. ¡Únete a nuestra gran comunidad Cooperativa y sigamos creciendo! Si eres estudiante de Ingeniería Mecatrónica, Electrónic",
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
-    "_sello": "121dfb7639aa"
-  },
-  {
-    "titulo": "Practicante en Ingenieria de Sistemas/ Afines 2027 1",
-    "empresa": "SOLVO S.A.S",
-    "ubicacion": "Medellín, Antioquia",
-    "modalidad": "",
-    "compensacion": "$ 2.000.000",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-en-ingenieria-de-sistemas-afines-2027-1-en-medellin-929F5D6CDFB7436961373E686DCF3405",
-    "fecha_publicacion": "Reciente",
-    "fuente": "Computrabajo",
-    "encontrada_ultima_corrida": false,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-10-23",
-    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Sistemas, Ingenieria En Telecomunicaciones o afines",
-    "descripcion_fuente": "Descripción de la oferta $ 2.000.000,00 (Mensual) Contrato de aprendizaje Tiempo Completo En SOLVO S.A.S Medellín nos encontramos en búsqueda de estudiantes de Ingeniería de sistemas, Ing informática, Ing en telecomunicaciones, Ing en redes, o afines, que estén interesad@s en realizar tus practicas profesionales, y que estén disponibles para iniciar prácticas y poder firmar contrato de aprendizaje. Somos una compañía a nivel internacional, que ofrece servicios especializados a empresas internacionales, contamos con beneficios para nuestro talento humano, estarás rodeado de un ambiente diverso, inclusivo y feliz, buscamos personas con iniciativa, proactividad y una excelente actitud. Tenemos 4 vacantes disponibles en distintas áreas: Desarrollo de Software, Gestión de Proyectos IT, Ciberseguridad y Data Science. Durante el proceso de entrevista, profundizaremos en las responsabilidades y funciones específicas de cada posición, considerando tus intereses, experiencia y perfil profesional, para identificar la oportunidad que mejor se ajuste a tus habilidades y objetivos de carrera. ¡Las funciones serán ampliadas en las primeras entrevistas! Condiciones del contrato: Te ofrecemos el 100% del SMMLV + todas las prestaciones ley, auxilio de transporte + beneficios de bienestar laboral, como, poder estudiar inglés y otros cursos totalmente gratis, entre otros beneficios. ¡Esta es tu oportunidad! Postulate ya Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Edad: entre 18 y 60 años Palabras clave: intern, practicante, becario, pasante, engeneering, ingenieria, system Hace 3 días (actualizada) Aplicar Postulado <di",
-    "estado_vigencia": "Aviso abierto al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "ramas": [
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 87
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 59
-      }
-    ],
-    "rama_principal": "Análisis de Datos, IA y Simulaciones",
-    "color_principal": "#06b6d4",
-    "clave_principal": "simulaciones_datos_ia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 162,
-    "empresa_objetivo": true,
-    "mision": "Descripción de la oferta $ 2.000.000,00 (Mensual) Contrato de aprendizaje Tiempo Completo En SOLVO S.A.S Medellín nos encontramos en búsqueda de estudiantes de Ingeniería de sistemas, Ing informática, Ing en telecomunicaciones, Ing en redes, o afines, que estén interesad@s en realizar tus practicas profesionales, y que estén disponibles para iniciar prácticas y poder firmar contrato de aprendizaje",
-    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
-    "_tareas_generadas": true,
-    "_sello": "4cca3f50fdfc",
+    "_sello": "121dfb7639aa",
     "_perfil_generado": true
   },
   {
@@ -536,7 +531,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -570,7 +564,8 @@
     "empresa_objetivo": true,
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "7151284f7e7c"
+    "_sello": "7151284f7e7c",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante de Ingeniería de Desarrollo, innovación e IA",
@@ -590,7 +585,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -637,13 +631,8 @@
     "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Practicante Universitario de Innovación, desarrollo e IA / Medellín En MONTACARGAS AM&M S.A.S estamos evolucionando nuestra gestión de mejora continua hacia un modelo de Innovación y Desarrollo, donde la automatización, la transformación digital y la inteligencia artificial son protagonistas en la construcció",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-de-ingenier%C3%ADa-de-desarrollo-innovaci%C3%B3n-e-ia-at-montacargas-am-m-s-a-s-4498386137"
-      }
-    ],
-    "_sello": "9943ebc0eca8"
+    "_sello": "9943ebc0eca8",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante Universitario de Tecnología (TI)",
@@ -665,7 +654,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -699,7 +687,8 @@
     "empresa_objetivo": true,
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "845d573aed30"
+    "_sello": "845d573aed30",
+    "_perfil_generado": true
   },
   {
     "titulo": "PRACTICANTE DESARROLLO/AUTOMATIZACIÓN 2027 1",
@@ -720,7 +709,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "instrumentacion_metrologia",
@@ -755,7 +743,8 @@
     "mision": "Ubicación: Medellín, Antioquía, CO, 050010 Número de empleo: 19926 Somos el Centro de Servicios del Grupo Holcim en latinoamérica. Desde Americas Business Services (ABS) nos encargamos de gestionar los procesos clave para nuestros negocios siendo socios estratégicos a través de la generación de valor. Tenemos como objetivo brindar soluciones de clase mundial en áreas como: compras, comercial, tale",
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
-    "_sello": "64869f22f371"
+    "_sello": "64869f22f371",
+    "_perfil_generado": true
   },
   {
     "titulo": "Estudiante de ingenieria electrica",
@@ -775,7 +764,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "energia_potencia",
@@ -816,7 +804,8 @@
     "mision": "Oportunidad para Estudiante de Ingeniería eléctrica en Ziklo Solar S.A.S. En Ziklo Solar estamos buscando talento con interés en el sector energético y conocimientos en normativa eléctrica, que quiera aportar a la gestión y seguimiento de procesos técnicos relacionados con proyectos de energía solar y comunidades energéticas. Buscamos una persona organizada, proactiva, con capacidad de gestión, at",
     "tareas": "Simulación de flujos de carga, curvas de envejecimiento de aislamiento según norma IEEE, telemetría y calidad de onda.",
     "_tareas_generadas": true,
-    "_sello": "dafd3522405a"
+    "_sello": "dafd3522405a",
+    "_perfil_generado": true
   },
   {
     "titulo": "Práctica profesional corona - 2027-1 - antioquia y cundinamarca",
@@ -826,17 +815,14 @@
     "fuente": "Magneto365",
     "fecha_publicacion": "2026-07-21",
     "curada": true,
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-11-22",
-    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Ingenieria Electromecanica, Ingenieria Mecanica, Ingenieria De Diseno o afines",
+    "fecha_cierre_iso": "2026-12-16",
     "compensacion": "$2.000.000 COP",
     "descripcion_fuente": "Corona Corona es una multinacional colombiana con 145 años de historia empresarial dedicada a la manufactura y comercialización de productos para el hogar, la construcción, la industria, la agricultura y el sector de energía. Está compuesta por cuatro Divisiones de Negocios: Baños y Cocinas Superficies, Materiales y Pinturas Insumos Industriales y Energía Mesa Servida Y por dos Unidades Comerciales que son: Almacenes Corona Comercial Corona Colombia. Corona cuenta con 23 plantas de manufactura en Colombia, 2 en Estados Unidos, 3 en Centroamérica y 3 en México, así como también 38 puntos de venta Centro Corona en Colombia, 5 Tiendas American Standard en Centro América y una oficina de suministros globales en Asia. En alianza con Cementos Molins de España, desarrolló a través de Empresa Colombiana de Cementos y su marca ALION el negocio para la producción y venta de cemento y concreto en Colombia. Genera más de 9.600 empleos y exporta sus productos a diversos mercados alrededor del mundo, incluyendo Estados Unidos, Canadá, México, Brasil, Chile, Venezuela, Centro América, el Caribe, Italia, España y el Reino Unido. Descripción de la oferta ¡Haz parte de nuestra historia! En Corona reconocemos que la diversidad nos enriquece y valoramos las características que nos hacen únicos. Por eso, propiciamos ambientes de trabajo basados en el respeto y promovemos la igualdad de oportunidades entre todos los aspirantes a nuestras ofertas laborales sin importar raza, género, pensamiento, identidad u orientación sexual, discapacidad, nacionalidades, edades, entre otros. #LaDiversidadNosEnriquece Corona se encuentra en la búsqueda de practicantes profesionales para el semestre 2027-1. Te invitamos a registrar tu hoja de vida, estamos seguros de que tienes mucho por aportar con tu talento, creatividad y conocimiento a nuestro desarrollo. Contamos con vacantes en las siguientes formaciones académicas. Pregrado en: Ingeniería Química Ingeniería de Procesos Ingeniería de Materiales Ingeniería Industrial Ingeniería de Producción Ingeniería Productividad y Calidad Ingeniería Administrativa Ingeniería de Sistemas Ingeniería Electromecánica Ingeniería Mecánica Ingeniería Eléctrica Ingeniería Ambiental Ingeniería de Diseño de Producto Negocios Internacionales Derecho Administración de Negocios Administración de Empresas Publicidad Diseño Gráfico Diseño Industrial Comunicación Social Psicología Trabajo Social Mercadeo Entre otras.",
-    "fecha_cierre_iso": "2026-12-16",
     "estado_vigencia": "Aviso abierto en Magneto365 al momento del rastreo",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
+    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Ingenieria Electromecanica, Ingenieria Mecanica, Ingenieria De Diseno o afines",
     "_perfil_generado": true,
     "ramas": [
       {
@@ -900,17 +886,14 @@
     "fuente": "Magneto365",
     "fecha_publicacion": "2026-09-02",
     "curada": true,
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-11-22",
-    "perfil": "Ingeniería Física, Ingenieria Mecatronica, Ingenieria Mecanica o afines",
+    "fecha_cierre_iso": "2026-12-31",
     "compensacion": "$2.189.000 COP",
     "descripcion_fuente": "🏍️ Practicantes Universitarios 2027-1 Ingeniería Mecánica, Mecatrónica y Diseño de Producto ¿Te apasiona entender cómo funcionan las cosas, transformar ideas en soluciones y llevar tus conocimientos de la universidad a proyectos reales? 🚀 En AKT buscamos estudiantes universitarios que quieran iniciar su recorrido profesional participando en retos relacionados con motocicletas, desarrollo de producto, producción, calidad y componentes mecánicos . ♥️💙 Esta convocatoria reúne diferentes oportunidades de práctica , por lo que tus retos dependerán de tu perfil y de la plaza a la que seas vinculado. 🔧 ¿Cuál será tu reto? Según el área asignada, podrás: Apoyar procesos de diseño, desarrollo, homologación y mejora de productos, partes y componentes . Participar en mediciones, pruebas, validaciones y análisis de calidad. Apoyar procesos de manufactura, métodos y tiempos y optimización de puestos de trabajo. Analizar novedades e identificar oportunidades de mejora en producto o producción. Elaborar reportes, documentación y estándares técnicos. Acompañar desarrollos con proveedores y diferentes áreas de la operación. 🔎 ¿Qué buscamos? Estudiantes de Ingeniería Mecánica, Diseño de Producto y carreras afines que: Estén habilitados por su institución educativa para realizar su práctica profesional durante el semestre 2027-1 . Tengan disponibilidad para realizar su práctica en Medellín . Tengan interés por el desarrollo de producto, los procesos productivos y el mundo de las motocicletas. Quieran aprender, proponer ideas y convertir sus conocimientos técnicos en soluciones reales. 💰 Apoyo de sostenimiento $2.189.000 🏍️ Pasa de la teoría a poner tus ideas en marcha Postúlate a nuestra convocatoria. Revisaremos tu perfil para identificar la oportunidad de práctica que mejor se conecte con tu formación, habilidades e intereses. Haz parte de los retos que mantienen el progreso en movimiento. 🏍️🚀 #ApasionadosPorElProgreso",
-    "fecha_cierre_iso": "2026-12-31",
     "estado_vigencia": "Aviso abierto en Magneto365 al momento del rastreo",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
+    "perfil": "Ingeniería Física, Ingenieria Mecatronica, Ingenieria Mecanica o afines",
     "_perfil_generado": true,
     "ramas": [
       {
@@ -974,7 +957,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -1008,7 +990,8 @@
     "empresa_objetivo": true,
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "b79f508d4927"
+    "_sello": "b79f508d4927",
+    "_perfil_generado": true
   },
   {
     "titulo": "Aprendiz de Ingeniería de calidad y producción",
@@ -1174,20 +1157,17 @@
     "_sello": "8a3fa9a3e1f1"
   },
   {
-    "titulo": "PRACTICANTE MEJORA CONTINUA 2027 I",
+    "titulo": "Practicante Mejora Continua 2027-I",
     "empresa": "Holcim ABS",
-    "ubicacion": "Medellín, Antioquia, Colombia",
-    "url": "https://co.linkedin.com/jobs/view/practicante-mejora-continua-2027-i-at-holcim-abs-4489181889",
-    "fecha_publicacion": "2026-12-01",
+    "ubicacion": "Medellín, Antioquia · híbrido",
+    "url": "https://co.linkedin.com/jobs/view/practicante-mejora-continua-at-holcim-abs-4499629606",
     "fuente": "LinkedIn Jobs",
-    "linkedin_id": "4489181889",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-02",
-    "compensacion": "$1.900.000 COP",
-    "descripcion_fuente": "Ubicación: Medellín, Antioquía, CO, 050010 Número de empleo: 20070 Somos el Centro de Servicios del Grupo Holcim en latinoamérica. Desde Americas Business Services (ABS) nos encargamos de gestionar los procesos clave para nuestros negocios siendo socios estratégicos a través de la generación de valor. Tenemos como objetivo brindar soluciones de clase mundial en áreas como: compras, comercial, talento humano, finanzas, contabilidad y servicio al cliente. Hacemos parte de Holcim, líder mundial en soluciones innovadoras y sostenibles para la construcción. Tenemos la misión de descarbonizar la construcción para mejorar los estándares de vida en todo el mundo, de la mano de nuestros 45.000 colaboradores. Nos enorgullece ser una compañía Top Employer, lo cual nos certifica como un empleador de primer nivel. Estamos comprometidos con brindar un entorno de trabajo excepcional donde todos puedan crecer y prosperar, a través de sólidas prácticas en Recursos Humanos y gestión de personas. TE ESTAMOS BUSCANDO: PRACTICANTE MEJORA CONTINUA Tus principales retos serán: Revisar las necesidades de cada proceso referente a temas de mejora y encontrar soluciones para cada una de ellas identificando, planeando , ejecutando y revisando las iniciativas de mejora. Priorizar la ejecución de los proyectos y actividades vinculados a la operación. Garantizar la ejecuccion y avances de las actividades asignadas con datos y hechos. Trabajo en equipo multidisciplinar en la identificación e implementación de las iniciativas. Lugar de trabajo: Medellín/hibrido. Requisitos indispensables: No haber firmado contrato de Aprendizaje. Estudiante activo de carreras profesionales, como: Ingenieria Industrial, Ingenieria Administrativa, Ingrenieria de procesos, Ingenieria de control y calidad, Ingenieria Financiera, Administrador de Negocios. Estar habilitado para iniciar etapa práctica 2027 - I (primer semestre del 2027). Excel intermedio. Cuota de sostenimiento (salario): $1.900.000 Conoce nuestros beneficios: Trabajo hibrido. Auxilio de transporte. 6 medios días libres. Oportunidades de crecimiento. #HolcimABS ¡NO TE PIERDAS LA OPORTUNIDAD DE SER PARTE DE NUESTRO EQUIPO! ¡CONSTRUYE PROGRESO CON NOSOTROS!",
+    "fecha_publicacion": "2026-12-09",
+    "curada": true,
+    "descripcion_fuente": "TE ESTAMOS BUSCANDO: PRACTICANTE MEJORA CONTINUA Tus principales retos serán: Revisar las necesidades de cada proceso referente a temas de mejora y encontrar soluciones para cada una de ellas identificando, planeando , ejecutando y revisando las iniciativas de mejora. Priorizar la ejecución de los proyectos y actividades vinculados a la operación. Garantizar la ejecución y avances de las actividades asignadas con datos y hechos. Trabajo en equipo multidisciplinar en la identificación e implementación de las iniciativas. Lugar de trabajo: Medellín/hibrido. Requisitos indispensables: No haber firmado contrato de Aprendizaje. Estudiante activo de carreras profesionales, como: Ingenieria Industrial, Ingenieria Administrativa, Ingrenieria de procesos, Ingenieria de control y calidad, Ingenieria Financiera, Administrador de Negocios. Estar habilitado para iniciar etapa práctica 2027 - I (primer semestre del 2027). Excel intermedio. Cuota de sostenimiento (salario): $1.900.000 Conoce nuestros beneficios: Trabajo hibrido. Auxilio de transporte. 6 medios días libres. Oportunidades de crecimiento.",
     "tipo_empleo": "Jornada completa",
     "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "compensacion": "$1.900.000 COP",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
@@ -1216,16 +1196,17 @@
     "es_practica": true,
     "score_pensum": 138,
     "empresa_objetivo": true,
-    "mision": "Ubicación: Medellín, Antioquía, CO, 050010 Número de empleo: 20070 Somos el Centro de Servicios del Grupo Holcim en latinoamérica. Desde Americas Business Services (ABS) nos encargamos de gestionar los procesos clave para nuestros negocios siendo socios estratégicos a través de la generación de valor. Tenemos como objetivo brindar soluciones de clase mundial en áreas como: compras, comercial, tale",
+    "mision": "TE ESTAMOS BUSCANDO: PRACTICANTE MEJORA CONTINUA Tus principales retos serán: Revisar las necesidades de cada proceso referente a temas de mejora y encontrar soluciones para cada una de ellas identificando, planeando , ejecutando y revisando las iniciativas de mejora. Priorizar la ejecución de los proyectos y actividades vinculados a la operación. Garantizar la ejecución y avances de las actividad",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
+    "primera_deteccion": "2026-12-02",
     "otras_fuentes": [
       {
         "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-mejora-continua-at-holcim-abs-4499629606"
+        "url": "https://co.linkedin.com/jobs/view/practicante-mejora-continua-2027-i-at-holcim-abs-4489181889"
       }
     ],
-    "_sello": "c0bce2f3b487"
+    "_sello": "f03ce60dc1b5"
   },
   {
     "titulo": "Estudiante en práctica ingeniería",
@@ -1235,12 +1216,9 @@
     "fuente": "Magneto365",
     "fecha_publicacion": "2026-10-15",
     "curada": true,
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-11-22",
+    "fecha_cierre_iso": "2026-12-24",
     "compensacion": "$1.850.500 COP",
     "descripcion_fuente": "¿Te gustaría formar parte de una empresa llena de SABOR ? Si tu respuesta es ¡SÍ!, nos encantaría conocerte e integrarte a nuestro equipo de Proyectos e Ingeniería en la Planta Helados Medellín. En Colombina estamos buscando un/a Estudiante en Práctica de Ingeniería Industrial , quien apoyará el seguimiento y análisis de los procesos productivos mediante la recopilación, análisis y control de información que contribuya a la mejora continua y la eficiencia operacional. Su enfoque estará orientado al seguimiento de indicadores de producción, control de estándares operativos y apoyo en la elaboración de herramientas que permitan optimizar los procesos productivos de la compañía. Responsabilidades Realizar seguimiento al cumplimiento de los estándares de desempeño en las líneas de producción. Apoyar el análisis y control de reprocesos generados en producción. Verificar el cumplimiento de estándares de peso y especificaciones de fabricación. Consolidar y registrar información de producción en los sistemas establecidos. Elaborar informes y reportes diarios de producción. Apoyar en la elaboración y actualización de instructivos operativos. Realizar seguimiento a variables de proceso como densidades, aforos y otros indicadores operativos. Apoyar actividades de seguimiento y mejora de procesos del área de Ingeniería y Proyectos. Requerimientos Estudiante de últimos semestres de Ingeniería Industrial . Contar con aval de la universidad para realizar práctica empresarial. No se requiere experiencia laboral previa. Manejo básico o intermedio de Excel. Deseable conocimiento en indicadores de gestión, mejora continua o procesos productivos. Disponibilidad para realizar práctica presencial en Medellín. Habilidades Habilidades técnicas Análisis de indicadores de producción Seguimiento y control de procesos productivos Manejo de Excel Elaboración de informes y reportes Mejora continua y eficiencia de procesos Habilidades interpersonales Capacidad analítica Organización y planificación Trabajo en equipo Atención al detalle Orientación a resultados",
-    "fecha_cierre_iso": "2026-12-24",
     "estado_vigencia": "Aviso abierto en Magneto365 al momento del rastreo",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
@@ -1295,7 +1273,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -1336,7 +1313,8 @@
     "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto ¿Quiénes somos? Open English es líder global en educación digital (EdTech) con más de 15 años enseñando inglés online a adultos y niños a través de Open English y Open English Junior. Estamos presentes en 25 países y seguimos creciendo con soluciones educativas innovadoras en idiomas, tecn",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "65c4121ab79c"
+    "_sello": "65c4121ab79c",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante De Ingenieria Industrial",
@@ -1462,7 +1440,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -1497,7 +1474,8 @@
     "mision": "TRANSFORMA, MEJORA & TECNOLOGÍA Nos encontramos en la búsqueda de un(a) Aprendiz Universitario de Ciberseguridad o Seguridad de la Información, con aval de la institución educativa para firmar contrato de aprendizaje, interesado(a) en adquirir experiencia práctica y fortalecer sus conocimientos. Requisitos 1. Estudiante universitario de últimos semestres en: Ingeniería de Sistemas, Informática o c",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "b12a88a2d761"
+    "_sello": "b12a88a2d761",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante",
@@ -1517,7 +1495,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "instrumentacion_metrologia",
@@ -1564,7 +1541,8 @@
     "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo ¿Eres estudiante de Mecatrónica, electromecánica, tecnólogo químico, negocios internacionales y ambiental buscas un lugar donde poner en práctica tus conocimientos? ¡Esta oportunidad es para ti! Únete a nuestro equipo y vive una experiencia de aprendizaje en un entorno industrial dinámico, donde podrás partic",
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
-    "_sello": "efe2f11a0b3c"
+    "_sello": "efe2f11a0b3c",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante De Análisis De Datos Y Desarrollo De Software",
@@ -1645,7 +1623,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "optica_vision_artificial",
@@ -1674,7 +1651,8 @@
     "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Requisitos: Estudiantes en etapa productiva del área de telecomunicaciones, redes o ingeniería de sistemas, sea de carrera profesional, técnica o tecnología Funciones: Manejo de redes Metro Ethernet Configuración de Servicios Banda ancha, IPTV, TOIP Comprensión y administración de plataformas de red. Monitore",
     "tareas": "Procesamiento de imágenes en Python/OpenCV, calibración de lentes y sensores CMOS/CCD y pruebas espectrofotométricas.",
     "_tareas_generadas": true,
-    "_sello": "28db84cb979d"
+    "_sello": "28db84cb979d",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante de mejora continua",
@@ -1737,7 +1715,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "optica_vision_artificial",
@@ -1784,7 +1761,8 @@
     "mision": "?? ¡Buscamos Aprendiz de Ingeniería de Telecomunicaciones, Ingeniería Electrónica o Ingeniería de Redes! ¿Estás listo para poner en práctica tus conocimientos y desarrollar experiencia en infraestructura tecnológica, telecomunicaciones y redes corporativas? Esta es tu oportunidad para aprender, participar en proyectos tecnológicos y fortalecer tu perfil profesional. ?? Ubicación: Sede Coltejer, Me",
     "tareas": "Procesamiento de imágenes en Python/OpenCV, calibración de lentes y sensores CMOS/CCD y pruebas espectrofotométricas.",
     "_tareas_generadas": true,
-    "_sello": "a8207f4962ed"
+    "_sello": "a8207f4962ed",
+    "_perfil_generado": true
   },
   {
     "titulo": "Aprendiz de Ingeniería de Telecomunicaciones, Ingeniería Electrónica o Ingeniería de Redes",
@@ -1804,7 +1782,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "optica_vision_artificial",
@@ -1851,56 +1828,8 @@
     "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo ¡Buscamos Aprendiz de Ingeniería de Telecomunicaciones, Ingeniería Electrónica o Ingeniería de Redes! ¿Estás listo para poner en práctica tus conocimientos y desarrollar experiencia en infraestructura tecnológica, telecomunicaciones y redes corporativas? Esta es tu oportunidad para aprender, participar en pro",
     "tareas": "Procesamiento de imágenes en Python/OpenCV, calibración de lentes y sensores CMOS/CCD y pruebas espectrofotométricas.",
     "_tareas_generadas": true,
-    "_sello": "9f5830f9c632"
-  },
-  {
-    "titulo": "Aprendiz de redes y telecomunicaciones",
-    "empresa": "COMWARE S.A",
-    "ubicacion": "Medellín, Antioquia",
-    "modalidad": "",
-    "compensacion": "$1.750.905 COP",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-aprendiz-de-redes-y-telecomunicaciones-en-medellin-BCF56CBAF96259A161373E686DCF3405",
-    "fecha_publicacion": "Reciente",
-    "fuente": "Computrabajo",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-11-27",
-    "perfil": "Ingeniería Física, Sistemas, Ingenieria En Telecomunicaciones o afines",
-    "descripcion_fuente": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo Requisitos: Estudiantes en etapa productiva del área de telecomunicaciones, redes o ingeniería de sistemas, sea de carrera profesional, técnica o tecnología Funciones: Manejo de redes Metro Ethernet Configuración de Servicios Banda ancha, IPTV, TOIP Comprensión y administración de plataformas de red. Monitorear los servicios de fibra Seguimiento Verificar e Interpretar gráficas de tráfico, codificar las diferentes configuraciones que se tienen en los servicios de Internet (BRIDGE, DMZ, PORTFORWARDING, PPPoE, habilitación de puertos Ejecutar las actividades asociadas a los procesos en los que participa el área Acompañamiento a los clientes en todo el ciclo de vida del ticket Configuración de Swicthes y Routers (Vlan, puertos, enrutamiento, entre otros) Actualizaciones de iOS Configuraciones de ACL y protocolos (snmp, BGP, mab, entre otros) Condiciones: -Horario: Lunes a Sábado horario rotativo entre las 6:00 am y 6:00 pm -Contrato: Por aprendizaje. Salario Etapa Productiva 100% Salario Mínimo Legal vigente $1.750.905 + Todas las prestaciones de ley (EPS, ARL, PENSIONES, CESANTIAS, CAJA DE COMPENSACIÓN, AUXILIO DE TRANSPORTE $249.000) Se brinda la oportunidad de vinculación de acuerdo con el desempeño durante el periodo de práctica. Requerimientos Educación mínima: Universidad / Carrera técnica años de experiencia Edad: A partir de 18 años Conocimientos: Redes Aptitudes asociadas a esta oferta Nuevo Redes Ver 0 aptitudes más Hay 0 aptitudes que faltan en tu perfil Si las tienes, añádelas a tu perfil para encajar mejor en esta vacante. Mostar competencias Se han añadido correctamente las competencias en tu perfil. Palabras clave: apprentice, internship, traine Hace 18 horas (actualizada) Aplicar Postulado <path d=\"m471.382812 44.578125c-26.503906-28.746094-62.871093-44.578125-102.410156-44.578125-29.554687 0-56.621094 9.34375-80.449218 27.769531-12.023438 9.300781-22.917969 20.679688-32.523438 33.960938-9.601562-13.277344-20.5-24.660157-32.527344-33.960938-23.824218-18.425781-50.890625-27.769531-80.445312-27.769531-39.539063 0-75.910156 15.832031-102.414063 44.5781",
-    "estado_vigencia": "Aviso abierto al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "_perfil_generado": true,
-    "ramas": [
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 68
-      },
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 63
-      }
-    ],
-    "rama_principal": "Óptica, Fotónica y Visión Artificial",
-    "color_principal": "#a855f7",
-    "clave_principal": "optica_vision_artificial",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 128,
-    "empresa_objetivo": false,
-    "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo Requisitos: Estudiantes en etapa productiva del área de telecomunicaciones, redes o ingeniería de sistemas, sea de carrera profesional, técnica o tecnología Funciones: Manejo de redes Metro Ethernet Configuración de Servicios Banda ancha, IPTV, TOIP Comprensión y administración de plataformas de red. Monitorear los servici",
-    "tareas": "Procesamiento de imágenes en Python/OpenCV, calibración de lentes y sensores CMOS/CCD y pruebas espectrofotométricas.",
-    "_tareas_generadas": true,
-    "_sello": "408f0d9bd74c"
+    "_sello": "9f5830f9c632",
+    "_perfil_generado": true
   },
   {
     "titulo": "Data Governance Intern",
@@ -1948,73 +1877,6 @@
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
     "_sello": "0dc800b7850c"
-  },
-  {
-    "titulo": "Practicante Planeación de la producción",
-    "empresa": "TURIA GBS",
-    "ubicacion": "Medellín, Antioquia · presencial y remoto",
-    "modalidad": "Presencial y remoto",
-    "compensacion": "$ 1.750.905",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-planeacion-de-la-produccion-en-medellin-06B516DDFF9C624D61373E686DCF3405",
-    "fecha_publicacion": "Reciente",
-    "fuente": "Computrabajo",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-08",
-    "perfil": "Ingeniería Física, Sistemas o afines",
-    "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato a término fijo Tiempo Completo Presencial y remoto En Turia GBS, estamos buscando estudiantes de Ingeniería Industrial, Ingeniería de Producción, Ingeniería de Procesos, Administración de Empresas, Logística o carreras afines, que estén disponibles para realizar sus prácticas profesionales en nuestro equipo de Ventas. Preferiblemente con un nivel conversacional de inglés B2, conversacional. Principales responsabilidades: Realizar las actividades operativas y transaccionales requeridas en los sistemas utilizados para la programación y el seguimiento de la producción en las plantas asignadas (SAP, ELEMENTAL, SHIPAPP). Identificar inconsistencias en la información relacionada con pedidos, consumos, movimientos de materiales e inventarios, y apoyar su corrección oportuna o escalamiento. Apoyar la revisión, localización y conciliación de inventarios en el sistema, especialmente cuando se presenten diferencias debido a movimientos, consumos o registros incorrectos de las plantas. Apoyar la revisión, actualización, liberación o nueva liberación de órdenes de producción cuando sea necesario, siguiendo las instrucciones y prioridades establecidas por el Programador de Producción. Mantener actualizados los archivos, bases de datos, controles e informes utilizados para la programación y seguimiento de la producción, gestión de inventarios y análisis operativo. Realizar otras actividades operativas y administrativas que puedan ser asignadas por el Programador de Producción, de acuerdo con las necesidades de las plantas, los proyectos o las prioridades del departamento. ¿Qué ofrecemos? 100% del Salario Mínimo Legal Mensual Vigente (SMMLV) + Prestaciones legales Jornada laboral de lunes a viernes. Medio día libre por tu cumpleaños. Oportunidades para participar en procesos de selección internos una vez finalices tu práctica con un excelente desempeño. Fecha estimada de ingreso: Primera semana de enero. ¡Esta es tu oportunidad! ¡Postúlate ahora! Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Edad: A partir de 20 años Palabras clave: intern, practicante, becario, pasante, planificacion, planning, planeacion, production, produce, fabricacion, manufactoring, elaboracion, making, manufactura, produccion Hace 17 horas (actualizada) Aplicar Postulado <path d=\"m471.382812 44.578125c-26.503906-28.746094-62.871093-44.578125-102.410156-44.578125-29.554687 0-56.621094 9.34375-80.44921",
-    "estado_vigencia": "Aviso abierto al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "_perfil_generado": true,
-    "ramas": [
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 66
-      },
-      {
-        "clave": "instrumentacion_metrologia",
-        "nombre": "Instrumentación, Automatización y Metrología",
-        "color": "#10b981",
-        "score": 58
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 53
-      },
-      {
-        "clave": "materiales_nanotecnologia",
-        "nombre": "Ciencia de Materiales y Nanotecnología",
-        "color": "#14b8a6",
-        "score": 53
-      }
-    ],
-    "rama_principal": "Análisis de Datos, IA y Simulaciones",
-    "color_principal": "#06b6d4",
-    "clave_principal": "simulaciones_datos_ia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 126,
-    "empresa_objetivo": false,
-    "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato a término fijo Tiempo Completo Presencial y remoto En Turia GBS, estamos buscando estudiantes de Ingeniería Industrial, Ingeniería de Producción, Ingeniería de Procesos, Administración de Empresas, Logística o carreras afines, que estén disponibles para realizar sus prácticas profesionales en nuestro equipo de Ventas. Preferiblemente con u",
-    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
-    "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-planeaci%C3%B3n-de-la-producci%C3%B3n-at-turia-gbs-4499038090"
-      }
-    ],
-    "_sello": "d1aa2ee212a3"
   },
   {
     "titulo": "Practicante de Ingeniería Industrial",
@@ -2124,7 +1986,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -2159,7 +2020,8 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo ¡Academia de Idiomas Smart busca PRACTICANTE UNIVERSITARIO Si te apasiona la tecnología y quieres ganar experiencia, ¡esta es tu oportunidad! Responsabilidades: Soporte técnico y mantenimiento de hardware. Administración de redes y seguridad informática. Implementación de soluciones tecnológicas. Requisitos: Estudiante pro",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "3322d71d5c90"
+    "_sello": "3322d71d5c90",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante",
@@ -2181,7 +2043,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -2215,17 +2076,8 @@
     "empresa_objetivo": false,
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "Computrabajo",
-        "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-apto-para-firmar-contrato-de-aprendizaje-en-la-estrella-6868C62109D7684061373E686DCF3405"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-at-d1-s-a-s-4496505173"
-      }
-    ],
-    "_sello": "86b0c3c98760"
+    "_sello": "86b0c3c98760",
+    "_perfil_generado": true
   },
   {
     "titulo": "Aprendiz Ingeniería de Procesos",
@@ -2371,47 +2223,90 @@
     "_sello": "f9ff9590786e"
   },
   {
-    "titulo": "Practicante Profesional",
-    "empresa": "Haceb",
-    "ubicacion": "Medellín, Copacabana, Bello, Girardota, Barbosa, Antioquia · remoto o híbrido",
-    "modalidad": "Remoto o híbrido",
-    "url": "https://www.magneto365.com/co/empleos/practicante-profesional-1115814",
-    "fecha_publicacion": "2026-11-12",
-    "fuente": "Magneto365",
+    "titulo": "Aprendiz de Redes y Telecomunicaciones",
+    "empresa": "COMWARE S.A.",
+    "ubicacion": "Medellín, Antioquia",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-aprendiz-de-redes-y-telecomunicaciones-medellin-en-medellin-906E6CC30E19F5E661373E686DCF3405",
+    "fuente": "Computrabajo",
+    "fecha_publicacion": "Reciente",
+    "curada": true,
     "compensacion": "$1.750.905 COP",
-    "perfil": "Trabajo en equipo, Comunicación asertiva, Competencias ofimáticas",
-    "mision": "¡Potencia tu carrera con Haceb! &nbsp; En Haceb creemos que este es un lugar para todas las personas y confiamos en el talento sin etiquetas. Por eso, contamos con varias oportunidades de práctica profesional en diferentes áreas de la compañía , diri",
-    "descripcion_fuente": "¡Potencia tu carrera con Haceb! &nbsp; En Haceb creemos que este es un lugar para todas las personas y confiamos en el talento sin etiquetas. Por eso, contamos con varias oportunidades de práctica profesional en diferentes áreas de la compañía , dirigidas a estudiantes universitarios que estén próximos a iniciar o se encuentren habilitados para comenzar su etapa práctica. Buscamos personas con interés por aprender, aportar sus conocimientos, fortalecer sus habilidades y vivir una experiencia de crecimiento profesional en nuestra compañía. &nbsp; Perfil requerido Ser estudiante activo de un programa profesional en Diseño Industrial, Mercadeo, Administración de Empresas o Negocios, Ingeniería de Sistemas, Negocios Internacionales, Diseño Gráfico, Diseño de Producto o Industrial, Comunicación Audiovisual, Ingeniería Ambiental, Trabajo Social, Economía, Ingeniería Industrial, Comunicación social, Psicología o áreas afines. Contar con aval de la institución educativa para iniciar la etapa práctica. Tener disposición para aprender, habilidades de comunicación, organización y trabajo en equipo. &nbsp; Como practicante profesional en Haceb, tendrás la oportunidad de apoyar las actividades de una de nuestras áreas internas, contribuir al logro de los objetivos del equipo y fortalecer tus conocimientos y habilidades a través de la experiencia práctica. Las funciones y responsabilidades específicas de cada vacante se darán a conocer durante el proceso de selección , de acuerdo con el área y la oportunidad de práctica. &nbsp; Nuestro compromiso con la inclusión &nbsp; En Haceb promovemos la igualdad de oportunidades y valoramos el talento sin etiquetas. Si eres una persona con discapacidad, te invitamos a informarlo a nuestro equipo para brindarte el acompañamiento y los ajustes razonables que puedas requerir durante el proceso de selección. ¡Súmate a Haceb, potencia tu talento y comienza a construir tu futuro profesional con nosotros! 💚",
-    "fecha_cierre_iso": "2027-02-28",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-11-13",
-    "estado_vigencia": "Aviso abierto en Magneto365 al momento del rastreo",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
     "ramas": [
       {
-        "clave": "energia_potencia",
-        "nombre": "Energía, Potencia y Renovables",
-        "color": "#eab308",
-        "score": 48
+        "clave": "optica_vision_artificial",
+        "nombre": "Óptica, Fotónica y Visión Artificial",
+        "color": "#a855f7",
+        "score": 62
       }
     ],
-    "rama_principal": "Energía, Potencia y Renovables",
-    "color_principal": "#eab308",
-    "clave_principal": "energia_potencia",
-    "afinidad": "Afinidad Media",
+    "rama_principal": "Óptica, Fotónica y Visión Artificial",
+    "color_principal": "#a855f7",
+    "clave_principal": "optica_vision_artificial",
+    "afinidad": "Alta Afinidad Pénsum",
     "es_exclusiva_fisica": false,
     "programa_inclusion_genero": false,
     "convocatoria_exclusiva_mujeres": false,
     "es_cierre_inminente": false,
     "es_practica": true,
-    "score_pensum": 123,
-    "empresa_objetivo": true,
-    "tareas": "Simulación de flujos de carga, curvas de envejecimiento de aislamiento según norma IEEE, telemetría y calidad de onda.",
+    "score_pensum": 122,
+    "empresa_objetivo": false,
+    "mision": "Desarrollo de algoritmos de inspección óptica por visión artificial y caracterización de sistemas fotónicos y láser.",
+    "_mision_generada": true,
+    "tareas": "Procesamiento de imágenes en Python/OpenCV, calibración de lentes y sensores CMOS/CCD y pruebas espectrofotométricas.",
     "_tareas_generadas": true,
-    "_sello": "c51b9f57c657"
+    "primera_deteccion": "2026-11-27",
+    "otras_fuentes": [
+      {
+        "fuente": "Computrabajo",
+        "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-aprendiz-de-redes-y-telecomunicaciones-en-medellin-BCF56CBAF96259A161373E686DCF3405"
+      }
+    ],
+    "_sello": "9ac89e8b6a1e"
+  },
+  {
+    "titulo": "Aprendiz Ciberseguridad",
+    "empresa": "Efecty",
+    "ubicacion": "Bogotá, D.C. · remoto o híbrido",
+    "url": "https://www.elempleo.com/co/ofertas-trabajo/aprendiz-ciberseguridad-1886781368",
+    "fuente": "ElEmpleo.com",
+    "fecha_publicacion": "2026-10-16",
+    "curada": true,
+    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
+    "fecha_cierre_iso": "2026-12-15",
+    "compensacion": "$1.500.001 COP",
+    "modalidad": "Remoto",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 72
+      }
+    ],
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": true,
+    "es_practica": true,
+    "score_pensum": 122,
+    "empresa_objetivo": false,
+    "mision": "Modelamiento matemático, pipelines de datos, simulación numérica de procesos y entrenamiento de algoritmos predictivos e IA.",
+    "_mision_generada": true,
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
+    "_tareas_generadas": true,
+    "_sello": "59f5eed8a41d"
   },
   {
     "titulo": "Controls & Automation Student",
@@ -2613,12 +2508,6 @@
     "mision": "Software Engineer Intern Job Title{{{{~}}}} Software Engineer Intern Location{{{{~}}}} Remote / Colombia About Sezzle{{{{~}}}} Sezzle is a cutting-edge fintech company dedicated to financially empowering the next generation. Through our payment platform, we provide interest-free installment plans to consumers, driving sales for thousands of eCommerce merchants. Our mission is to bridge the gap bet",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/software-engineer-intern-at-sezzle-4493649840"
-      }
-    ],
     "_sello": "d82c79a5b17a"
   },
   {
@@ -2683,56 +2572,6 @@
     "_sello": "bbefdd714d12"
   },
   {
-    "titulo": "Practicante De Ingeniería De Sistemas Aco Nutresa",
-    "empresa": "ACO",
-    "ubicacion": "Bogotá, D.C. · remoto o híbrido (confirmar en el aviso)",
-    "modalidad": "",
-    "url": "https://www.magneto365.com/co/empleos/practicante-de-ingenieria-de-sistemas-aco-nutresa-1176819",
-    "fecha_publicacion": "2026-12-10",
-    "fuente": "Magneto365",
-    "compensacion": "$1.750.905 COP",
-    "perfil": "Proactividad, EXCEL, Programación básica, Soporte técnico, Manejo bases datos",
-    "mision": "¡Tu talento y tus conocimientos pueden convertirse en soluciones tecnológicas que impulsen nuestro crecimiento! En Alimentos al Consumidor del Grupo Nutresa estamos en búsqueda de estudiantes de Ingeniería de Sistemas que quieran realizar sus práctic",
-    "descripcion_fuente": "¡Tu talento y tus conocimientos pueden convertirse en soluciones tecnológicas que impulsen nuestro crecimiento! En Alimentos al Consumidor del Grupo Nutresa estamos en búsqueda de estudiantes de Ingeniería de Sistemas que quieran realizar sus prácticas profesionales y vivir una experiencia de aprendizaje en un entorno dinámico, innovador y colaborativo. Como Practicante de Ingeniería de Sistemas (o carreras afines), tendrás la oportunidad de fortalecer tus conocimientos, participar en procesos de soporte tecnológico y brindar soluciones a las necesidades de nuestros usuarios, trabajando de la mano con un equipo dispuesto a acompañarte en tu desarrollo profesional. Responsabilidades: Brindar apoyo al equipo de Mesa de Ayuda. Realizar soporte técnico de primer nivel. Apoyar el diagnóstico y revisión de redes. Verificar el estado y funcionamiento de equipos tecnológicos. Atender requerimientos e incidentes tecnológicos. Requerimientos: Ser estudiante universitario de Ingeniería de Sistemas o carreras afines. Contar con disponibilidad para realizar prácticas durante un año. Tener aval de la universidad para iniciar las prácticas profesionales. No haber firmado anteriormente un contrato de aprendizaje o contar con la cadena de formación habilitada. Condiciones de la práctica: Horario: Lunes a viernes de 7:00 a. m. a 5:00 p. m. Lugar de trabajo: Edificio Semana (posibilidad de modalidad hibrida) Apoyo económico: SMLV + auxilio de transporte. Duración: 1 año. ¡Postúlate y comienza a construir tu camino profesional con nosotros! ✨",
-    "fecha_cierre_iso": "2027-01-30",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-11",
-    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
-    "estado_vigencia": "Aviso abierto en Magneto365 al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "ramas": [
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 66
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 53
-      }
-    ],
-    "rama_principal": "Análisis de Datos, IA y Simulaciones",
-    "color_principal": "#06b6d4",
-    "clave_principal": "simulaciones_datos_ia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 116,
-    "empresa_objetivo": false,
-    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
-    "_tareas_generadas": true,
-    "_sello": "72e6c844125a"
-  },
-  {
     "titulo": "Practicante de ingenieria en sistemas / bogotá",
     "empresa": "TIVIT COLOMBIA SAS",
     "ubicacion": "Bogotá · remoto o híbrido (confirmar en el aviso)",
@@ -2753,7 +2592,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -2788,7 +2626,8 @@
     "mision": "Somos una multinacional brasilera de soluciones digitales, con operación en diez países de América Latina. Apoyamos y evolucionamos los negocios de nuestros clientes a partir de nuestras cuatro líneas de negocios: Digital Business, Cloud Solutions, Digital Payments y Technology Platforms. En estos momentos nos encontramos en búsqueda de un talento para cumplir el rol de Practicante Universitario -",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "7f6d76e27e77"
+    "_sello": "7f6d76e27e77",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante de Ciencias de Datos",
@@ -2810,7 +2649,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -2845,7 +2683,8 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo Presencial y remoto Buscamos un(a) estudiante de últimos semestres de carreras afines a Ciencias de Datos, Estadística, Matemáticas, Ingeniería Industrial, Ingeniería de Sistemas o programas relacionados, para apoyar al equipo de Operaciones en la gestión, análisis y transformación de información, contribuyendo a la optimi",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "a005b597027e"
+    "_sello": "a005b597027e",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante Mantenimiento",
@@ -2952,6 +2791,51 @@
     "_sello": "613fb553e4e2"
   },
   {
+    "titulo": "Intern Developer (R26-8114)",
+    "empresa": "Rockwell Automation",
+    "ubicacion": "Medellín, Antioquia",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Medellin-Antioquia-Colombia/Intern-Developer_R26-8114",
+    "fuente": "Portal corporativo Rockwell Automation (Workday)",
+    "fecha_publicacion": "Ver fecha en el aviso",
+    "curada": true,
+    "fecha_cierre_iso": "2026-12-18",
+    "modalidad": "Remoto",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 72
+      },
+      {
+        "clave": "instrumentacion_metrologia",
+        "nombre": "Instrumentación, Automatización y Metrología",
+        "color": "#10b981",
+        "score": 61
+      }
+    ],
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": true,
+    "es_practica": true,
+    "score_pensum": 112,
+    "empresa_objetivo": true,
+    "mision": "Modelamiento matemático, pipelines de datos, simulación numérica de procesos y entrenamiento de algoritmos predictivos e IA.",
+    "_mision_generada": true,
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
+    "_tareas_generadas": true,
+    "_sello": "b06f875ebc44"
+  },
+  {
     "titulo": "PRACTICANTE PROYECTOS 2027 I",
     "empresa": "Holcim ABS",
     "ubicacion": "Medellín, Antioquia, Colombia",
@@ -2969,7 +2853,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -3004,7 +2887,8 @@
     "mision": "Ubicación: Medellín, Antioquía, CO, 050010 Número de empleo: 20004 Somos el Centro de Servicios del Grupo Holcim en latinoamérica. Desde Americas Business Services (ABS) nos encargamos de gestionar los procesos clave para nuestros negocios siendo socios estratégicos a través de la generación de valor. Tenemos como objetivo brindar soluciones de clase mundial en áreas como: compras, comercial, tale",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "e9343166a055"
+    "_sello": "e9343166a055",
+    "_perfil_generado": true
   },
   {
     "titulo": "Product Data Intern Colombia, Remote",
@@ -3071,7 +2955,6 @@
     "alertas_requisitos": [
       "Exige inglés B2+/C1 conversacional (tu nivel real: B1 lectura técnica)"
     ],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -3106,7 +2989,8 @@
     "mision": "Estamos buscando un(a) Practicante de Gestión del Conocimiento para apoyar la implementación y administración de nuestra plataforma documental. Funciones principales: - Recopilar y organizar información de los diferentes procesos de la compañía. - Estandarizar y cargar documentos en la plataforma documental. - Validar contenidos con las áreas responsables. - Apoyar la actualización y mantenimiento",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "9b599e6c0da9"
+    "_sello": "9b599e6c0da9",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante de Ingeniería Industrial - Postventa HVAC y Residencial Bogotá",
@@ -3227,32 +3111,6 @@
     "mision": "Rockwell Automation is a global technology leader focused on helping the world’s manufacturers be more productive, sustainable, and agile. With more than 28,000 employees who make the world better every day, we know we have something special. Behind our customers - amazing companies that help feed the world, provide life-saving medicine on a global scale, and focus on clean water and green mobilit",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492235544"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230593"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230592"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492221889"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492242056"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492236345"
-      }
-    ],
     "_sello": "f61968b8b03f"
   },
   {
@@ -3316,7 +3174,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "instrumentacion_metrologia",
@@ -3363,7 +3220,8 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Real",
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
-    "_sello": "5574d05ff4f7"
+    "_sello": "5574d05ff4f7",
+    "_perfil_generado": true
   },
   {
     "titulo": "practicante de Ing Mecánica, ing electromecanica o mecatronica",
@@ -3385,7 +3243,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "instrumentacion_metrologia",
@@ -3432,7 +3289,8 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Real",
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
-    "_sello": "31424efbc1b4"
+    "_sello": "31424efbc1b4",
+    "_perfil_generado": true
   },
   {
     "titulo": "practicante de Ing Mecánica, ing electromecanica o mecatronica",
@@ -3454,7 +3312,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "instrumentacion_metrologia",
@@ -3501,7 +3358,8 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Beca/prácticas Cemex Colombia busca para su equipo de trabajo practicantes de ingeniería Ing Mecánica, ing electromecanica o mecatronica que cuenten con AVAL para iniciar sus practicas. Requisitos: -Contar con el Aval para iniciar sus practicas -Manejo Herramientas Ofimáticas -Manejo Paquete Office (Excel, Power Point ) Funciones: 1. Real",
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
-    "_sello": "6da3d8d2052d"
+    "_sello": "6da3d8d2052d",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante Profesional De Ingeniería Industrial.",
@@ -3564,7 +3422,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -3605,7 +3462,8 @@
     "mision": "¿Te apasiona la ingeniería eléctrica y quieres comenzar a construir tu experiencia profesional en el área de Protecciones Eléctricas? En HMV Ingenieros estamos buscando un estudiante de Ingeniería Eléctrica , con interés en aprender, aportar y fortalecer sus conocimientos en sistemas de protección eléctrica, acompañando proyectos y actividades de ingeniería. ¿Qué harás? Serás parte de nuestro equi",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "0efc4aad5fc9"
+    "_sello": "0efc4aad5fc9",
+    "_perfil_generado": true
   },
   {
     "titulo": "Convocatoria Prácticas 2027-1 Corantioquia",
@@ -3788,6 +3646,43 @@
     "_sello": "c10bae0dd3fe"
   },
   {
+    "titulo": "Practicante de Ciencia de Datos",
+    "empresa": "Evolution",
+    "ubicacion": "Medellín, Antioquia",
+    "url": "https://jobs.smartrecruiters.com/Evolution/744000147036649-practicante-de-ciencia-de-datos",
+    "fuente": "Portal corporativo Evolution (SmartRecruiters)",
+    "fecha_publicacion": "Ver fecha en el aviso",
+    "curada": true,
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 72
+      }
+    ],
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 97,
+    "empresa_objetivo": false,
+    "mision": "Modelamiento matemático, pipelines de datos, simulación numérica de procesos y entrenamiento de algoritmos predictivos e IA.",
+    "_mision_generada": true,
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
+    "_tareas_generadas": true,
+    "_sello": "8c846eeefee1"
+  },
+  {
     "titulo": "Practicante universitario, Desarrollo de Software",
     "empresa": "ASOCIACION PROFAMILIA",
     "ubicacion": "Bogotá, D.C., Bogotá, D.C. · presencial y remoto",
@@ -3807,7 +3702,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -3836,7 +3730,79 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo Presencial y remoto ¡Únete a Profamilia y transforma vidas con tu talento! En Profamilia trabajamos cada día por la garantía de los derechos sexuales y reproductivos. Somos una organización comprometida con la diversidad, la inclusión y la construcción de espacios laborales libres de discriminación. ¿Qué buscamos? Estudian",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "0ce873366176"
+    "_sello": "0ce873366176",
+    "_perfil_generado": true
+  },
+  {
+    "titulo": "Practicante de Mantenimiento | Maintenance Intern",
+    "empresa": "Schneider Electric",
+    "ubicacion": "Bogotá, D.C.",
+    "url": "https://co.linkedin.com/jobs/view/practicante-de-mantenimiento-maintenance-intern-at-schneider-electric-4499640079",
+    "fuente": "LinkedIn Jobs",
+    "fecha_publicacion": "2026-12-10",
+    "curada": true,
+    "descripcion_fuente": "¿Te apasionan la ingeniería, la tecnología y la optimización de procesos industriales? ¿Te gustaría adquirir experiencia real contribuyendo a la confiabilidad y eficiencia de los equipos de una compañía global? Ofrecemos una oportunidad de práctica donde apoyarás iniciativas de mantenimiento industrial, mejora continua y digitalización de procesos. Esta es tu oportunidad para aplicar tus conocimientos, desarrollar habilidades técnicas y contribuir al funcionamiento eficiente de nuestras operaciones. ¿Qué harás? Apoyar la actualización y estandarización de procedimientos técnicos de mantenimiento, contribuyendo a mejorar la eficiencia y seguridad de las operaciones. Colaborar en el desarrollo de planes de mantenimiento preventivo y autónomo, incluyendo la elaboración de instrucciones y documentación técnica. Participar en el análisis de criticidad de equipos y en la digitalización de información técnica para fortalecer la confiabilidad de los activos. Trabajar junto a equipos de mantenimiento, producción e ingeniería en iniciativas de mejora continua, prevención de fallas y cumplimiento de estándares de salud, seguridad y medioambiente (HSE). ¿Qué cualificaciones te harán exitoso? Ser estudiante de últimos semestres de Ingeniería Electrónica, Eléctrica, Mecatrónica, Electromecánica, Automatización, Industrial o carreras afines, con disponibilidad para realizar prácticas profesionales. Interés genuino por el mantenimiento industrial, la automatización, la confiabilidad de equipos y la mejora continua. Conocimientos básicos en sistemas eléctricos, interpretación de documentación técnica y herramientas de análisis de información. Habilidades analíticas, organización, atención al detalle y disposición para aprender y trabajar en equipos multidisciplinarios. ¿Qué hay para mí? Experiencia práctica participando en proyectos reales de mantenimiento industrial, optimización de procesos y mejora continua. Mentoría y acompañamiento de profesionales especializados en ingeniería, mantenimiento y operaciones industriales. Oportunidad de conocer cómo se gestionan los planes de mantenimiento preventivo, la confiabilidad de activos y la digitalización de procesos en una compañía global. Un entorno de trabajo dinámico y colaborativo donde podrás fortalecer tus habilidades técnicas, aportar ideas y desarrollar nuevas competencias. Una experiencia significativa para impulsar tu carrera profesional en ingeniería, mantenimiento industrial y gestión de operaciones. Recompensas di",
+    "tipo_empleo": "Temporal",
+    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "alcance_geografico": "Fuera de Antioquia (Colombia); rol técnico universitario fuerte",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "perfil": "Ingeniería Física, Ingenieria Electronica, Ingenieria Mecatronica, Ingenieria Electromecanica, Ingenieria Electrica o afines",
+    "_perfil_generado": true,
+    "ramas": [
+      {
+        "clave": "instrumentacion_metrologia",
+        "nombre": "Instrumentación, Automatización y Metrología",
+        "color": "#10b981",
+        "score": 79
+      },
+      {
+        "clave": "electronica_digital_iot",
+        "nombre": "Electrónica Digital, Microcontroladores e IoT",
+        "color": "#3b82f6",
+        "score": 68
+      },
+      {
+        "clave": "electronica_analoga_circuitos",
+        "nombre": "Electrónica Análoga y Circuitos",
+        "color": "#8b5cf6",
+        "score": 57
+      },
+      {
+        "clave": "optica_vision_artificial",
+        "nombre": "Óptica, Fotónica y Visión Artificial",
+        "color": "#a855f7",
+        "score": 53
+      },
+      {
+        "clave": "energia_potencia",
+        "nombre": "Energía, Potencia y Renovables",
+        "color": "#eab308",
+        "score": 48
+      },
+      {
+        "clave": "diseno_mecanico_cad",
+        "nombre": "Diseño Mecánico y Dibujo Técnico",
+        "color": "#f97316",
+        "score": 23
+      }
+    ],
+    "rama_principal": "Instrumentación, Automatización y Metrología",
+    "color_principal": "#10b981",
+    "clave_principal": "instrumentacion_metrologia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 94,
+    "empresa_objetivo": true,
+    "mision": "¿Te apasionan la ingeniería, la tecnología y la optimización de procesos industriales? ¿Te gustaría adquirir experiencia real contribuyendo a la confiabilidad y eficiencia de los equipos de una compañía global? Ofrecemos una oportunidad de práctica donde apoyarás iniciativas de mantenimiento industrial, mejora continua y digitalización de procesos. Esta es tu oportunidad para aplicar tus conocimie",
+    "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
+    "_tareas_generadas": true,
+    "_sello": "90bfe2989679"
   },
   {
     "titulo": "Practicante o Aprendiz de redes/telecomunicaciones",
@@ -3856,7 +3822,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "optica_vision_artificial",
@@ -3879,7 +3844,8 @@
     "mision": "Descripción de la oferta A convenir Contrato a término fijo Beca/prácticas Requisitos: Ciudad: Medellín Modalidad: Presencial Tipo de contrato: Contrato de aprendizaje especial Duración: 6 meses Jornada: 44 horas semanales Horario: Disponibilidad entre 6:00 a.m. y 6:00 p.m. Lunes a sábados. Perfil del cargo Buscamos Aprendiz de Redes y Telecomunicaciones con interés en fortalecer sus conocimientos",
     "tareas": "Procesamiento de imágenes en Python/OpenCV, calibración de lentes y sensores CMOS/CCD y pruebas espectrofotométricas.",
     "_tareas_generadas": true,
-    "_sello": "e75451608c3f"
+    "_sello": "e75451608c3f",
+    "_perfil_generado": true
   },
   {
     "titulo": "Intern",
@@ -3950,7 +3916,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -3991,7 +3956,8 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo ¿Eres estudiante de Mecánica Industrial o Ingeniería de Materiales y buscas un lugar donde poner en práctica tus conocimientos? ¡Esta oportunidad es para ti! Únete a nuestro equipo y vive una experiencia de aprendizaje en un entorno industrial dinámico, donde podrás participar en proyectos que impactan directamente la prod",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "13e75ca0f2fa"
+    "_sello": "13e75ca0f2fa",
+    "_perfil_generado": true
   },
   {
     "titulo": "Practicante mejora continua Rionegro Antioquia",
@@ -4076,45 +4042,50 @@
     "_sello": "88fb471379b3"
   },
   {
-    "titulo": "Practicante de Producción",
-    "empresa": "Landers y CIA",
-    "ubicacion": "Medellín, Antioquia",
-    "modalidad": "",
-    "compensacion": "",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-produccion-tecnologo-en-medellin-3D779318E75F167061373E686DCF3405",
-    "fecha_publicacion": "Reciente",
-    "fuente": "Computrabajo",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-12",
-    "descripcion_fuente": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo En Hogar Universal creemos que las personas son el motor de nuestra transformación. Impulsamos una cultura de aprendizaje continuo, innovación y trabajo colaborativo para construir el futuro de nuestra organización. Si te apasiona el mundo de la producción y quieres ganar experiencia en estandarización de procesos y mejora continua, ¡esta oportunidad es para ti! ¡Estamos buscando nuestro próximo(a) Practicante de Producción - Tecnólogo! Propósito del cargo Apoyar los procesos administrativos del área de producción, como la revisión y actualización de instructivos, procedimientos y entrenamientos, y la organización de puestos de trabajo. También participarás activamente en los procesos de mejora continua del área. Principales funciones Revisar y actualizar los instructivos y procedimientos de producción, con el visto bueno de jefes y coordinadores, para mantener al día los documentos de control de proceso. Revisar y ajustar los entrenamientos del personal operativo de producción, con el visto bueno de jefes y coordinadores, para mantener actualizada esa documentación y cumplir los requisitos legales. Apoyar la organización de los puestos de trabajo de las secciones de producción (distribución, demarcación, 5S, etc.) para estandarizar procesos y puestos. Participar activamente en los procesos de mejora continua que se adelanten en producción. Apoyar la elaboración de documentos como vales, traslados, remisiones y registros de capacitación, como parte de la gestión administrativa del área. Competencias Proactividad. Organización y atención al detalle. Trabajo en equipo. Orientación al aprendizaje. Ubicación: Medellín ¡Postúlate y crece con nosotros mientras contribuyes a optimizar los procesos que transforman el futuro de Hogar Universal! Requerimientos Educación mínima: Universidad / Carrera tecnológica años de experiencia Palabras clave: intern, practicante, becario, pasante, production, produce, fabricacion, manufactoring, elaboracion, making, manufactura, produccion, tecnico, tech, technician, technology, tecnologia, technologist Hace 10 horas (actualizada) Aplicar Postulado <path d=\"m471.382812 44.578125c-26.503906-28.746094-62.871093-44.578125-102.410156-44.578125-29.554687 0-56.621094 9.34375-80.449218 27.769531-12.023438 9.300781-22.917969 20.679688-32.523438 33.960938-9.601562-13.277344-20.5-24.660157-32.527344-33.960938-23.824218-18.425781-50.890625-27.769531-80.445312-27.76",
-    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "titulo": "Practicante de Desarrollo SAP ABAP",
+    "empresa": "IBM",
+    "ubicacion": "Bogotá, D.C. · remoto o híbrido",
+    "url": "https://co.linkedin.com/jobs/view/practicante-de-desarrollo-sap-abap-at-ibm-4496156014",
+    "fuente": "LinkedIn Jobs",
+    "fecha_publicacion": "2026-12-04",
+    "curada": true,
+    "descripcion_fuente": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer specializing in SAP ABAP, you will design, develop, and support application solutions focusing on SAP Netweaver - Advanced Business Application Programming (ABAP). You will have the opportunity to work on various ABAP variants, including ABAP WebDynpro, ABAP Workflow, ABAP OData Service, ABAP EWM, ABAP HR, ABAP ISU, and ABAP CRM. Your Primary Responsibilities Will Include Assist with Application Development: Participate in designing, developing, and supporting application solutions with a focus on SAP Netweaver - Advanced Business Application Programming (ABAP). You will learn to work with various ABAP variants and contribute to the development of highly complex application components. Explore Integration Opportunities: Engage in integrating software packages, programs, and reusable objects residing on multiple platforms. You will assist in re-engineering application components and explore ways to optimize integration processes. Learn Solution Delivery: Observe and participate in the delivery of application solutions, collaborating with team members to ensure effective solution implementation. Support Application Re-engineering: Contribute to the re-engineering of highly complex application components, learning to design and develop innovative solutions. Engage in Team Collaboration: Participate in team discussions, share knowledge, and learn from experienced team members to enhance your skills in SAP ABAP development. Required Technical And Professional Expertise Exposure to SAP ABAP: Familiarity with SAP Netweaver - Advanced Business Application Programming (ABAP) concepts and principles. Basic Understanding of ABAP Variants: Knowledge of various ABAP variants such as ABAP WebDynpro, ABAP Workflow, ABAP OData Service, ABAP EWM, AB",
+    "tipo_empleo": "Jornada completa",
+    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
     "ramas": [
       {
-        "clave": "instrumentacion_metrologia",
-        "nombre": "Instrumentación, Automatización y Metrología",
-        "color": "#10b981",
-        "score": 58
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 72
       }
     ],
-    "rama_principal": "Instrumentación, Automatización y Metrología",
-    "color_principal": "#10b981",
-    "clave_principal": "instrumentacion_metrologia",
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
     "afinidad": "Alta Afinidad Pénsum",
     "es_exclusiva_fisica": false,
     "programa_inclusion_genero": false,
     "convocatoria_exclusiva_mujeres": false,
     "es_cierre_inminente": false,
     "es_practica": true,
-    "score_pensum": 83,
+    "score_pensum": 87,
     "empresa_objetivo": false,
-    "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo En Hogar Universal creemos que las personas son el motor de nuestra transformación. Impulsamos una cultura de aprendizaje continuo, innovación y trabajo colaborativo para construir el futuro de nuestra organización. Si te apasiona el mundo de la producción y quieres ganar experiencia en estandarización de procesos y mejora",
-    "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
+    "mision": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consultin",
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "26fbff70205e"
+    "primera_deteccion": "2026-12-06",
+    "otras_fuentes": [
+      {
+        "fuente": "LinkedIn Jobs",
+        "url": "https://co.linkedin.com/jobs/view/practicante-de-desarrollo-sap-abap-at-ibm-4499510494"
+      }
+    ],
+    "_sello": "c3aef03a4bcd"
   },
   {
     "titulo": "Practicante de Proyectos - Buriticá",
@@ -4158,106 +4129,6 @@
     "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
     "_tareas_generadas": true,
     "_sello": "ca852544c1a3"
-  },
-  {
-    "titulo": "IT Intern Medellin - January 2027",
-    "empresa": "Procter & Gamble",
-    "ubicacion": "Medellin, Antioquia, Colombia",
-    "url": "https://co.linkedin.com/jobs/view/it-intern-medellin-january-2027-at-procter-gamble-4495708354",
-    "fecha_publicacion": "2026-12-03",
-    "fuente": "LinkedIn Jobs",
-    "linkedin_id": "4495708354",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-04",
-    "descripcion_fuente": "Job Location MEDELLIN PLANT Job Description Managerial position Location: Medellín, Colombia Working hours: Full time with flexible working hours Profile: Non graduate students only of a University Degree with 6 to 12 months to graduation date Accommodations: At P&G, we are committed to ensuring an inclusive recruitment, assessment, and selection process. If you have a disability and require any adjustments or accommodations for our assessments or any stage of the process, you will have the opportunity to briefly describe your needs when applying for the vacancy. Please note, it is important that you do not complete any assessments until we have contacted you to assist with any accommodation required. As an IT Intern, you will be involved in supporting and assisting in the execution of operational and digital strategies within the team and manufacturing site. You will actively participate in the implementation of new technologies, infrastructure optimizations, and standard IT procedures under the guidance and mentorship of senior IT Operations leaders. What kind of projects can you expect: Digital Operations & Automation: Assist in the testing, cutover, and adoption of key digital tools, such as manufacturing systems and applications. Infrastructure Optimization: Participate in defining Infrastructure and Virtual Machines usage strategy through digital implementations and optimization projects. IT Operations Continuity & Standards: Support site IT assessments and ensure high infrastructure reliability with zero operational or business downtime supported by budget management and maintenance planning. Floor Capability & Digital Acceleration: Collaborate in organizing and delivering \"on-the-floor\" digital capability events for manufacturing and Supply Chain teams to secure and enable the best user experience on our digital tools and implementations. Job Qualifications Non-graduating university students only. Must maintain active student status at least through the first semester of 2027, or throughout the internship period. Interest on digital innovation for manufacturing Eligible to work in Colombia. Live in Medellín Have intermediate English Skills (B2 or above) Eagerness to learn and grow in a dynamic, team-oriented environment. Ability to collaborate effectively with a diverse team. What We Offer: Responsibilities as of Day 1 – you will feel the ownership of your project from the beginning, and you will be given specific projects and responsibilities. Con",
-    "tipo_empleo": "Voluntario",
-    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "ramas": [
-      {
-        "clave": "electronica_digital_iot",
-        "nombre": "Electrónica Digital, Microcontroladores e IoT",
-        "color": "#3b82f6",
-        "score": 58
-      },
-      {
-        "clave": "instrumentacion_metrologia",
-        "nombre": "Instrumentación, Automatización y Metrología",
-        "color": "#10b981",
-        "score": 58
-      }
-    ],
-    "rama_principal": "Electrónica Digital, Microcontroladores e IoT",
-    "color_principal": "#3b82f6",
-    "clave_principal": "electronica_digital_iot",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 83,
-    "empresa_objetivo": false,
-    "mision": "Job Location MEDELLIN PLANT Job Description Managerial position Location: Medellín, Colombia Working hours: Full time with flexible working hours Profile: Non graduate students only of a University Degree with 6 to 12 months to graduation date Accommodations: At P&G, we are committed to ensuring an inclusive recruitment, assessment, and selection process. If you have a disability and require any a",
-    "tareas": "Programación de microcontroladores, adquisición y filtrado digital de señales, depuración con analizador lógico y pruebas de hardware.",
-    "_tareas_generadas": true,
-    "_sello": "2fa5deacaacc"
-  },
-  {
-    "titulo": "Practicante de Desarrollo SAP ABAP",
-    "empresa": "IBM",
-    "ubicacion": "Bogotá, Distrito Capital, Colombia · remoto o híbrido (confirmar en el aviso)",
-    "url": "https://co.linkedin.com/jobs/view/practicante-de-desarrollo-sap-abap-at-ibm-4499510494",
-    "fecha_publicacion": "2026-12-11",
-    "fuente": "LinkedIn Jobs",
-    "linkedin_id": "4499510494",
-    "search_scope": "COLOMBIA",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-12",
-    "primera_deteccion": "2026-12-06",
-    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Sistemas o afines",
-    "descripcion_fuente": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As an Application Developer specializing in SAP ABAP, you will design, develop, and support application solutions focusing on SAP Netweaver - Advanced Business Application Programming (ABAP). You will have the opportunity to work on various ABAP variants, including ABAP WebDynpro, ABAP Workflow, ABAP OData Service, ABAP EWM, ABAP HR, ABAP ISU, and ABAP CRM. Your Primary Responsibilities Will Include Assist with Application Development: Participate in designing, developing, and supporting application solutions with a focus on SAP Netweaver - Advanced Business Application Programming (ABAP). You will learn to work with various ABAP variants and contribute to the development of highly complex application components. Explore Integration Opportunities: Engage in integrating software packages, programs, and reusable objects residing on multiple platforms. You will assist in re-engineering application components and explore ways to optimize integration processes. Learn Solution Delivery: Observe and participate in the delivery of application solutions, collaborating with team members to ensure effective solution implementation. Support Application Re-engineering: Contribute to the re-engineering of highly complex application components, learning to design and develop innovative solutions. Engage in Team Collaboration: Participate in team discussions, share knowledge, and learn from experienced team members to enhance your skills in SAP ABAP development. Required Technical And Professional Expertise Educación: Estudiante de Ing en Sistemas, Ing de Software, Ing Informática, Ing en Computación, Ciencias de la Computación o carreras afines Inglés avanzado Experiencia con SAP ABAP: Conocimiento de los conceptos y principios de SAP Netweaver - Advanced Business Applicatio",
-    "tipo_empleo": "Jornada completa",
-    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
-    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
-    "alerta_ingles_alto": true,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [
-      "Exige inglés B2+/C1 conversacional (tu nivel real: B1 lectura técnica)"
-    ],
-    "_perfil_generado": true,
-    "ramas": [
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 75
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 53
-      }
-    ],
-    "rama_principal": "Análisis de Datos, IA y Simulaciones",
-    "color_principal": "#06b6d4",
-    "clave_principal": "simulaciones_datos_ia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 80,
-    "empresa_objetivo": false,
-    "mision": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consultin",
-    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
-    "_tareas_generadas": true,
-    "_sello": "093b3567a565"
   },
   {
     "titulo": "Practicante universitario gestion de procesos medellin",
@@ -4372,7 +4243,6 @@
       "Exige inglés B2+/C1 conversacional (tu nivel real: B1 lectura técnica)",
       "Menciona certificación paga (FINOPS)"
     ],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -4407,7 +4277,8 @@
     "mision": "¿Quieres dar tus primeros pasos en FinOps y Microsoft Azure? ¿Estás buscando una práctica profesional en un entorno internacional, innovador y con acompañamiento de expertos? ¡Te estamos buscando! En 2025, myCloudDoor y Henson Group se han unido para formar ALIANDO, una compañía global nacida de la fusión de dos referentes en soluciones Cloud. Esta integración estratégica nos posiciona como un Par",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "c1c57c7ceecf"
+    "_sello": "c1c57c7ceecf",
+    "_perfil_generado": true
   },
   {
     "titulo": "Aprendiz/ Practicante de Calidad",
@@ -4615,6 +4486,65 @@
     "_sello": "703ec0cc78ca"
   },
   {
+    "titulo": "Practicante Universitario de Mantenimiento",
+    "empresa": "Cabot Corporation",
+    "ubicacion": "Cartagena, Bolívar",
+    "url": "https://co.linkedin.com/jobs/view/practicante-universitario-de-mantenimiento-at-cabot-corporation-4497027304",
+    "fuente": "LinkedIn Jobs",
+    "fecha_publicacion": "2026-12-01",
+    "curada": true,
+    "descripcion_fuente": "Cabot Corporation (NYSE: CBT) is a leading global specialty chemicals and performance materials company headquartered in Boston, Massachusetts, USA. Our businesses deliver a broad range of products and solutions to customers in every corner of the globe, serving the transportation, infrastructure, environment and consumer industry sectors. We bring the power of innovative chemistry to solve customers' challenges today while preparing them to meet tomorrow’s needs. Our commitment to innovation is driven by a passion to advance our customers' businesses through our deep understanding of their applications and the global trends that impact their operations. If you do not meet every requirement, or your experience is slightly different than what we have listed, we still encourage you to apply! OBJETIVO GENERAL DEL CARGO Apoyar la gestión operativa y analítica de las áreas de Seguridad de Procesos (PSM) y Confiabilidad, mediante la recopilación, investigación, análisis e interpretación de datos técnicos y operacionales, la construcción y optimización de indicadores, el desarrollo de procedimientos y la aplicación de herramientas digitales e inteligencia artificial, contribuyendo a la gestión de riesgos, la mejora continua y la toma de decisiones basada en datos y estándares internacionales. Seguridad de Procesos (PSM) Apoyar la elaboración, actualización y control de procedimientos relacionados con Seguridad de Procesos. Participar en actividades de identificación de peligros y análisis de riesgos de procesos. Confiabilidad Apoyar la construcción, seguimiento y mejora de indicadores de confiabilidad de los activos. Consolidar y analizar datos históricos de mantenimiento, fallas y desempeño operacional. Transformación Digital y Análisis de Información Utilizar herramientas tecnológicas para la gestión, análisis y visualización de datos. Apoyar la automatización de actividades repetitivas mediante herramientas digitales. Emplear soluciones de inteligencia artificial y analítica para la optimización de procesos e indicadores. HABILIDADES Manejo intermedio o avanzado de Microsoft Excel para análisis de datos. Uso de herramientas de visualización y análisis de datos (Power BI, Power Query o similares). Aplicación de herramientas de inteligencia artificial para análisis, investigación y procesamiento de información técnica. Aplicación de herramientas estadísticas y probabilísticas para análisis de confiabilidad y riesgos. Elaboración, documentación y actualización de",
+    "tipo_empleo": "Jornada completa",
+    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "alcance_geografico": "Fuera de Antioquia (Colombia); rol técnico universitario fuerte",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "perfil": "Ingeniería Física, Ingenieria De Control o afines",
+    "_perfil_generado": true,
+    "ramas": [
+      {
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 75
+      },
+      {
+        "clave": "instrumentacion_metrologia",
+        "nombre": "Instrumentación, Automatización y Metrología",
+        "color": "#10b981",
+        "score": 70
+      },
+      {
+        "clave": "electronica_digital_iot",
+        "nombre": "Electrónica Digital, Microcontroladores e IoT",
+        "color": "#3b82f6",
+        "score": 58
+      },
+      {
+        "clave": "optica_vision_artificial",
+        "nombre": "Óptica, Fotónica y Visión Artificial",
+        "color": "#a855f7",
+        "score": 53
+      }
+    ],
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 75,
+    "empresa_objetivo": false,
+    "mision": "Cabot Corporation (NYSE: CBT) is a leading global specialty chemicals and performance materials company headquartered in Boston, Massachusetts, USA. Our businesses deliver a broad range of products and solutions to customers in every corner of the globe, serving the transportation, infrastructure, environment and consumer industry sectors. We bring the power of innovative chemistry to solve custom",
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
+    "_tareas_generadas": true,
+    "_sello": "04281494acee"
+  },
+  {
     "titulo": "Practicante Ingenierías Industrial, Calidad, procesos o afines",
     "empresa": "MONTACARGAS A.M. & M. S.A.S",
     "ubicacion": "Medellín, Antioquia",
@@ -4653,12 +4583,6 @@
     "mision": "Descripción de la oferta A convenir Contrato de aprendizaje Tiempo Completo En MONTACARGAS AM&M S.A.S creemos en el talento joven como motor de transformación. Por eso, buscamos practicantes universitarios con interés en calidad, mejora continua y gestión de procesos, que quieran aprender desde la práctica y aportar ideas en un entorno real, dinámico y retador, en una compañía con operación nacion",
     "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
     "_tareas_generadas": true,
-    "otras_fuentes": [
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/practicante-ingenier%C3%ADas-industrial-calidad-procesos-o-afines-at-montacargas-am-m-s-a-s-4498385139"
-      }
-    ],
     "_sello": "a40d5b4591cb"
   },
   {
@@ -4703,6 +4627,164 @@
     "_sello": "d7afb2b834c5"
   },
   {
+    "titulo": "Practicante PMO Gestión de Procesos",
+    "empresa": "Altipal S.A.S.",
+    "ubicacion": "Bogotá, D.C. · presencial y remoto",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pmo-gestion-de-procesos-en-bogota-dc-5D09230AF48B72EE61373E686DCF3405",
+    "fuente": "Computrabajo",
+    "fecha_publicacion": "Reciente",
+    "curada": true,
+    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
+    "compensacion": "$ 1.750.905 COP",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "general",
+        "nombre": "Ingeniería General / Operaciones",
+        "color": "#64748b",
+        "score": 5
+      }
+    ],
+    "rama_principal": "Ingeniería General / Operaciones",
+    "color_principal": "#64748b",
+    "clave_principal": "general",
+    "afinidad": "General",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 50,
+    "empresa_objetivo": false,
+    "mision": "Apoyo en el área de ingeniería y operaciones técnicas en Altipal S.A.S..",
+    "_mision_generada": true,
+    "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
+    "_tareas_generadas": true,
+    "_sello": "432e71777b5c"
+  },
+  {
+    "titulo": "Aprendiz Universitario de Ingeniería Industrial",
+    "empresa": "Postobón S.A.",
+    "ubicacion": "Copacabana, Antioquia",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-aprendiz-ingenieria-industrial-nutrium-en-copacabana-53E9D905A2A3FD2261373E686DCF3405",
+    "fuente": "Computrabajo",
+    "fecha_publicacion": "Reciente",
+    "curada": true,
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "general",
+        "nombre": "Ingeniería General / Operaciones",
+        "color": "#64748b",
+        "score": 5
+      }
+    ],
+    "rama_principal": "Ingeniería General / Operaciones",
+    "color_principal": "#64748b",
+    "clave_principal": "general",
+    "afinidad": "General",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 40,
+    "empresa_objetivo": true,
+    "mision": "Apoyo en el área de ingeniería y operaciones técnicas en Postobón S.A..",
+    "_mision_generada": true,
+    "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
+    "_tareas_generadas": true,
+    "_sello": "eec017010a09"
+  },
+  {
+    "titulo": "IT Intern Medellín - January 2027",
+    "empresa": "Procter & Gamble",
+    "ubicacion": "Medellín, Antioquia",
+    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/MEDELLIN-PLANT/IT-Intern-Medellin---January-2027_R000163297",
+    "fuente": "Portal corporativo Procter & Gamble (Workday)",
+    "fecha_publicacion": "Ver fecha en el aviso",
+    "curada": true,
+    "fecha_cierre_iso": "2027-03-03",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "general",
+        "nombre": "Ingeniería General / Operaciones",
+        "color": "#64748b",
+        "score": 5
+      }
+    ],
+    "rama_principal": "Ingeniería General / Operaciones",
+    "color_principal": "#64748b",
+    "clave_principal": "general",
+    "afinidad": "General",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 25,
+    "empresa_objetivo": false,
+    "mision": "Apoyo en el área de ingeniería y operaciones técnicas en Procter & Gamble.",
+    "_mision_generada": true,
+    "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
+    "_tareas_generadas": true,
+    "primera_deteccion": "2026-12-04",
+    "otras_fuentes": [
+      {
+        "fuente": "LinkedIn Jobs",
+        "url": "https://co.linkedin.com/jobs/view/it-intern-medellin-january-2027-at-procter-gamble-4495708354"
+      }
+    ],
+    "_sello": "d82cf30d402f"
+  },
+  {
+    "titulo": "Aprendiz Ingeniero de Proyectos",
+    "empresa": "Empresa Agroindustrial",
+    "ubicacion": "Salgar, Antioquia",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-aprendiz-ingeniero-de-proyectos-en-salgar-C87BAB357B13A47461373E686DCF3405",
+    "fuente": "Computrabajo",
+    "fecha_publicacion": "Reciente",
+    "curada": true,
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "general",
+        "nombre": "Ingeniería General / Operaciones",
+        "color": "#64748b",
+        "score": 5
+      }
+    ],
+    "rama_principal": "Ingeniería General / Operaciones",
+    "color_principal": "#64748b",
+    "clave_principal": "general",
+    "afinidad": "General",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 25,
+    "empresa_objetivo": false,
+    "mision": "Apoyo en el área de ingeniería y operaciones técnicas en Empresa Agroindustrial.",
+    "_mision_generada": true,
+    "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
+    "_tareas_generadas": true,
+    "_sello": "f9266e3ce750"
+  },
+  {
     "titulo": "Convocatoria Practicantes GOINN SAS 2026-2",
     "empresa": "GOINN SAS",
     "ubicacion": "Medellín, Antioquia (convocatoria institucional)",
@@ -4742,5 +4824,81 @@
     "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
     "_tareas_generadas": true,
     "_sello": "9c9650f70e86"
+  },
+  {
+    "titulo": "Prácticas Universitarias - Ingeniería Eléctrica (Alta Tensión)",
+    "empresa": "Hitachi Energy",
+    "ubicacion": "Bogotá, D.C.",
+    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bogota-Cundinamarca-Colombia/Prcticas-Universitarias---Ingeniera-Elctrica--Alta-Tensin-_R0101677",
+    "fuente": "Portal corporativo Hitachi Energy (Workday)",
+    "fecha_publicacion": "Ver fecha en el aviso",
+    "curada": true,
+    "alcance_geografico": "Fuera de Antioquia (Colombia); rol técnico universitario fuerte",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "general",
+        "nombre": "Ingeniería General / Operaciones",
+        "color": "#64748b",
+        "score": 5
+      }
+    ],
+    "rama_principal": "Ingeniería General / Operaciones",
+    "color_principal": "#64748b",
+    "clave_principal": "general",
+    "afinidad": "General",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 15,
+    "empresa_objetivo": true,
+    "mision": "Apoyo en el área de ingeniería y operaciones técnicas en Hitachi Energy.",
+    "_mision_generada": true,
+    "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
+    "_tareas_generadas": true,
+    "_sello": "7a22b6e97496"
+  },
+  {
+    "titulo": "Practicante Universitario Sistemas y Tecnología",
+    "empresa": "Terpel S.A.",
+    "ubicacion": "Bogotá, D.C. · presencial y remoto",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-universitario-sistemas-y-tecnologia-en-bogota-dc-44545359B7C73CAC61373E686DCF3405",
+    "fuente": "Computrabajo",
+    "fecha_publicacion": "Reciente",
+    "curada": true,
+    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "general",
+        "nombre": "Ingeniería General / Operaciones",
+        "color": "#64748b",
+        "score": 5
+      }
+    ],
+    "rama_principal": "Ingeniería General / Operaciones",
+    "color_principal": "#64748b",
+    "clave_principal": "general",
+    "afinidad": "General",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 15,
+    "empresa_objetivo": false,
+    "mision": "Apoyo en el área de ingeniería y operaciones técnicas en Terpel S.A..",
+    "_mision_generada": true,
+    "tareas": "Seguimiento de indicadores técnicos, soporte en optimización de procesos y documentación técnica de proyectos.",
+    "_tareas_generadas": true,
+    "_sello": "f02a0cfcbdbf"
   }
 ]

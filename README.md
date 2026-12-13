@@ -53,7 +53,7 @@ Cada bot tiene su propio workflow (`auto_update.yml`, `retos_update.yml`, `becas
 En local: `./ejecutar_todo.sh` (o `ejecutar_todo.bat` en Windows) corre los cuatro bots y luego la página; `./ejecutar_todo.sh retos` corre solo uno.
 
 Otros archivos:
-* `bot_barrido_estricto.py` *(extra)*: barrido lento anti-429 con filtro estricto universitario (4 áreas técnicas, lista negra dura, sin SENA/técnico-solo/Senior, frescura ≤ 30 días, coherencia ciudad/URL y alertas de inglés B2+/C1 o certificaciones pagas), deduplicación por URL/ID contra archivos previos (`--dedup-file`) y salida ordenada en JSON + Markdown (`Antioquia → Remoto/Híbrido Colombia → Nacional Técnico`). Ejemplo:
+* `bot_barrido_estricto.py` *(extra + workflow diario `barrido_estricto.yml` a las 8:00 a. m. Colombia)*: barrido lento anti-429 con filtro estricto universitario (4 áreas técnicas, lista negra dura, sin SENA/técnico-solo/Senior, frescura ≤ 30 días, coherencia ciudad/URL y alertas de inglés B2+/C1 o certificaciones pagas), deduplicación por URL/ID contra archivos previos (`--dedup-file`) y salida ordenada en JSON + Markdown (`Antioquia → Remoto/Híbrido Colombia → Nacional Técnico`). En GitHub Actions abre automáticamente un Issue diario (`barrido-estricto`) únicamente cuando hay vacantes nuevas. Ejemplo local:
   ```bash
   python bot_barrido_estricto.py --dedup-file vacantes_practicas.json
   python bot_barrido_estricto.py --solo-antioquia --fuentes magneto,workday,linkedin

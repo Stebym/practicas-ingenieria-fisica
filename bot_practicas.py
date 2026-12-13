@@ -346,6 +346,9 @@ HARD_EXCLUDE_DESC_RE = re.compile(
     r"etapa\s+lectiva|"
     r"compras\s+y\s+abastecimiento|"
     r"alimentos\s+y\s+bebidas|"
+    r"mesa\s+de\s+ayuda|soporte\s+tecnico\s+de\s+primer\s+nivel|"
+    r"procesos\s+administrativos\s+del\s+area\s+de\s+produccion|"
+    r"en\s+nuestro\s+equipo\s+de\s+ventas|"
     r"mantenimiento\s+de\s+(?:equipos\s+de\s+)?computo|mantenimiento\s+de\s+computadores"
     r")\b",
     re.IGNORECASE,
@@ -364,7 +367,7 @@ HARD_EXCLUDE_URL_SLUG_RE = re.compile(
     re.IGNORECASE,
 )
 URL_SLUG_TECH_ONLY_RE = re.compile(
-    r"\b(?:tecnico\s+o\s+tecnologo|tecnica\s+o\s+tecnologia|solo\s+tecnologo|aprendiz\s+sena)\b",
+    r"\b(?:tecnico\s+o\s+tecnologo|tecnica\s+o\s+tecnologia|solo\s+tecnologo|aprendiz\s+sena|tecnolog[oa])\b",
     re.IGNORECASE,
 )
 

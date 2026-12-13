@@ -1,0 +1,85 @@
+# Portal IPF · Jimmy Stebym Rosero Barrera · Licencia PolyForm Noncommercial (ver LICENSE)
+# Bot extra: barrido lento estricto universitario con deduplicación contra el portal e Issues previos.
+name: Barrido Estricto Diario
+
+on:
+  schedule:
+    # Todos los días a las 8:00 a. m. hora Colombia (13:00 UTC).
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+    inputs:
+      solo_antioquia:
+        description: 'Restringir solo a Antioquia y Remoto/Híbrido Colombia'
+        type: boolean
+        default: false
+      fuentes:
+        description: 'Fuentes a barrer (vacío = todas)'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  barrido-estricto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v7
+
+      - name: Configurar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Recolectar historial de enlaces ya reportados en Issues previos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create "barrido-estricto" --color "0E8A16" --description "Reporte diario del bot extra de barrido estricto" --force || true
+          gh issue list --label "barrido-estricto" --state all --limit 100 --json body --jq '.[].body' > historial_issues_previos.md || touch historial_issues_previos.md
+
+      - name: Ejecutar bot_barrido_estricto.py
+        run: |
+          ARGS="--dedup-file vacantes_practicas.json --dedup-file historial_issues_previos.md --output-json vacantes_barrido_estricto.json --output-md reporte_barrido_estricto.md"
+          if [ "${{ inputs.solo_antioquia }}" = "true" ]; then
+            ARGS="$ARGS --solo-antioquia"
+          fi
+          if [ -n "${{ inputs.fuentes }}" ]; then
+            ARGS="$ARGS --fuentes ${{ inputs.fuentes }}"
+          fi
+          python -u bot_barrido_estricto.py $ARGS
+
+      - name: Publicar resumen en GitHub Actions Job Summary
+        run: |
+          cat reporte_barrido_estricto.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Subir reporte como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: barrido-estricto-${{ github.run_id }}
+          path: |
+            reporte_barrido_estricto.md
+            vacantes_barrido_estricto.json
+          retention-days: 30
+
+      - name: Crear Issue diario si hay vacantes nuevas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          COUNT=$(python -c "import json; print(len(json.load(open('vacantes_barrido_estricto.json', encoding='utf-8'))))")
+          echo "Vacantes nuevas estrictas: $COUNT"
+          if [ "$COUNT" -gt 0 ]; then
+            FECHA=$(TZ="America/Bogota" date '+%Y-%m-%d')
+            gh issue create \
+              --title "Barrido estricto diario [$FECHA] ($COUNT nuevas)" \
+              --label "barrido-estricto" \
+              --body-file reporte_barrido_estricto.md
+          else
+            echo "Sin vacantes nuevas estrictas hoy; no se crea Issue."
+          fi

@@ -480,6 +480,25 @@ class TestFiltrosPracticas(unittest.TestCase):
                 ubicacion="Bogotá, D.C.",
                 descripcion="Liderando la transformación global de la industria de seguros con más de 150 años de trayectoria.",
             ),
+            self._make_job(
+                titulo="Practicante De Ingeniería De Sistemas Aco Nutresa",
+                empresa="ACO",
+                ubicacion="Bogotá, D.C. · híbrido",
+                descripcion="Estudiante universitario de Ingeniería de Sistemas. Brindar apoyo al equipo de Mesa de Ayuda y soporte técnico de primer nivel.",
+            ),
+            self._make_job(
+                titulo="Practicante de Producción",
+                empresa="Landers y CIA",
+                ubicacion="Medellín, Antioquia",
+                descripcion="Buscamos Practicante de Producción - Tecnólogo para apoyar los procesos administrativos del área de producción.",
+                url="https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-produccion-tecnologo-en-medellin-1234",
+            ),
+            self._make_job(
+                titulo="Practicante Planeación de la producción",
+                empresa="Turia GBS",
+                ubicacion="Medellín, Antioquia",
+                descripcion="Estudiantes de Ingeniería Industrial para realizar prácticas profesionales en nuestro equipo de Ventas.",
+            ),
         ]
         for job in falsos_positivos:
             with self.subTest(caso=f"{job['empresa']} - {job['titulo']}"):

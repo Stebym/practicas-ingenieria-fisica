@@ -243,7 +243,7 @@
     "compensacion": "$1.900.000 COP",
     "descripcion_fuente": "Enviar candidatura ahora » Ubicación Medellín, Antioquía, CO, 050010 Número de empleo: 20068 Somos el Centro de Servicios del Grupo Holcim en latinoamérica. Desde Americas Business Services (ABS) nos encargamos de gestionar los procesos clave para nuestros negocios siendo socios estratégicos a través de la generación de valor. Tenemos como objetivo brindar soluciones de clase mundial en áreas como: compras, comercial, talento humano, finanzas, contabilidad y servicio al cliente. Hacemos parte de Holcim, líder mundial en soluciones innovadoras y sostenibles para la construcción. Tenemos la misión de descarbonizar la construcción para mejorar los estándares de vida en todo el mundo, de la mano de nuestros 45.000 colaboradores. Nos enorgullece ser una compañía Top Employer, lo cual nos certifica como un empleador de primer nivel. Estamos comprometidos con brindar un entorno de trabajo excepcional donde todos puedan crecer y prosperar, a través de sólidas prácticas en Recursos Humanos y gestión de personas. PRACTICANTE DATOS MAESTROS MATERIALES Profesional de ingeniería analítico, proactivo y orientado al detalle para liderar la gestión, análisis y optimización de nuestros datos maestros, impulsando la toma de decisiones mediante la automatización y la visualización de datos. Principales Responsabilidades Diseñar y elaborar reportes estratégicos para el monitoreo de datos maestros. Analizar la integridad, calidad y consistencia de los datos para la toma de decisiones. Implementar automatizaciones para optimizar y simplificar los flujos de trabajo del área. Desarrollar tableros de control (dashboards) interactivos para el seguimiento y gobierno de datos. Lugar de trabajo: Medellín/híbrido. Requisitos Indispensables No haber firmado contrato de Aprendizaje. Estudiantes activo de carreras de Ingeniería (Sistemas, Industrial, Mecánica, Materiales o afines) Estar habilitado para iniciar etapa práctica inmediata. Inglés intermedio-avanzado - B2 Cuota de sostenimiento: $1.900.000 Conoce Nuestros Beneficios Trabajo híbrido. 6 medios días libres. Oportunidades de crecimiento. #HolcimABS ¡NO TE PIERDAS LA OPORTUNIDAD DE SER PARTE DE NUESTRO EQUIPO! ¡CONSTRUYE PROGRESO CON NOSOTROS! Enviar candidatura ahora »",
     "tipo_empleo": "Jornada completa",
-    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "estado_vigencia": "Aviso detectado en LinkedIn (detalle pendiente por límite de tasa)",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
@@ -774,80 +774,6 @@
     "_sello": "dafd3522405a"
   },
   {
-    "titulo": "Práctica profesional corona - 2027-1 - antioquia y cundinamarca",
-    "empresa": "Corona Industrial",
-    "ubicacion": "Girardota, Caldas, Medellín, Rionegro (Antioquia)",
-    "url": "https://www.magneto365.com/co/empleos/practica-profesional-corona-2027-1-antioquia-y-cundinamarca-1001484",
-    "fuente": "Magneto365",
-    "fecha_publicacion": "2026-07-21",
-    "curada": true,
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-16",
-    "primera_deteccion": "2026-11-22",
-    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Ingenieria Electromecanica, Ingenieria Mecanica, Ingenieria De Diseno o afines",
-    "compensacion": "$2.000.000 COP",
-    "descripcion_fuente": "Corona Corona es una multinacional colombiana con 145 años de historia empresarial dedicada a la manufactura y comercialización de productos para el hogar, la construcción, la industria, la agricultura y el sector de energía. Está compuesta por cuatro Divisiones de Negocios: Baños y Cocinas Superficies, Materiales y Pinturas Insumos Industriales y Energía Mesa Servida Y por dos Unidades Comerciales que son: Almacenes Corona Comercial Corona Colombia. Corona cuenta con 23 plantas de manufactura en Colombia, 2 en Estados Unidos, 3 en Centroamérica y 3 en México, así como también 38 puntos de venta Centro Corona en Colombia, 5 Tiendas American Standard en Centro América y una oficina de suministros globales en Asia. En alianza con Cementos Molins de España, desarrolló a través de Empresa Colombiana de Cementos y su marca ALION el negocio para la producción y venta de cemento y concreto en Colombia. Genera más de 9.600 empleos y exporta sus productos a diversos mercados alrededor del mundo, incluyendo Estados Unidos, Canadá, México, Brasil, Chile, Venezuela, Centro América, el Caribe, Italia, España y el Reino Unido. Descripción de la oferta ¡Haz parte de nuestra historia! En Corona reconocemos que la diversidad nos enriquece y valoramos las características que nos hacen únicos. Por eso, propiciamos ambientes de trabajo basados en el respeto y promovemos la igualdad de oportunidades entre todos los aspirantes a nuestras ofertas laborales sin importar raza, género, pensamiento, identidad u orientación sexual, discapacidad, nacionalidades, edades, entre otros. #LaDiversidadNosEnriquece Corona se encuentra en la búsqueda de practicantes profesionales para el semestre 2027-1. Te invitamos a registrar tu hoja de vida, estamos seguros de que tienes mucho por aportar con tu talento, creatividad y conocimiento a nuestro desarrollo. Contamos con vacantes en las siguientes formaciones académicas. Pregrado en: Ingeniería Química Ingeniería de Procesos Ingeniería de Materiales Ingeniería Industrial Ingeniería de Producción Ingeniería Productividad y Calidad Ingeniería Administrativa Ingeniería de Sistemas Ingeniería Electromecánica Ingeniería Mecánica Ingeniería Eléctrica Ingeniería Ambiental Ingeniería de Diseño de Producto Negocios Internacionales Derecho Administración de Negocios Administración de Empresas Publicidad Diseño Gráfico Diseño Industrial Comunicación Social Psicología Trabajo Social Mercadeo Entre otras.",
-    "fecha_cierre_iso": "2026-12-16",
-    "estado_vigencia": "Aviso abierto en Magneto365 al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "_perfil_generado": true,
-    "ramas": [
-      {
-        "clave": "instrumentacion_metrologia",
-        "nombre": "Instrumentación, Automatización y Metrología",
-        "color": "#10b981",
-        "score": 65
-      },
-      {
-        "clave": "materiales_nanotecnologia",
-        "nombre": "Ciencia de Materiales y Nanotecnología",
-        "color": "#14b8a6",
-        "score": 65
-      },
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 63
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 53
-      },
-      {
-        "clave": "energia_potencia",
-        "nombre": "Energía, Potencia y Renovables",
-        "color": "#eab308",
-        "score": 48
-      },
-      {
-        "clave": "diseno_mecanico_cad",
-        "nombre": "Diseño Mecánico y Dibujo Técnico",
-        "color": "#f97316",
-        "score": 29
-      }
-    ],
-    "rama_principal": "Instrumentación, Automatización y Metrología",
-    "color_principal": "#10b981",
-    "clave_principal": "instrumentacion_metrologia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": true,
-    "es_practica": true,
-    "score_pensum": 140,
-    "empresa_objetivo": true,
-    "mision": "Corona Corona es una multinacional colombiana con 145 años de historia empresarial dedicada a la manufactura y comercialización de productos para el hogar, la construcción, la industria, la agricultura y el sector de energía. Está compuesta por cuatro Divisiones de Negocios: Baños y Cocinas Superficies, Materiales y Pinturas Insumos Industriales y Energía Mesa Servida Y por dos Unidades Comerciale",
-    "tareas": "Levantamiento de curvas de calibración, programación en LabVIEW, enlace con autómatas PLC y aseguramiento metrológico ISO 17025.",
-    "_tareas_generadas": true,
-    "_sello": "8ea6982a1662"
-  },
-  {
     "titulo": "Practicantes universitarios 2027-1 ingeniería mecánica y diseño de producto",
     "empresa": "AKT Motos",
     "ubicacion": "Medellín / Envigado, Antioquia",
@@ -1095,7 +1021,7 @@
     "compensacion": "$1.900.000 COP",
     "descripcion_fuente": "TE ESTAMOS BUSCANDO: PRACTICANTE MEJORA CONTINUA Tus principales retos serán: Revisar las necesidades de cada proceso referente a temas de mejora y encontrar soluciones para cada una de ellas identificando, planeando , ejecutando y revisando las iniciativas de mejora. Priorizar la ejecución de los proyectos y actividades vinculados a la operación. Garantizar la ejecución y avances de las actividades asignadas con datos y hechos. Trabajo en equipo multidisciplinar en la identificación e implementación de las iniciativas. Lugar de trabajo: Medellín/hibrido. Requisitos indispensables: No haber firmado contrato de Aprendizaje. Estudiante activo de carreras profesionales, como: Ingenieria Industrial, Ingenieria Administrativa, Ingrenieria de procesos, Ingenieria de control y calidad, Ingenieria Financiera, Administrador de Negocios. Estar habilitado para iniciar etapa práctica 2027 - I (primer semestre del 2027). Excel intermedio. Cuota de sostenimiento (salario): $1.900.000 Conoce nuestros beneficios: Trabajo hibrido. Auxilio de transporte. 6 medios días libres. Oportunidades de crecimiento.",
     "tipo_empleo": "Jornada completa",
-    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "estado_vigencia": "Aviso detectado en LinkedIn (detalle pendiente por límite de tasa)",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
@@ -1134,6 +1060,70 @@
       }
     ],
     "_sello": "f03ce60dc1b5"
+  },
+  {
+    "titulo": "Aprendiz profesional de Ingeniería en Desarrollo de Software y Automatización",
+    "empresa": "Unidrogas S.A.S",
+    "ubicacion": "Floridablanca, Santander, Colombia",
+    "url": "https://co.linkedin.com/jobs/view/aprendiz-profesional-de-ingenier%C3%ADa-en-desarrollo-de-software-y-automatizaci%C3%B3n-at-unidrogas-s-a-s-4503055068",
+    "fecha_publicacion": "2026-12-16",
+    "fuente": "LinkedIn Jobs",
+    "linkedin_id": "4503055068",
+    "search_scope": "COLOMBIA",
+    "encontrada_ultima_corrida": true,
+    "ultima_deteccion": "2026-12-16",
+    "primera_deteccion": "2026-12-16",
+    "descripcion_fuente": "Te apoyamos y acompañamos para la realización de tus prácticas y crecimiento profesional - laboral Importante empresa comercializadora de medicamentos en la ciudad de Floridablanca, Santander requiere estudiante universitario de últimos semestres de Ingeniería de Sistemas, Ingeniería Mecatrónica, Ingeniería Informática, Ingeniería de Software o carreras afines, que se encuentren en la búsqueda de empresa patrocinadora para contrato de aprendizaje la cual debe ser avalada por su centro de formación para la realización de prácticas en el área de Sistemas. Conocimientos deseables Fundamentos de programación y lógica computacional. Conocimientos básicos de bases de datos relacionales y lenguaje SQL. Manejo básico de MySQL o motores de bases de datos similares. Conocimientos básicos de programación en Python. Manejo básico de sistemas Linux y terminal de comandos. Conocimientos en Shell Script (SH) y automatización de tareas. Manejo de herramientas de visualización de información y construcción de dashboards, como Power BI o Grafana. Conocimientos de API REST e integración de sistemas. Manejo de Git y herramientas de control de versiones. Conocimientos básicos de inteligencia artificial, modelos de lenguaje (LLM) y automatización mediante IA. Conocimientos básicos de electrónica, sistemas embebidos y automatización. Experiencia académica o personal en proyectos de desarrollo de software, automatización o integración tecnológica. Se Ofrece Horario: lunes a viernes 8:00 am - 5:00 pm - sábados 8:00 am - 12:00 pm 100% SMLV, Contrato de aprendizaje con afiliación a EPS, ARL y CAJA DE COMPENSACION #aprendiz #contratodeaprendizaje #floridablanca #ingenieriamecatronica Tipo de puesto: Beca / prácticas Duración del contrato: 6 meses Salario: $1.750.905 al mes + aux de transporte",
+    "tipo_empleo": "Jornada completa",
+    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "alcance_geografico": "Fuera de Antioquia (Colombia); rol técnico universitario fuerte",
+    "compensacion": "100% SMLV",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "perfil": "Ingeniería Física, Ingenieria De Sistemas, Ingenieria Mecatronica, Sistemas o afines",
+    "_perfil_generado": true,
+    "ramas": [
+      {
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 102
+      },
+      {
+        "clave": "instrumentacion_metrologia",
+        "nombre": "Instrumentación, Automatización y Metrología",
+        "color": "#10b981",
+        "score": 79
+      },
+      {
+        "clave": "electronica_digital_iot",
+        "nombre": "Electrónica Digital, Microcontroladores e IoT",
+        "color": "#3b82f6",
+        "score": 64
+      },
+      {
+        "clave": "optica_vision_artificial",
+        "nombre": "Óptica, Fotónica y Visión Artificial",
+        "color": "#a855f7",
+        "score": 53
+      }
+    ],
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 137,
+    "empresa_objetivo": false,
+    "mision": "Te apoyamos y acompañamos para la realización de tus prácticas y crecimiento profesional - laboral Importante empresa comercializadora de medicamentos en la ciudad de Floridablanca, Santander requiere estudiante universitario de últimos semestres de Ingeniería de Sistemas, Ingeniería Mecatrónica, Ingeniería Informática, Ingeniería de Software o carreras afines, que se encuentren en la búsqueda de ",
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
+    "_tareas_generadas": true,
+    "_sello": "00569dd5cad5"
   },
   {
     "titulo": "Estudiante en práctica ingeniería",
@@ -2328,67 +2318,6 @@
     "_sello": "d82c79a5b17a"
   },
   {
-    "titulo": "Practicante Formación y Desarrollo",
-    "empresa": "Cadena Comercial OXXO Colombia",
-    "ubicacion": "Bogotá, D.C., Bogotá, D.C. · presencial y remoto",
-    "modalidad": "Presencial y remoto",
-    "compensacion": "$ 1.750.905",
-    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-formacion-y-desarrollo-bogota-en-bogota-dc-564AF2A634C9E19961373E686DCF3405",
-    "fecha_publicacion": "Reciente",
-    "fuente": "Computrabajo",
-    "search_scope": "COLOMBIA",
-    "encontrada_ultima_corrida": true,
-    "ultima_deteccion": "2026-12-16",
-    "primera_deteccion": "2026-12-11",
-    "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto ¡En OXXO estamos buscando nuestro próximo Practicante de Formación y Desarrollo! Si te apasiona el aprendizaje, la creación de contenido y quieres vivir una experiencia retadora en el área de talento, esta oportunidad es para ti ¿Cuál será tu reto? Apoyar al equipo de Formación y Desarrollo en la creación de contenidos y materiales para programas de capacitación, seguimiento de cursos y apoyo en la ejecución de iniciativas de aprendizaje que impulsen el crecimiento de nuestros equipos. ¿Qué harás? Apoyar la creación y actualización de presentaciones, guías, piezas y materiales de formación. Analisis de datos, dominio de excel intermedio. Manejo de IA, para creación de contenido y migración de plataforma Hacer seguimiento a cursos, asistencia y cumplimiento de entrenamientos. Apoyar la organización y logística de actividades de capacitación. Consolidar información e indicadores de formación. Brindar soporte en iniciativas de desarrollo y aprendizaje organizacional. ¿Qué buscamos? Estudiantes habilitados para realizar prácticas profesionales en carreras como: Psicología, Administración de Empresas, Ing Industrial o afines. Buscamos personas: Creativas y organizadas. Con atención al detalle. Con interés en aprendizaje y desarrollo organizacional. Con habilidades de comunicación y manejo de herramientas Office, Canva, Excel, entre otros. Ubicación: Bogotá Modalidad: Híbrida ¡Postúlate y crece con nosotros! Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Palabras clave: intern, practicante, becario, pasante, training, capacitacion, capacitador Hace 8 horas (actualizada) Aplicar Postulado <span id=\"tagsave\" class=\"tag save js_tag_save hide\" style=\"opac",
-    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
-    "estado_vigencia": "Aviso abierto al momento del rastreo",
-    "alerta_ingles_alto": false,
-    "alerta_certificacion_paga": false,
-    "alertas_requisitos": [],
-    "ramas": [
-      {
-        "clave": "simulaciones_datos_ia",
-        "nombre": "Análisis de Datos, IA y Simulaciones",
-        "color": "#06b6d4",
-        "score": 66
-      },
-      {
-        "clave": "instrumentacion_metrologia",
-        "nombre": "Instrumentación, Automatización y Metrología",
-        "color": "#10b981",
-        "score": 58
-      },
-      {
-        "clave": "optica_vision_artificial",
-        "nombre": "Óptica, Fotónica y Visión Artificial",
-        "color": "#a855f7",
-        "score": 53
-      },
-      {
-        "clave": "materiales_nanotecnologia",
-        "nombre": "Ciencia de Materiales y Nanotecnología",
-        "color": "#14b8a6",
-        "score": 53
-      }
-    ],
-    "rama_principal": "Análisis de Datos, IA y Simulaciones",
-    "color_principal": "#06b6d4",
-    "clave_principal": "simulaciones_datos_ia",
-    "afinidad": "Alta Afinidad Pénsum",
-    "es_exclusiva_fisica": false,
-    "programa_inclusion_genero": false,
-    "convocatoria_exclusiva_mujeres": false,
-    "es_cierre_inminente": false,
-    "es_practica": true,
-    "score_pensum": 116,
-    "empresa_objetivo": false,
-    "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto ¡En OXXO estamos buscando nuestro próximo Practicante de Formación y Desarrollo! Si te apasiona el aprendizaje, la creación de contenido y quieres vivir una experiencia retadora en el área de talento, esta oportunidad es para ti ¿Cuál será tu reto? Apoyar al equipo de Formación y Desarroll",
-    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
-    "_tareas_generadas": true,
-    "_sello": "bbefdd714d12"
-  },
-  {
     "titulo": "Practicante de ingenieria en sistemas / bogotá",
     "empresa": "TIVIT COLOMBIA SAS",
     "ubicacion": "Bogotá · remoto o híbrido (confirmar en el aviso)",
@@ -2444,6 +2373,67 @@
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
     "_sello": "7f6d76e27e77"
+  },
+  {
+    "titulo": "Practicante Formación y Desarrollo",
+    "empresa": "Cadena Comercial OXXO Colombia",
+    "ubicacion": "Bogotá, D.C., Bogotá, D.C. · presencial y remoto",
+    "modalidad": "Presencial y remoto",
+    "compensacion": "$ 1.750.905",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-formacion-y-desarrollo-bogota-en-bogota-dc-564AF2A634C9E19961373E686DCF3405",
+    "fecha_publicacion": "Reciente",
+    "fuente": "Computrabajo",
+    "search_scope": "COLOMBIA",
+    "encontrada_ultima_corrida": false,
+    "ultima_deteccion": "2026-12-16",
+    "primera_deteccion": "2026-12-11",
+    "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto ¡En OXXO estamos buscando nuestro próximo Practicante de Formación y Desarrollo! Si te apasiona el aprendizaje, la creación de contenido y quieres vivir una experiencia retadora en el área de talento, esta oportunidad es para ti ¿Cuál será tu reto? Apoyar al equipo de Formación y Desarrollo en la creación de contenidos y materiales para programas de capacitación, seguimiento de cursos y apoyo en la ejecución de iniciativas de aprendizaje que impulsen el crecimiento de nuestros equipos. ¿Qué harás? Apoyar la creación y actualización de presentaciones, guías, piezas y materiales de formación. Analisis de datos, dominio de excel intermedio. Manejo de IA, para creación de contenido y migración de plataforma Hacer seguimiento a cursos, asistencia y cumplimiento de entrenamientos. Apoyar la organización y logística de actividades de capacitación. Consolidar información e indicadores de formación. Brindar soporte en iniciativas de desarrollo y aprendizaje organizacional. ¿Qué buscamos? Estudiantes habilitados para realizar prácticas profesionales en carreras como: Psicología, Administración de Empresas, Ing Industrial o afines. Buscamos personas: Creativas y organizadas. Con atención al detalle. Con interés en aprendizaje y desarrollo organizacional. Con habilidades de comunicación y manejo de herramientas Office, Canva, Excel, entre otros. Ubicación: Bogotá Modalidad: Híbrida ¡Postúlate y crece con nosotros! Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Palabras clave: intern, practicante, becario, pasante, training, capacitacion, capacitador Hace 8 horas (actualizada) Aplicar Postulado <span id=\"tagsave\" class=\"tag save js_tag_save hide\" style=\"opac",
+    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "simulaciones_datos_ia",
+        "nombre": "Análisis de Datos, IA y Simulaciones",
+        "color": "#06b6d4",
+        "score": 66
+      },
+      {
+        "clave": "instrumentacion_metrologia",
+        "nombre": "Instrumentación, Automatización y Metrología",
+        "color": "#10b981",
+        "score": 58
+      },
+      {
+        "clave": "optica_vision_artificial",
+        "nombre": "Óptica, Fotónica y Visión Artificial",
+        "color": "#a855f7",
+        "score": 53
+      },
+      {
+        "clave": "materiales_nanotecnologia",
+        "nombre": "Ciencia de Materiales y Nanotecnología",
+        "color": "#14b8a6",
+        "score": 53
+      }
+    ],
+    "rama_principal": "Análisis de Datos, IA y Simulaciones",
+    "color_principal": "#06b6d4",
+    "clave_principal": "simulaciones_datos_ia",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 116,
+    "empresa_objetivo": false,
+    "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto ¡En OXXO estamos buscando nuestro próximo Practicante de Formación y Desarrollo! Si te apasiona el aprendizaje, la creación de contenido y quieres vivir una experiencia retadora en el área de talento, esta oportunidad es para ti ¿Cuál será tu reto? Apoyar al equipo de Formación y Desarroll",
+    "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
+    "_tareas_generadas": true,
+    "_sello": "bbefdd714d12"
   },
   {
     "titulo": "Practicante de Ciencias de Datos",
@@ -2512,7 +2502,7 @@
     "fecha_publicacion": "Reciente",
     "fuente": "Computrabajo",
     "search_scope": "COLOMBIA",
-    "encontrada_ultima_corrida": true,
+    "encontrada_ultima_corrida": false,
     "ultima_deteccion": "2026-12-16",
     "primera_deteccion": "2026-12-07",
     "perfil": "Ingeniería Física, Ingenieria De Control o afines",
@@ -2522,7 +2512,6 @@
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],
-    "_perfil_generado": true,
     "ramas": [
       {
         "clave": "simulaciones_datos_ia",
@@ -2551,7 +2540,8 @@
     "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto ¡En Talma, buscamos talentos como el tuyo! Esto es para ti si te interesa realizar tus Prácticas, Bogotá D.C. Buscamos estudiante de Ingeniería Industrial que este habilitado para el inicio de su etapa productiva. CONDICIONES DE OFERTA PRESTACIONES DE LEY Afiliación a EPS, ARL, Caja de Com",
     "tareas": "Programación en Python (NumPy, SciPy, Pandas, Scikit-learn), análisis exploratorio, métodos numéricos y optimización de variables.",
     "_tareas_generadas": true,
-    "_sello": "165dc7968d45"
+    "_sello": "165dc7968d45",
+    "_perfil_generado": true
   },
   {
     "titulo": "Intern Developer (R26-8114)",
@@ -2715,6 +2705,49 @@
     "_sello": "9b599e6c0da9"
   },
   {
+    "titulo": "Practicante universitario con enfoque en el área de Calidad",
+    "empresa": "Autogermana S.A",
+    "ubicacion": "Bogotá, D.C., Bogotá, D.C. · presencial y remoto",
+    "modalidad": "Presencial y remoto",
+    "compensacion": "$ 1.750.905",
+    "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-universitario-con-enfoque-en-el-area-de-calidad-en-bogota-dc-2F2FE93364CAE67D61373E686DCF3405",
+    "fecha_publicacion": "Reciente",
+    "fuente": "Computrabajo",
+    "search_scope": "COLOMBIA",
+    "encontrada_ultima_corrida": true,
+    "ultima_deteccion": "2026-12-16",
+    "primera_deteccion": "2026-12-16",
+    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
+    "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Beca/prácticas Presencial y remoto Nos encontramos en la búsqueda de un Practicante de Calidad para apoyar los procesos de mejora continua, optimización operativa e innovación, contribuyendo al fortalecimiento de los estándares de calidad de la organización. Perfil requerido Estudiantes de Ingeniería Industrial o Administración de Empresas. También podrán considerarse estudiantes de ingenierías tecnológicas o programas afines, con interés en gestión de procesos, operaciones y transformación digital. Funciones principales Brindar apoyo en la documentación, análisis y optimización de procesos, realizar seguimiento a iniciativas de mejora, participar en proyectos de innovación y transformación digital, y colaborar con las diferentes áreas para asegurar el cumplimiento de los lineamientos de calidad establecidos. Condiciones de la práctica Remuneración: Salario mínimo legal vigente + prestaciones de ley Horario: Lunes a viernes 7 a 5 Modalidad: hibrido 2 días en casa y tres en oficina No haber firmado contrato de aprendizaje con antelación Sede: Autopista norte con 197 Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Palabras clave: intern, practicante, becario, pasante, zona, area, quality, qa Hace 1 hora (actualizada) Aplicar Postulado Avísame con ofertas similares <span class",
+    "estado_vigencia": "Aviso abierto al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "electronica_digital_iot",
+        "nombre": "Electrónica Digital, Microcontroladores e IoT",
+        "color": "#3b82f6",
+        "score": 58
+      }
+    ],
+    "rama_principal": "Electrónica Digital, Microcontroladores e IoT",
+    "color_principal": "#3b82f6",
+    "clave_principal": "electronica_digital_iot",
+    "afinidad": "Alta Afinidad Pénsum",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 108,
+    "empresa_objetivo": false,
+    "mision": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Beca/prácticas Presencial y remoto Nos encontramos en la búsqueda de un Practicante de Calidad para apoyar los procesos de mejora continua, optimización operativa e innovación, contribuyendo al fortalecimiento de los estándares de calidad de la organización. Perfil requerido Estudiantes de Ingeniería Industrial o Administrac",
+    "tareas": "Programación de microcontroladores, adquisición y filtrado digital de señales, depuración con analizador lógico y pruebas de hardware.",
+    "_tareas_generadas": true,
+    "_sello": "c89f3e7dd847"
+  },
+  {
     "titulo": "Practicante de Ingeniería Industrial - Postventa HVAC y Residencial Bogotá",
     "empresa": "Bosch Group",
     "ubicacion": "Bogotá, Colombia · remoto o híbrido (confirmar en el aviso)",
@@ -2784,14 +2817,14 @@
     "titulo": "Intern Developer",
     "empresa": "Rockwell Automation",
     "ubicacion": "Medellin, Antioquia, Colombia",
-    "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492221889",
+    "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230592",
     "fecha_publicacion": "2026-12-10",
     "fuente": "LinkedIn Jobs",
-    "linkedin_id": "4492221889",
+    "linkedin_id": "4492230592",
     "encontrada_ultima_corrida": true,
     "ultima_deteccion": "2026-12-16",
     "primera_deteccion": "2026-11-28",
-    "descripcion_fuente": "Rockwell Automation is a global technology leader focused on helping the world’s manufacturers be more productive, sustainable, and agile. With more than 28,000 employees who make the world better every day, we know we have something special. Behind our customers - amazing companies that help feed the world, provide life-saving medicine on a global scale, and focus on clean water and green mobility - our people are energized problem solvers that take pride in how the work we do changes the world for the better. We welcome all makers, forward thinkers, and problem solvers who are looking for a place to do their best work. And if that’s you we would love to have you join us! Job Description Rockwell Automation, the world's largest company dedicated to industrial automation, employs about 22,000 individuals globally, makes its customers more productive and the world more sustainable. Throughout the world, our flagship Allen-Bradley® and Rockwell Software® product brands are recognized for innovation and excellence, and serves customers in more than 80 countries worldwide. We believe that the Internship Program at Rockwell Automation will give you the opportunity to start your professional career experiencing the challenges of the world's largest company dedicated to the field of Industrial Automation. Directed to senior students of Systems Engineering, BioEngineering, Control and Automation Engineering courses, Electrical, Electronics and Mechatronics Engineering, the program lasts for one year. With great commercial and technical approach, our goal is to empower potential young people through job rotation in main departments of the company, and training and feedback constant. You will report to an Engineering Manager You will work hybrid Your Responsibilities You will be offered with the opportunity to know the different aspects of our business, work in a global and qualified staff, allowing the development of skills for their professional career. You will be provided with the possibility to identify in which area can best contribute according to their abilities and preferences. After the program ends, opportunities may be offered, as hiring in any department and location Rockwell and training or international career. The Essentials - You Will Have Students Systems Engineering, Electrical, Electronics, Mechatronics, Control and Automation Engineerings. The Preferred - You Might Also Have Advanced English / fluent Availability for an internship for a year and",
+    "descripcion_fuente": "Rockwell Automation is a global technology leader focused on helping the world’s manufacturers be more productive, sustainable, and agile. With more than 28,000 employees who make the world better every day, we know we have something special. Behind our customers - amazing companies that help feed the world, provide life-saving medicine on a global scale, and focus on clean water and green mobility - our people are energized problem solvers that take pride in how the work we do changes the world for the better. We welcome all makers, forward thinkers, and problem solvers who are looking for a place to do their best work. And if that’s you we would love to have you join us! Job Description Job Description Rockwell Automation, the world's largest company dedicated to industrial automation, employs about 22,000 individuals globally, makes its customers more productive and the world more sustainable. Throughout the world, our flagship Allen-Bradley® and Rockwell Software® product brands are recognized for innovation and excellence, and serves customers in more than 80 countries worldwide. We believe that the Internship Program at Rockwell Automation will give you the opportunity to start your professional career experiencing the challenges of the world's largest company dedicated to the field of Industrial Automation. Directed to senior students of Systems Engineering, BioEngineering, Control and Automation Engineering courses, Electrical, Electronics and Mechatronics Engineering, the program lasts for one year. With great commercial and technical approach, our goal is to empower potential young people through job rotation in main departments of the company, and training and feedback constant. You will report to an Engineering Manager You will work hybrid Your Responsibilities You will be offered with the opportunity to know the different aspects of our business, work in a global and qualified staff, allowing the development of skills for their professional career. You will be provided with the possibility to identify in which area can best contribute according to their abilities and preferences. After the program ends, opportunities may be offered, as hiring in any department and location Rockwell and training or international career. The Essentials - You Will Have Students Systems Engineering, Electrical, Electronics, Mechatronics, Control and Automation Engineerings. The Preferred - You Might Also Have Advanced English / fluent Availability for an internshi",
     "tipo_empleo": "Jornada completa",
     "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
     "alerta_ingles_alto": true,
@@ -2844,22 +2877,22 @@
       },
       {
         "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230592"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
-        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230594"
-      },
-      {
-        "fuente": "LinkedIn Jobs",
         "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492236345"
       },
       {
         "fuente": "LinkedIn Jobs",
+        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492221889"
+      },
+      {
+        "fuente": "LinkedIn Jobs",
         "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492242056"
+      },
+      {
+        "fuente": "LinkedIn Jobs",
+        "url": "https://co.linkedin.com/jobs/view/intern-developer-at-rockwell-automation-4492230594"
       }
     ],
-    "_sello": "0ff8eae24744"
+    "_sello": "a822127332b4"
   },
   {
     "titulo": "Practicante Ingeniería Industrial",
@@ -3268,6 +3301,50 @@
     "_sello": "4cae78e7f6ee"
   },
   {
+    "titulo": "Practicante de Ingeniería Eléctrica",
+    "empresa": "Confidencial",
+    "ubicacion": "Bogotá, D.C. · remoto o híbrido",
+    "modalidad": "Remoto o híbrido",
+    "url": "https://www.magneto365.com/co/empleos/practicante-de-ingenieria-electrica-1186835",
+    "fecha_publicacion": "2026-12-16",
+    "fuente": "Magneto365",
+    "compensacion": "1 SMMLV",
+    "perfil": "",
+    "mision": "Practicante de Ingeniería Eléctrica – Subestaciones Reconocida firma de ingeniería y consultoría abre espacio para que inicies tu carrera participando en proyectos reales de infraestructura energética. ¿Qué buscamos? Estudiante de Ingeniería Eléctric",
+    "descripcion_fuente": "Practicante de Ingeniería Eléctrica – Subestaciones Reconocida firma de ingeniería y consultoría abre espacio para que inicies tu carrera participando en proyectos reales de infraestructura energética. ¿Qué buscamos? Estudiante de Ingeniería Eléctrica con aval universitario para iniciar prácticas. Interés marcado en alta tensión, especialmente en subestaciones y/o líneas de transmisión. Tu rol en el equipo Apoyar el desarrollo técnico de proyectos de subestaciones. Elaborar y revisar planos, memorias de cálculo y documentación técnica. Dar soporte en el seguimiento de entregables junto a ingenieros especialistas. ¿Qué te ofrecemos? Experiencia práctica y mentoría directa de expertos del sector. Condiciones Ciudad: Bogotá. Salario: 1 SMMLV + bonificación mensual. Horario: Lunes a jueves de 7:00 a.m. a 5:00 p.m. y viernes de 7:00 a.m. a 2:00 p.m. Tipo de contrato: Aprendizaje / Práctica universitaria. ¡Postúlate y haz parte de nuestro equipo!",
+    "fecha_cierre_iso": "2027-01-31",
+    "encontrada_ultima_corrida": true,
+    "ultima_deteccion": "2026-12-16",
+    "primera_deteccion": "2026-12-16",
+    "alcance_geografico": "Fuera de Antioquia; remoto o híbrido según el aviso",
+    "estado_vigencia": "Aviso abierto en Magneto365 al momento del rastreo",
+    "alerta_ingles_alto": false,
+    "alerta_certificacion_paga": false,
+    "alertas_requisitos": [],
+    "ramas": [
+      {
+        "clave": "energia_potencia",
+        "nombre": "Energía, Potencia y Renovables",
+        "color": "#eab308",
+        "score": 48
+      }
+    ],
+    "rama_principal": "Energía, Potencia y Renovables",
+    "color_principal": "#eab308",
+    "clave_principal": "energia_potencia",
+    "afinidad": "Afinidad Media",
+    "es_exclusiva_fisica": false,
+    "programa_inclusion_genero": false,
+    "convocatoria_exclusiva_mujeres": false,
+    "es_cierre_inminente": false,
+    "es_practica": true,
+    "score_pensum": 98,
+    "empresa_objetivo": false,
+    "tareas": "Simulación de flujos de carga, curvas de envejecimiento de aislamiento según norma IEEE, telemetría y calidad de onda.",
+    "_tareas_generadas": true,
+    "_sello": "575213f9bb1c"
+  },
+  {
     "titulo": "Noel busca talento de la I.U. Pascual Bravo para su proceso de Prácticas 2027-1.",
     "empresa": "Noel busca talento I.U. Pascual Bravo su proceso .",
     "ubicacion": "Medellín, Antioquia (convocatoria institucional)",
@@ -3360,7 +3437,7 @@
     "fecha_publicacion": "Reciente",
     "fuente": "Computrabajo",
     "search_scope": "COLOMBIA",
-    "encontrada_ultima_corrida": true,
+    "encontrada_ultima_corrida": false,
     "ultima_deteccion": "2026-12-16",
     "primera_deteccion": "2026-12-11",
     "descripcion_fuente": "Descripción de la oferta $ 1.750.905,00 (Mensual) Contrato de aprendizaje Tiempo Completo Presencial y remoto En OXXO buscamos Practicante de Proyectos ¿Te apasiona la gestión de proyectos, el análisis de información y la ejecución de iniciativas estratégicas? Esta es tu oportunidad para desarrollar tu potencial y adquirir una visión integral de cómo se gestionan los proyectos que impulsan el crecimiento y la transformación del negocio. ¿Cuál será tu reto? Apoyar la implementación y seguimiento de los proyectos del portafolio estratégico y planes de acción priorizados para el negocio, asegurando la gestión de información, el cumplimiento de actividades y la articulación entre los líderes de proyecto y la Oficina de Proyectos. Algunas de tus funciones serán: Apoyarás el seguimiento a los proyectos estratégicos y planes de acción priorizados, contribuyendo al cumplimiento de los objetivos del negocio. Asegurarás la actualización y organización de la documentación requerida para la gestión de proyectos. Realizarás seguimiento a los planes tácticos definidos para garantizar la ejecución de compromisos y entregables. Gestionarás y verificarás la información registrada en los Scorecards Tácticos (SC) y plataformas de seguimiento. Facilitarás la conexión y comunicación entre los líderes de proyecto y la Oficina de Proyectos. Apoyarás la administración de la plataforma de Planeación, contribuyendo al seguimiento de proyectos e iniciativas de gestión estratégica. Buscamos estudiantes de: ngeniería Industrial, Administración de Empresas, o carreras afines. Postúlate y sé parte de nuestro equipo OXXO Requerimientos Educación mínima: Universidad / Carrera Profesional años de experiencia Palabras clave: intern, practicante, becario, pasante Hace 7 horas (actualizada) Aplicar Postulado <span id=\"tagsave\" class=\"tag save js",
@@ -3499,7 +3576,7 @@
     "descripcion_fuente": "¿Te apasionan la ingeniería, la tecnología y la optimización de procesos industriales? ¿Te gustaría adquirir experiencia real contribuyendo a la confiabilidad y eficiencia de los equipos de una compañía global? Ofrecemos una oportunidad de práctica donde apoyarás iniciativas de mantenimiento industrial, mejora continua y digitalización de procesos. Esta es tu oportunidad para aplicar tus conocimientos, desarrollar habilidades técnicas y contribuir al funcionamiento eficiente de nuestras operaciones. ¿Qué harás? Apoyar la actualización y estandarización de procedimientos técnicos de mantenimiento, contribuyendo a mejorar la eficiencia y seguridad de las operaciones. Colaborar en el desarrollo de planes de mantenimiento preventivo y autónomo, incluyendo la elaboración de instrucciones y documentación técnica. Participar en el análisis de criticidad de equipos y en la digitalización de información técnica para fortalecer la confiabilidad de los activos. Trabajar junto a equipos de mantenimiento, producción e ingeniería en iniciativas de mejora continua, prevención de fallas y cumplimiento de estándares de salud, seguridad y medioambiente (HSE). ¿Qué cualificaciones te harán exitoso? Ser estudiante de últimos semestres de Ingeniería Electrónica, Eléctrica, Mecatrónica, Electromecánica, Automatización, Industrial o carreras afines, con disponibilidad para realizar prácticas profesionales. Interés genuino por el mantenimiento industrial, la automatización, la confiabilidad de equipos y la mejora continua. Conocimientos básicos en sistemas eléctricos, interpretación de documentación técnica y herramientas de análisis de información. Habilidades analíticas, organización, atención al detalle y disposición para aprender y trabajar en equipos multidisciplinarios. ¿Qué hay para mí? Experiencia práctica participando en proyectos reales de mantenimiento industrial, optimización de procesos y mejora continua. Mentoría y acompañamiento de profesionales especializados en ingeniería, mantenimiento y operaciones industriales. Oportunidad de conocer cómo se gestionan los planes de mantenimiento preventivo, la confiabilidad de activos y la digitalización de procesos en una compañía global. Un entorno de trabajo dinámico y colaborativo donde podrás fortalecer tus habilidades técnicas, aportar ideas y desarrollar nuevas competencias. Una experiencia significativa para impulsar tu carrera profesional en ingeniería, mantenimiento industrial y gestión de operaciones. Recompensas di",
     "tipo_empleo": "Temporal",
     "alcance_geografico": "Fuera de Antioquia (Colombia); rol técnico universitario fuerte",
-    "estado_vigencia": "Aviso abierto en LinkedIn al momento del rastreo",
+    "estado_vigencia": "Aviso detectado en LinkedIn (detalle pendiente por límite de tasa)",
     "alerta_ingles_alto": false,
     "alerta_certificacion_paga": false,
     "alertas_requisitos": [],

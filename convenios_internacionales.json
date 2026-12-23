@@ -241,6 +241,16 @@
   },
   {
     "ano": "2026",
+    "pais": "Chile",
+    "institucion": "Universidad De Chile",
+    "nombre": "CONVENIO MARCO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD DE CHILE",
+    "tipo": "Cooperación Académica",
+    "link": "https://drive.google.com/file/d/1m6uTyR3I3pe8HSjgnRznTR2aucFTaHQZ/view?usp=sharing",
+    "area": "Todas Las Áreas",
+    "_sello": "eb71b307b640"
+  },
+  {
+    "ano": "2026",
     "pais": "Colombia",
     "institucion": "Universidad Cooperativa De Colombia Y La Universidad Industrial De Santander",
     "nombre": "CONVENIO ESPECÍFICO DE COOPERACIÓN INTERINSTITUCIONAL CELEBRADO ENTRE LA UNIVERSIDAD COOPERATIVA DE COLOMBIA, LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA UNIVERSIDAD INDUSTRIAL DE SANTANDER,",
@@ -11208,16 +11218,6 @@
     "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CI_2002_Universidad_Nacional_de_la_Amazonia_Peruana.pdf",
     "area": "Todas Las Áreas",
     "_sello": "5dace466241e"
-  },
-  {
-    "ano": "2001",
-    "pais": "Colombia",
-    "institucion": "Emgesa S.A Esp",
-    "nombre": "CONVENIO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA - FACULTAD DE INGENIERÍA Y EMGESA S.A ESP",
-    "tipo": "Prácticas Y Pasantías",
-    "link": "http://www.dre.unal.edu.co/uploads/tx_unalori/CN_2001_emgesa_sa.pdf",
-    "area": "Ingeniería, Arquitectura, Urbanismo Y Afines",
-    "_sello": "ee96470ab1dd"
   },
   {
     "ano": "2001",

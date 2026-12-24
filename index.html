@@ -18,8 +18,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://stebym.github.io/practicas-ingenieria-fisica/">
 
-  <!-- Favicon cuántico en formato SVG puro (sin emojis) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%23080c14' stroke='%2300e5ff' stroke-width='6'/><circle cx='50' cy='50' r='14' fill='%2300e5ff'/><ellipse cx='50' cy='50' rx='36' ry='14' fill='none' stroke='%2300e5ff' stroke-width='3' transform='rotate(30 50 50)'/><ellipse cx='50' cy='50' rx='36' ry='14' fill='none' stroke='%2300e5ff' stroke-width='3' transform='rotate(-30 50 50)'/></svg>">
+  <!-- Favicon: regla milimetrada en tinta sobre papel -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='8' fill='%231d1c1a'/><path d='M16 72h68M22 72V48M34 72V60M46 72V54M58 72V60M70 72V54M82 72V48' stroke='%23f3efe6' stroke-width='6' stroke-linecap='square' fill='none'/></svg>">
 
   <script>
     try {
@@ -30,16 +30,16 @@
     } catch { document.documentElement.dataset.theme = 'light'; }
   </script>
   <link rel="stylesheet" href="estilos.css">
-  <script src="estrellas.js" defer></script>
 </head>
 <body>
-  <canvas id="constellationCanvas" aria-hidden="true"></canvas>
 
   <!-- HEADER SEMÁNTICO CON TELEMETRÍA Y BRANDING -->
   <header class="site-header">
     <div class="header-container">
       <div class="branding">
-        <div class="brand-symbol" title="Ingeniería Física UNAL">⚛</div>
+        <div class="brand-symbol" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="26" height="26"><path d="M5 30h30M8 30V16M14 30v-8M20 30V12M26 30v-8M32 30V16" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" fill="none"/></svg>
+        </div>
         <div class="brand-text">
           <h1>Prácticas de Ingeniería Física</h1>
           <p class="subtitle">Medellín y Antioquia • Convocatorias Industriales & Directorio de I+D</p>
@@ -51,7 +51,7 @@
       <div class="header-meta">
         <div class="status-beacon" title="Última actualización automática de los datos">
           <span class="beacon-dot"></span>
-          <span id="lastUpdate" data-iso="2026-12-23T19:15:08+00:00">Actualizado</span>
+          <span id="lastUpdate" data-iso="2026-12-24T06:13:25+00:00">Actualizado</span>
         </div>
         <div class="live-online-chip" id="liveOnlineBadge" title="Personas con la página abierta en este momento" hidden>
           <span class="live-pulse-dot"></span>
@@ -79,7 +79,7 @@
   <main class="main-content">
 
     <section class="manifesto-box">
-      <h2>Radar de prácticas para Ingeniería Física · UNAL Medellín</h2>
+      <h2>Lo que encontró la última búsqueda</h2>
       <div class="stats-row">
         <div class="stat-box">
           <span class="stat-number">92</span>
@@ -264,53 +264,53 @@
         <h3>Ecosistema de Plataformas & Canales Estratégicos en Colombia</h3>
         <p>Además de las convocatorias rastreadas en vivo por este portal, como estudiante de <strong>Ingeniería Física de la UNAL</strong> cuentas con plataformas clave donde las empresas reclutan directamente o plantean retos de ingeniería aplicada:</p>
         
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 18px;">
-          <div style="background: rgba(0, 229, 255, 0.05); border: 1px solid rgba(0, 229, 255, 0.2); border-radius: 12px; padding: 18px;">
-            <h4 style="color: var(--accent-cyan); margin-bottom: 6px; font-family: var(--font-display);">1. Interacpedia (Retos Empresariales)</h4>
-            <p style="font-size: 0.88rem; line-height: 1.45; color: var(--text-muted); margin-bottom: 12px;">
+        <div class="canales-grid">
+          <div class="canal-box">
+            <h4>Interacpedia (Retos Empresariales)</h4>
+            <p>
               Plataforma de innovación abierta nacida en Medellín. Empresas como <strong>Grupo Éxito, Haceb, ISA, Argos y Corona</strong> publican desafíos de ingeniería (visión artificial, optimización energética, sensores, IA). Quien plantea la mejor solución técnica es vinculado directamente como practicante.
             </p>
-            <a href="https://interacpedia.com/" target="_blank" rel="noopener noreferrer" class="apply-link" style="display: inline-block; font-size: 0.8rem; padding: 6px 14px;">Explorar Retos en Interacpedia ↗</a>
+            <a href="https://interacpedia.com/" target="_blank" rel="noopener noreferrer" class="canal-link">Explorar Retos en Interacpedia ↗</a>
           </div>
 
-          <div style="background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 12px; padding: 18px;">
-            <h4 style="color: var(--accent-emerald); margin-bottom: 6px; font-family: var(--font-display);">2. Estado Joven (MinTrabajo)</h4>
-            <p style="font-size: 0.88rem; line-height: 1.45; color: var(--text-muted); margin-bottom: 12px;">
+          <div class="canal-box">
+            <h4>Estado Joven (MinTrabajo)</h4>
+            <p>
               Programa oficial del Estado colombiano que financia prácticas universitarias (5 meses) en entidades públicas: <strong>IDEAM, MinCiencias, Secretarías de Medio Ambiente y Gobernación de Antioquia</strong>. Ofrecen <strong>1 SMMLV mensual pagado por el Estado</strong> y convalidación de experiencia laboral.
             </p>
-            <a href="https://www.mintrabajo.gov.co/empleo-y-pensiones/movilidad-y-formacion/estado-joven" target="_blank" rel="noopener noreferrer" class="apply-link" style="display: inline-block; font-size: 0.8rem; padding: 6px 14px;">Ver Convocatoria Estado Joven ↗</a>
+            <a href="https://www.mintrabajo.gov.co/empleo-y-pensiones/movilidad-y-formacion/estado-joven" target="_blank" rel="noopener noreferrer" class="canal-link">Ver Convocatoria Estado Joven ↗</a>
           </div>
 
-          <div style="background: rgba(245, 158, 11, 0.05); border: 1px solid rgba(245, 158, 11, 0.2); border-radius: 12px; padding: 18px;">
-            <h4 style="color: var(--accent-amber); margin-bottom: 6px; font-family: var(--font-display);">3. SENA SGVA (Contrato de Aprendizaje)</h4>
-            <p style="font-size: 0.88rem; line-height: 1.45; color: var(--text-muted); margin-bottom: 12px;">
+          <div class="canal-box">
+            <h4>SENA SGVA (Contrato de Aprendizaje)</h4>
+            <p>
               Portal obligatorio de ley para contratos de aprendizaje. Solicita a la <strong>Oficina de Prácticas de la Facultad de Minas</strong> tu habilitación en el SGVA. Una vez activo, las empresas industriales de Antioquia te asignan cartas de presentación para vacantes obligatorias con 100% SMMLV + EPS + ARL.
             </p>
-            <a href="https://caprendizaje.sena.edu.co/" target="_blank" rel="noopener noreferrer" class="apply-link" style="display: inline-block; font-size: 0.8rem; padding: 6px 14px;">Acceder al SGVA SENA ↗</a>
+            <a href="https://caprendizaje.sena.edu.co/" target="_blank" rel="noopener noreferrer" class="canal-link">Acceder al SGVA SENA ↗</a>
           </div>
 
-          <div style="background: rgba(139, 92, 246, 0.05); border: 1px solid rgba(139, 92, 246, 0.2); border-radius: 12px; padding: 18px;">
-            <h4 style="color: #a78bfa; margin-bottom: 6px; font-family: var(--font-display);">4. Torre.ai (Data Science & Física Computacional)</h4>
-            <p style="font-size: 0.88rem; line-height: 1.45; color: var(--text-muted); margin-bottom: 12px;">
+          <div class="canal-box">
+            <h4>Torre.ai (Data Science & Física Computacional)</h4>
+            <p>
               Red especializada en talento tecnológico fundada por Alexander Torrenegra. Es el canal ideal para pasantías y roles remotos en <strong>Python, Machine Learning, Visión Artificial, Deep Learning y Modelado Numérico</strong> en startups tecnológicas.
             </p>
-            <a href="https://torre.ai/" target="_blank" rel="noopener noreferrer" class="apply-link" style="display: inline-block; font-size: 0.8rem; padding: 6px 14px;">Buscar en Torre.ai ↗</a>
+            <a href="https://torre.ai/" target="_blank" rel="noopener noreferrer" class="canal-link">Buscar en Torre.ai ↗</a>
           </div>
 
-          <div style="background: rgba(239, 68, 68, 0.05); border: 1px solid rgba(239, 68, 68, 0.2); border-radius: 12px; padding: 18px;">
-            <h4 style="color: #f87171; margin-bottom: 6px; font-family: var(--font-display);">5. FirstJob Colombia (Semilleros Multinacionales)</h4>
-            <p style="font-size: 0.88rem; line-height: 1.45; color: var(--text-muted); margin-bottom: 12px;">
+          <div class="canal-box">
+            <h4>FirstJob Colombia (Semilleros Multinacionales)</h4>
+            <p>
               Portal especializado en programas de <em>Early Careers</em> y pasantías en multinacionales como <strong>Schneider Electric, Schlumberger/SLB, Unilever, Nestlé y Galderma</strong>, con evaluación y ranking BIE de empresas para practicantes.
             </p>
-            <a href="https://firstjob.me/ofertas?country[]=47" target="_blank" rel="noopener noreferrer" class="apply-link" style="display: inline-block; font-size: 0.8rem; padding: 6px 14px;">Ver Prácticas FirstJob ↗</a>
+            <a href="https://firstjob.me/ofertas?country[]=47" target="_blank" rel="noopener noreferrer" class="canal-link">Ver Prácticas FirstJob ↗</a>
           </div>
 
-          <div style="background: rgba(59, 130, 246, 0.05); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px; padding: 18px;">
-            <h4 style="color: #60a5fa; margin-bottom: 6px; font-family: var(--font-display);">6. Bolsa de Prácticas Facultad de Minas UNAL</h4>
-            <p style="font-size: 0.88rem; line-height: 1.45; color: var(--text-muted); margin-bottom: 12px;">
+          <div class="canal-box">
+            <h4>Bolsa de Prácticas Facultad de Minas UNAL</h4>
+            <p>
               Convenios exclusivos gestionados directamente por la <strong>Dirección Académica y la Unidad de Prácticas de la Facultad de Minas Sede Medellín</strong>. Revisa periódicamente los boletines de correo institucional y el sistema interno universitario.
             </p>
-            <a href="https://minas.medellin.unal.edu.co/" target="_blank" rel="noopener noreferrer" class="apply-link" style="display: inline-block; font-size: 0.8rem; padding: 6px 14px;">Portal Facultad de Minas ↗</a>
+            <a href="https://minas.medellin.unal.edu.co/" target="_blank" rel="noopener noreferrer" class="canal-link">Portal Facultad de Minas ↗</a>
           </div>
         </div>
       </article>
@@ -443,7 +443,7 @@
       });
 
       const counter = document.getElementById('becasCounter');
-      if (counter) counter.textContent = `[ Mostrando ${visibles.length} de ${allBecas.length} becas y pasantías de investigación verificadas ]`;
+      if (counter) counter.textContent = `Mostrando ${visibles.length} de ${allBecas.length} becas y pasantías de investigación verificadas`;
       grid.innerHTML = '';
 
       if (visibles.length === 0) {
@@ -460,7 +460,7 @@
           <div>
             <div class="beca-header">
               <span class="beca-type-tag" style="background: ${badgeColor}22; color: ${badgeColor}; border: 1px solid ${badgeColor}44;">${escapeHtml(b.nivel || b.tipo || 'Beca Global')}</span>
-              <span class="beca-country-tag">[ ${escapeHtml((b.pais || 'Global').toUpperCase())} ]</span>
+              <span class="beca-country-tag">${escapeHtml(b.pais || 'Global')}</span>
             </div>
             <h4 class="beca-title">${escapeHtml(b.titulo)}</h4>
             <div class="beca-entity">${escapeHtml(b.entidad)}</div>
@@ -489,7 +489,7 @@
         return texto.includes(q);
       });
       const counter = document.getElementById('retosCounter');
-      if (counter) counter.textContent = `[ ${visibles.length} de ${allRetos.length} retos, hackatones y plataformas ]`;
+      if (counter) counter.textContent = `${visibles.length} de ${allRetos.length} retos, hackatones y plataformas`;
       grid.innerHTML = '';
       visibles.forEach(r => {
         const card = document.createElement('div');
@@ -502,19 +502,19 @@
         } else if (r.fechas) {
           cierre = `<div class="beca-coverage"><strong>Fechas:</strong> ${escapeHtml(r.fechas)}</div>`;
         }
-        const areas = (r.areas_perfil || []).slice(0, 3).map(a => `<span class="beca-country-tag">${escapeHtml(a)}</span>`).join(' ');
+        const areas = (r.areas_perfil || []).slice(0, 3).map(a => `<span class="reto-area">${escapeHtml(a)}</span>`).join('');
         card.innerHTML = `
           <div>
             <div class="beca-header">
               <span class="beca-type-tag" style="background: ${color}22; color: ${color}; border: 1px solid ${color}44;">${escapeHtml(r.tipo || 'Reto')}</span>
-              <span class="beca-country-tag">[ ${escapeHtml((r.modalidad || '').toUpperCase())} ]</span>
+              <span class="beca-country-tag">${escapeHtml(r.modalidad || '')}</span>
             </div>
             <h4 class="beca-title">${escapeHtml(r.titulo)}</h4>
             <div class="beca-entity">${escapeHtml(r.organizador || r.plataforma || '')} · ${escapeHtml(r.ubicacion || '')}</div>
             ${cierre}
             ${r.premio ? `<div class="beca-coverage"><strong>Premio:</strong> ${escapeHtml(r.premio)}</div>` : ''}
             ${r.descripcion ? `<p class="beca-desc">${escapeHtml(r.descripcion)}</p>` : ''}
-            <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px;">${areas}</div>
+            <div class="reto-areas">${areas}</div>
           </div>
           <a href="${sanitizeUrl(r.url)}" target="_blank" rel="noopener noreferrer" class="apply-link" style="text-align: center; font-size: 0.82rem; padding: 9px 14px;">
             <span>${r.tipo === 'Plataforma' ? 'Explorar plataforma' : 'Ver reto oficial'}</span> <span>↗</span>
@@ -589,7 +589,7 @@
         card.innerHTML = `
           <div>
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-              <span style="font-size: 0.72rem; font-family: var(--font-mono); font-weight: 700; padding: 2px 8px; border-radius: 4px; background: rgba(0,240,160,0.12); color: var(--accent-emerald);">[ ${escapeHtml(c.pais.toUpperCase())} ]</span>
+              <span class="convenio-pais">${escapeHtml(c.pais)}</span>
               <span style="font-size: 0.72rem; font-family: var(--font-mono); color: var(--text-dim);">Suscrito: ${escapeHtml(c.ano)}</span>
             </div>
             <h5 style="font-family: var(--font-display); font-size: 0.96rem; color: var(--text-main); margin-bottom: 6px; line-height: 1.35;">${escapeHtml(c.institucion)}</h5>
@@ -626,12 +626,12 @@
         const tagsHtml = j.ramas.map(r => `<span class="job-tag" style="border-left: 2px solid ${r.color}">${escapeHtml(r.nombre)}</span>`).join('');
 
         let badgeColor = j.color_principal;
-        let badgeText = j.afinidad.toUpperCase();
+        let badgeText = j.afinidad;
         if (j.es_cierre_inminente) {
-          badgeText = 'CIERRE: ' + new Date(j.fecha_cierre_iso + 'T00:00:00').toLocaleDateString('es-CO');
+          badgeText = 'Cierra el ' + new Date(j.fecha_cierre_iso + 'T00:00:00').toLocaleDateString('es-CO');
           badgeColor = 'var(--accent-crimson)';
         } else if (j.es_exclusiva_fisica) {
-          badgeText = 'AFINIDAD CON FÍSICA';
+          badgeText = 'Afinidad con Física';
           badgeColor = 'var(--accent-amber)';
         }
 

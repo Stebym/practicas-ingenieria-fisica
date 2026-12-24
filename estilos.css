@@ -2,11 +2,11 @@
    ESTILOS CSS - PORTAL DE PRÁCTICAS & BECAS • INGENIERÍA FÍSICA UNAL
    Autor: Jimmy Stebym Rosero Barrera
    Institución: Universidad Nacional de Colombia (Sede Medellín)
-   Estética: Laboratorio Técnico / Blueprint Científico Profesional
-   (Cero emojis en la interfaz para máxima sobriedad y rigor técnico)
+   Estética: cuaderno de laboratorio. Papel, tinta y regla milimetrada.
+   El bloque "REDISEÑO 2026-12" al final del archivo manda sobre lo anterior.
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
 
 /* --- VARIABLES DE COLOR Y SISTEMA DE DISEÑO --- */
 :root {
@@ -1444,3 +1444,596 @@ div.branch-pills::-webkit-scrollbar-thumb {
     gap: 8px;
   }
 }
+
+/* ==========================================================================
+   REDISEÑO 2026-12: CUADERNO DE LABORATORIO
+   Papel crema, tinta casi negra, azul de esfero para lo principal y rojo
+   de corrección solo para fechas de cierre. Tipografía IBM Plex (hoja
+   técnica). Elemento propio: la regla milimetrada bajo el encabezado.
+   Sin neón, sin brillos, sin degradados, sin animación de fondo.
+   Escala: 40 / 24 / 19 / 16 / 13 px. Unidad de espaciado: 8 px.
+   ========================================================================== */
+:root,
+html[data-theme="light"] {
+  --bg-deep: #f3efe6;
+  --bg-surface: #fbf9f4;
+  --bg-surface-elevated: #f7f4ec;
+  --bg-chip: #ebe6da;
+  --border-subtle: #e4dece;
+  --border-strong: #b9b09b;
+  --border-technical: #d6cfbf;
+  --border-glow: transparent;
+  --accent-cyan: #1f4e8c;
+  --accent-blue: #1f4e8c;
+  --accent-amber: #855700;
+  --accent-emerald: #2f6b4f;
+  --accent-crimson: #b3261e;
+  --accent-violet: #4a4f63;
+  --text-main: #1d1c1a;
+  --text-muted: #55524b;
+  --text-dim: #6c685f;
+  --text-inverse: #fbf9f4;
+  --ink: #1d1c1a;
+  --highlighter: #f2d36b;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-glow: none;
+  --font-display: 'IBM Plex Sans Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', monospace;
+}
+
+html[data-theme="dark"] {
+  --bg-deep: #161513;
+  --bg-surface: #1e1c19;
+  --bg-surface-elevated: #24221e;
+  --bg-chip: #2c2925;
+  --border-subtle: #2f2c27;
+  --border-strong: #59544a;
+  --border-technical: #3a362f;
+  --accent-cyan: #92b6ea;
+  --accent-blue: #92b6ea;
+  --accent-amber: #d9a441;
+  --accent-emerald: #86bd9f;
+  --accent-crimson: #f0897d;
+  --accent-violet: #b9bccb;
+  --text-main: #ece7dc;
+  --text-muted: #b8b1a3;
+  --text-dim: #9a9385;
+  --text-inverse: #161513;
+  --ink: #ece7dc;
+  --highlighter: #6b5a1c;
+}
+
+::selection { background: var(--highlighter); color: var(--text-main); }
+:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+
+body {
+  background-image: none;
+  background-color: var(--bg-deep);
+  font-size: 16px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+#constellationCanvas { display: none; }
+
+/* --- Encabezado con regla milimetrada --- */
+header.site-header {
+  position: relative;
+  background: var(--bg-deep);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
+  border-bottom: 1px solid var(--ink);
+  padding: 32px 24px 28px;
+}
+html[data-theme="light"] header.site-header { background: var(--bg-deep); }
+header.site-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 12px;
+  pointer-events: none;
+  opacity: 0.6;
+  background-image:
+    repeating-linear-gradient(to right, var(--ink) 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(to right, var(--ink) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(to right, var(--ink) 0 1px, transparent 1px 80px);
+  background-size: 100% 4px, 100% 8px, 100% 12px;
+  background-position: left bottom, left bottom, left bottom;
+  background-repeat: no-repeat;
+}
+.header-container { max-width: 1240px; align-items: flex-end; }
+.branding { align-items: flex-start; gap: 16px; }
+.brand-symbol {
+  width: 48px;
+  height: 48px;
+  margin-top: 4px;
+  background: var(--ink);
+  color: var(--bg-deep);
+  border: none;
+  border-radius: 4px;
+  box-shadow: none;
+  font-size: 0;
+}
+.brand-symbol:hover { transform: none; box-shadow: none; }
+.brand-text h1 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.02;
+}
+.brand-text p.subtitle {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+.creator-tag,
+html[data-theme="light"] .creator-tag {
+  display: block;
+  margin-top: 4px;
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.creator-tag strong { color: var(--text-main); font-weight: 600; }
+
+.header-meta { gap: 0; align-items: center; }
+.header-meta .kpi-chip { display: none; }
+.status-beacon,
+.live-online-chip {
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0 14px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--text-muted);
+}
+.status-beacon { padding-left: 0; }
+.live-online-chip { border-left: 1px solid var(--border-strong); color: var(--accent-emerald); }
+.beacon-dot { display: none; }
+.live-pulse-dot {
+  width: 7px;
+  height: 7px;
+  box-shadow: none;
+  animation: none;
+  background: var(--accent-emerald);
+}
+.theme-toggle {
+  margin-left: 14px;
+  min-height: 34px;
+  padding: 4px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  background: transparent;
+  font-family: var(--font-body);
+  font-weight: 500;
+}
+.theme-toggle:hover { transform: none; box-shadow: none; border-color: var(--ink); }
+
+/* --- Contenido --- */
+main.main-content { max-width: 1240px; margin: 40px auto 64px; }
+
+section.manifesto-box {
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  margin-bottom: 40px;
+  overflow: visible;
+}
+section.manifesto-box h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.stats-row { gap: 0; margin: 0 0 16px; }
+.stat-box {
+  background: none;
+  border: none;
+  border-left: 1px solid var(--border-strong);
+  border-radius: 0;
+  padding: 0 24px;
+}
+.stat-box:first-child { border-left: none; padding-left: 0; }
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--text-main);
+}
+.stat-box:first-child .stat-number { color: var(--accent-cyan); }
+.stat-label { font-size: 0.95rem; color: var(--text-muted); margin-top: 6px; }
+section.manifesto-box p.coverage-note { max-width: 72ch; font-size: 0.92rem; }
+
+/* Pestañas como separadores de cuaderno */
+nav.tabs-nav {
+  gap: 0;
+  padding-bottom: 0;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--ink);
+}
+button.tab-link,
+button.tab-link.exclusive,
+button.tab-link.urgent {
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  margin-bottom: -1px;
+  padding: 10px 16px 9px;
+  background: none;
+  box-shadow: none;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+button.tab-link:first-child { padding-left: 0; }
+button.tab-link:hover { background: none; color: var(--text-main); border-color: transparent; border-bottom-color: var(--border-strong); }
+button.tab-link.active,
+button.tab-link.exclusive.active,
+button.tab-link.urgent.active {
+  background: none;
+  box-shadow: none;
+  color: var(--text-main);
+  font-weight: 600;
+  border-bottom-color: var(--accent-cyan);
+}
+
+/* Buscador y filtros */
+input.search-bar {
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  background: var(--bg-surface);
+  box-shadow: none;
+  padding: 12px 14px;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+input.search-bar:focus { border-color: var(--ink); box-shadow: none; }
+input.search-bar::placeholder { color: var(--text-dim); }
+.filter-field { font-size: 0.88rem; }
+.filter-field select,
+.application-tracker select,
+.convenios-controls select {
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  background: var(--bg-surface);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+}
+.application-tracker { font-family: var(--font-body); font-size: 0.88rem; }
+#applicationSummary {
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Ramas del pénsum: texto subrayado en lugar de píldoras */
+div.branch-pills { gap: 0; padding-bottom: 8px; border-bottom: 1px solid var(--border-subtle); }
+button.branch-pill,
+html[data-theme] button.branch-pill {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 4px 0;
+  margin-right: 20px;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  box-shadow: none;
+}
+button.branch-pill:hover { background: none; color: var(--text-main); border-color: transparent; border-bottom-color: var(--border-strong); }
+button.branch-pill.active,
+html[data-theme] button.branch-pill.active {
+  background: none;
+  box-shadow: none;
+  color: var(--text-main);
+  font-weight: 600;
+  border-color: transparent;
+  border-bottom-color: var(--accent-cyan);
+}
+
+/* --- Fichas de vacantes --- */
+section.jobs-grid { gap: 16px; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+article.job-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-technical);
+  border-radius: 4px;
+  box-shadow: none;
+  padding: 20px 20px 16px;
+}
+article.job-card:hover {
+  transform: none;
+  background: var(--bg-surface);
+  border-color: var(--ink);
+  box-shadow: none;
+}
+article.job-card.exclusive { border-left: 3px solid var(--accent-amber); }
+article.job-card.urgent { border-left: 3px solid var(--accent-crimson); }
+article.job-card.exclusive:hover { border-color: var(--ink); border-left-color: var(--accent-amber); box-shadow: none; }
+article.job-card.urgent:hover { border-color: var(--ink); border-left-color: var(--accent-crimson); box-shadow: none; }
+article.job-card.is-applied { opacity: 0.62; }
+
+span.affinity-badge {
+  background: none !important;
+  border: none !important;
+  border-radius: 0;
+  padding: 0;
+  color: var(--text-dim) !important;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: normal;
+}
+article.job-card.exclusive span.affinity-badge { color: var(--accent-amber) !important; font-weight: 600; }
+article.job-card.urgent span.affinity-badge { color: var(--accent-crimson) !important; font-weight: 600; }
+.new-badge {
+  background: none;
+  color: var(--accent-cyan);
+  padding: 0;
+  border-radius: 0;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
+time.job-date { font-family: var(--font-mono); }
+.info-icon {
+  background: none;
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+  color: var(--text-muted);
+}
+.info-trigger:hover .info-icon,
+.info-trigger:focus-visible .info-icon,
+.info-trigger.active .info-icon {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg-surface);
+  box-shadow: none;
+}
+article.job-card.info-cerrada .info-trigger .info-icon { background: none; color: var(--text-muted); border-color: var(--border-strong); }
+.floating-cloud {
+  background: var(--bg-surface);
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  box-shadow: 0 10px 28px rgba(29, 28, 26, 0.16);
+  font-size: 0.86rem;
+}
+.floating-cloud::before { background: var(--bg-surface); border-top-color: var(--ink); border-left-color: var(--ink); }
+.cloud-title {
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-main);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.cloud-tasks-section { border-top: 1px solid var(--border-subtle); }
+.cloud-tasks-section strong { color: var(--text-main); }
+
+h3.job-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 4px 0 4px;
+}
+div.job-company { color: var(--text-main); font-weight: 500; font-size: 0.95rem; }
+.job-chips { gap: 4px 14px; }
+.job-chip,
+.job-chip.zona-colombia,
+.job-chip.zona-exterior,
+.job-chip.chip-tiempo {
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.job-chip.zona-exterior { color: var(--accent-amber); }
+div.job-specs { font-size: 0.88rem; color: var(--text-muted); }
+div.job-specs .job-source { font-family: var(--font-mono); font-size: 0.75rem; }
+.salary-highlight {
+  background: none;
+  border: none;
+  border-left: 3px solid var(--accent-emerald);
+  border-radius: 0;
+  padding: 2px 0 2px 10px;
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+div.job-tags { gap: 4px 0; }
+span.job-tag {
+  background: none;
+  border: none !important;
+  border-radius: 0;
+  padding: 0;
+  color: var(--text-dim);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+}
+span.job-tag + span.job-tag::before { content: "·"; margin: 0 8px; color: var(--border-strong); }
+
+a.apply-link,
+html[data-theme] a.apply-link {
+  background: var(--ink);
+  color: var(--bg-surface);
+  border-radius: 3px;
+  box-shadow: none;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 10px 16px;
+}
+a.apply-link:hover,
+html[data-theme] a.apply-link:hover {
+  background: var(--accent-cyan);
+  color: var(--bg-surface);
+  transform: none;
+  box-shadow: none;
+  filter: none;
+}
+.applied-check { font-size: 0.85rem; }
+.applied-check input { accent-color: var(--accent-emerald); }
+
+/* --- Secciones de becas, convenios, retos y canales --- */
+article.editorial-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-technical);
+  border-radius: 4px;
+  box-shadow: none;
+  padding: 32px;
+}
+article.editorial-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+article.editorial-card h4 { font-weight: 600; }
+article.editorial-card p { max-width: 80ch; color: var(--text-muted); }
+.beca-card,
+.convenio-card {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-technical);
+  border-radius: 4px;
+  box-shadow: none;
+}
+.beca-card:hover,
+.convenio-card:hover { transform: none; border-color: var(--ink); box-shadow: none; }
+.beca-type-tag {
+  background: none !important;
+  border: none !important;
+  border-radius: 0;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: none;
+}
+.beca-title { font-family: var(--font-display); font-weight: 600; }
+.beca-coverage { border-radius: 3px; background: var(--bg-surface); }
+.convenio-pais { font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600; color: var(--accent-emerald); }
+.convenios-stem-btn { border-radius: 3px; font-family: var(--font-body); }
+.convenios-stem-btn.active { background: none; border-color: var(--ink); color: var(--text-main); }
+
+.canales-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 0 32px;
+  margin-top: 24px;
+  border-top: 1px solid var(--ink);
+}
+.canal-box { padding: 20px 0; border-bottom: 1px solid var(--border-subtle); }
+.canal-box h4 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+.canal-box p { font-size: 0.92rem; line-height: 1.5; color: var(--text-muted); margin-bottom: 10px; }
+a.canal-link {
+  color: var(--accent-cyan);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a.canal-link:hover { color: var(--text-main); }
+
+/* --- Botón subir y pie --- */
+.back-to-top {
+  border-radius: 3px;
+  background: var(--ink);
+  color: var(--bg-surface);
+  box-shadow: none;
+  font-family: var(--font-body);
+}
+.back-to-top:hover { transform: none; box-shadow: none; background: var(--accent-cyan); }
+footer.site-footer {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--ink);
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  padding: 32px 24px 40px;
+}
+footer.site-footer > * { max-width: 1240px; margin-left: auto; margin-right: auto; }
+footer.site-footer p.schedule-note { color: var(--text-muted); font-family: var(--font-mono); font-size: 0.8rem; }
+.footer-meta-bar { border-top: 1px solid var(--border-subtle); }
+.footer-views-counter {
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  font-family: var(--font-mono);
+}
+.footer-views-counter strong { color: var(--text-main); }
+.legal-note,
+.signature-note { max-width: 1240px; text-align: left; }
+
+@media (max-width: 768px) {
+  header.site-header { padding: 24px 16px 24px; }
+  .brand-text h1 { font-size: 1.9rem; }
+  .header-meta { justify-content: flex-start; }
+  .theme-toggle { margin-left: auto; }
+  .stat-number { font-size: 2.6rem; }
+}
+@media (max-width: 720px) {
+  .stat-box,
+  .stat-box:first-child {
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+    padding: 10px 0;
+  }
+  .stat-box:first-child { border-top: none; }
+  .stat-number { font-size: 2.2rem; }
+}
+
+/* Ajustes finos 2026-12 */
+nav.tabs-nav,
+div.branch-pills { scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+nav.tabs-nav::-webkit-scrollbar-track,
+div.branch-pills::-webkit-scrollbar-track { background: transparent; }
+nav.tabs-nav::-webkit-scrollbar-thumb,
+div.branch-pills::-webkit-scrollbar-thumb { background: var(--border-strong); }
+div.job-tags { flex-direction: column; gap: 2px; }
+span.job-tag + span.job-tag::before { content: none; }
+.beca-country-tag { font-family: var(--font-mono); color: var(--text-muted); }
+.reto-areas { display: flex; flex-direction: column; gap: 2px; margin: 8px 0 14px; }
+.reto-area { font-size: 0.8rem; color: var(--text-dim); }
+#retosGrid,
+#becasGrid,
+#conveniosList,
+#conveniosGrid { scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }

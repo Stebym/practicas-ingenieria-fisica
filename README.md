@@ -25,8 +25,8 @@ Rastrea en tiempo real vacantes en empresas industriales, centros de I+D, hospit
 Este proyecto fue construido aplicando estándares profesionales de **Desarrollo Web**:
 * **HTML5 100% Semántico:** Uso riguroso de `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<time>` y `<footer>` para máxima extractabilidad, accesibilidad y compatibilidad con rastreadores de IA.
 * **Separación de Responsabilidades:** Hoja de estilos externa e independiente (`estilos.css`) vinculada mediante `<link rel="stylesheet">`.
-* **Identidad Visual de Laboratorio:** Tipografía técnica (`Syne`, `JetBrains Mono` y `Outfit`), paleta clara de papel, verde mineral y acentos de laboratorio. El fondo integra ecuaciones de cuántica y estado sólido con planetas y estrellas vectoriales. Las descripciones se despliegan al pasar el cursor por una convocatoria y también al navegar con teclado.
-* **Cero Plantillas Genéricas:** Se eliminaron las estéticas predecibles de IA (degradados morados sobre blanco, fuentes del sistema sobreusadas y tarjetas flotantes genéricas).
+* **Identidad visual de cuaderno de laboratorio (diciembre de 2026):** papel crema, tinta casi negra, azul de esfero para lo principal y rojo de corrección solo para las fechas de cierre. Tipografía IBM Plex (Sans, Sans Condensed y Mono), la familia de las hojas técnicas. El elemento propio es la regla milimetrada bajo el encabezado. Modo oscuro en carbón cálido, sin neón. Las descripciones se despliegan al pasar el cursor por una convocatoria y también al navegar con teclado.
+* **Sin cara de IA:** se quitaron el fondo animado de estrellas, la cuadrícula, los brillos, los degradados, las píldoras de colores y el emoji del logo, siguiendo guías de diseño sin cara de IA.
 
 ---
 
@@ -64,7 +64,7 @@ Otros archivos:
 * `empresas_objetivo.json`, `empresas_antioquia.json`, `convocatorias_destacadas.json`, `config_ramas.json`: catálogos que usa el bot de prácticas.
 * `convocatorias_institucionales.py` / `fuentes_convocatorias.json`: lee los feeds RSS de páginas de prácticas de universidades (UdeA, Pascual Bravo) para captar convocatorias institucionales (Alcaldía, EPM, Bancolombia...) que no salen en los portales de empleo. Solo publica las que piden una carrera afín y siguen abiertas; para sumar otra página basta agregar su feed.
 * `portales_workday.json`: portales de empleo Workday de empresas (Rockwell, 3M, Medtronic, Hitachi…). Para agregar una empresa basta copiar de su portal `https://<tenant>.<servidor>.myworkdayjobs.com/<sitio>` esos tres datos.
-* `estilos.css`, `estrellas.js`, `fondo_fisica*.svg`: diseño visual.
+* `estilos.css`: diseño visual (el bloque "REDISEÑO 2026-12" al final manda). `estrellas.js` y `fondo_fisica*.svg` quedan solo como archivo del diseño anterior; la página ya no los carga.
 
 ### Contador real de personas en línea (Firebase)
 La página ya no muestra cifras inventadas: si Firebase no está configurado, el contador se oculta. Para activarlo (gratis, plan Spark):

@@ -1,5 +1,15 @@
 [
   {
+    "ano": "2027",
+    "pais": "Alemania",
+    "institucion": "Servicio Alemán De Intercambio Académico (Daad)",
+    "nombre": "ACUERDO DE COOPERACIÓN ENTRE EL SERVICIO ALEMÁN DE INTERCAMBIO (DAAD) Y LA UNIVERSIDAD NACIONAL DE COLOMBIA",
+    "tipo": "Cooperación Académica",
+    "link": "https://drive.google.com/file/d/1YfrwvYDb_mLorXHkVdS2mrxulFsAK4ks/view?usp=sharing",
+    "area": "Interdisciplinar",
+    "_sello": "2447e2478bda"
+  },
+  {
     "ano": "2026",
     "pais": "Alemania",
     "institucion": "Universidad De Ciencias Aplicadas De Schmalkalden",
@@ -78,6 +88,16 @@
     "link": "https://drive.google.com/file/d/1aJNXP_RupvX2MM3wsunEg67hvN3Eo8zu/view?usp=sharing",
     "area": "Interdisciplinar",
     "_sello": "8492052f206d"
+  },
+  {
+    "ano": "2026",
+    "pais": "Argentina",
+    "institucion": "Universidad Nacional De Catamarca",
+    "nombre": "CONVENIO MARCO DE COOPERACIÓN ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA (UNAL) Y LA UNIVERSIDAD NACIONAL DE CATAMARCA (UNCA)",
+    "tipo": "Cooperación Académica",
+    "link": "https://drive.google.com/file/d/1JvaY5ScB-dyzzNkd0oOZwCPWY13cba7J/view?usp=sharing",
+    "area": "Interdisciplinar",
+    "_sello": "c67ab1b6b586"
   },
   {
     "ano": "2026",
@@ -871,6 +891,26 @@
   },
   {
     "ano": "2026",
+    "pais": "Colombia",
+    "institucion": "Epiroc Colombia S.A.S.",
+    "nombre": "ACUERDO ESPECÍFICO PARA EL DESARROLLO DE PRÁCTICAS O PASANTÍAS ACADÉMICAS CELEBRADO ENTRE EPIROC COLOMBIA S.A.S. Y LA UNIVERSIDAD NACIONAL DE COLOMBIA - ESTUDIANTE JENNIFER PAOLA FRANCO CERPA",
+    "tipo": "Prácticas Y Pasantías",
+    "link": "https://drive.google.com/file/d/1yDpZBPKkvao_4MrgxcXMWCRajCr_5OXq/view?usp=sharing",
+    "area": "Ingeniería",
+    "_sello": "368e38a4ca7f"
+  },
+  {
+    "ano": "2026",
+    "pais": "Colombia",
+    "institucion": "Corporación Red Somos",
+    "nombre": "CONVENIO ESPECÍFICO DE APOYO INTERINSTITUCIONAL PARA EL DESARROLLO DE PRÁCTICAS Y/O PASANTÍAS ENTRE LA CORPORACION RED SOMOS Y LA FACULTAD DE DERECHO, CIENCIAS POLÍTICAS Y SOCIALES DE LA UNIVERSIDAD NACIONAL DE COLOMBIA - SEDE BOGOTÁ",
+    "tipo": "Prácticas Y Pasantías",
+    "link": "https://drive.google.com/file/d/1nLTdZnKbS4xPokZdJkNHGJl9cuaXcgRU/view?usp=sharing",
+    "area": "Derecho, Ciencias Políticas Y Sociales",
+    "_sello": "c1ebf5d9d771"
+  },
+  {
+    "ano": "2026",
     "pais": "Corea Del Sur",
     "institucion": "Dongguk University",
     "nombre": "ACUERDO DE COLABORACIÓN Y MOVILIDAD ACADÉMICA ENTRE LA UNIVERSIDAD NACIONAL DE COLOMBIA Y LA DONGGUK UNIVERSITY",
@@ -1538,6 +1578,16 @@
     "link": "https://drive.google.com/file/d/1byP3B3TAgxuYNBdrYaqCRZraW0uvlxDL/view?usp=drive_link",
     "area": "Todas Las Áreas",
     "_sello": "842d09d2216f"
+  },
+  {
+    "ano": "2026",
+    "pais": "Venezuela",
+    "institucion": "Universidad Central De Venezuela",
+    "nombre": "CONVENIO MARCO DE COOPERACIÓN ENTRE LA UNIVERSIDAD CENTRAL DE VENEZUELA Y LA UNIVERSIDAD NACIONAL DE COLOMBIA",
+    "tipo": "Cooperación Académica",
+    "link": "https://drive.google.com/file/d/1HGE1DwF39VEyWpM4Jk9RnkNTV5kRjjY5/view?usp=sharing",
+    "area": "Interdisciplinar",
+    "_sello": "486e199f2c67"
   },
   {
     "ano": "2025",
@@ -4651,16 +4701,6 @@
   },
   {
     "ano": "2024",
-    "pais": "Eslovenia",
-    "institucion": "Universidad De Primorska",
-    "nombre": "PROGRAMA ERASMUS+ CONVENIO INTERINSTITUCIONAL ACCIÓN CLAVE 1 ENTRE LA UNIVERSI-DAD DE PRIMORSKA (ESLOVENIA) Y LA UNIVERSIDAD NACIONAL DE COLOMBIA.",
-    "tipo": "Erasmus",
-    "link": "https://drive.google.com/file/d/1aCrQeLgUSelgjYSQS5w2FsRyaqTIshgB/view?usp=sharing",
-    "area": "Todas Las Áreas",
-    "_sello": "770b134ef910"
-  },
-  {
-    "ano": "2024",
     "pais": "España",
     "institucion": "Universidad De Deusto",
     "nombre": "ACUERDO INTERINSTITUCIONAL ERASMUS+ ACCIÓN CLAVE 1 ENTRE LA UNIVER-SIDAD DE DEUSTO Y LA UNIVERSIDAD NACIONAL DE COLOMBIA.",
@@ -5898,6 +5938,16 @@
     "link": "https://drive.google.com/file/d/1NZBVDsSEKcR3mbLe3egaByJdNiw20SZJ/view?usp=sharing",
     "area": "Ciencias Sociales Y Humanas",
     "_sello": "a3938cefdce5"
+  },
+  {
+    "ano": "2023",
+    "pais": "Colombia",
+    "institucion": "Asociación Bancaria Y De Entidades Financieras De Colombia (Asobancaria)",
+    "nombre": "CONVENIO ESPECÍFICO DE APOYO INTERINSTITUCIONAL PARA EL DESARROLLO DE PRÁCTICAS Y/O PASANTÍAS ENTRE LA ASOCIACIÓN BANCARIA Y DE ENTIDADES FINANCIERAS DE COLOMBIA-ASOBANCARIA Y LA FACULTAD DE DERECHO, CIENCIAS POLÍTICAS Y SOCIALES DE LA UNIVERSIDAD NACIONAL DE COLOMBIA - SEDE BOGOTÁ",
+    "tipo": "Prácticas Y Pasantías",
+    "link": "https://drive.google.com/file/d/1EWt4_Seksudlul7QHSoPAjECgUegEZf_/view?usp=sharing",
+    "area": "Ciencias Sociales Y Humanas",
+    "_sello": "cf74880e75b5"
   },
   {
     "ano": "2023",
@@ -8155,9 +8205,9 @@
     "institucion": "European Organization For Nuclear Research (Cern)",
     "nombre": "ADDENDUM NO.1 TO PROTOCOL P143 TO THE 2012 COOPERATION AGREMENT BETWEEN THE EUROPEAN ORGANIZATION FOR NUCLEAR RESEARCH (CERN) AND THE UNIVERSIDAD NACIONAL DE COLOMBIA (UNAL) CONCERNING SCIENTIFIC AND TECHNICAL COOPERATION BETWEEN COLOMBIAN INSITTUTIONS AND CERN IN HIGH ENERGY PHYSICS AND RELATED DOMAINS",
     "tipo": "Investigación",
-    "link": "https://drive.google.com/file/d/1mT5xNiexxrat0yzUcXlXr8J3MZRumTB1/view?usp=sharing",
+    "link": "https://drive.google.com/file/d/17qwkq9HYQZr_aFQ-bHgEvj4Qdfen1Hh6/view?usp=drive_link",
     "area": "Matemáticas Y Ciencias Naturales",
-    "_sello": "926264618c45"
+    "_sello": "dc3257d73b29"
   },
   {
     "ano": "2022",
